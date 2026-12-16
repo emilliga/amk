@@ -1,0 +1,13 @@
+# input	search: the kana_search vectors of docs/fold-vectors.json (P4, 5a810bb on claude/hindi-sanskrit-v8; docs/fold-rules.md "Kana reading search").
+かんじ	かんじ
+カンジ	かんじ
+ｶﾝｼﾞ	かんじ
+コーヒー	こーひー
+ガッコウ	がっこう
+ヴァイオリン	ゔぁいおりん
+ッ	っ
+ヽ	ゝ
+ヾ	ゞ
+ヷ	ヷ
+きょう	きょう
+キョウ	きょう

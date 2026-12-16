@@ -1,0 +1,6 @@
+<resources>
+    <style name="AmkTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbar_thumb</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/scrollbar_thumb</item>
+    </style>
+</resources>

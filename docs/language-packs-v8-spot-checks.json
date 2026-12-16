@@ -1,0 +1,1081 @@
+{
+ "hi": [
+  {
+   "word": "नंबर",
+   "readings": [
+    "nambar"
+   ],
+   "en": [
+    "number [Ge]",
+    "numeral [Ge]"
+   ],
+   "es": []
+  },
+  {
+   "word": "खान",
+   "readings": [
+    "khān"
+   ],
+   "en": [
+    "mine [Ge]",
+    "quarry [Ge]",
+    "treasury [G]"
+   ],
+   "de": [
+    "Mine [B]",
+    "Khan [B]"
+   ]
+  },
+  {
+   "word": "यान",
+   "readings": [
+    "yān"
+   ],
+   "en": [
+    "coach [G]",
+    "vehicle [G]",
+    "craft [G]"
+   ],
+   "fr": []
+  },
+  {
+   "word": "सैनिक",
+   "readings": [
+    "sainik"
+   ],
+   "en": [
+    "military [Ge]",
+    "soldier [Ge]",
+    "army [G]"
+   ],
+   "it": [
+    "soldato [B]"
+   ]
+  },
+  {
+   "word": "प्राप्त",
+   "readings": [
+    "prāpt"
+   ],
+   "en": [
+    "got [G]",
+    "acquired [G]",
+    "obtained [G]"
+   ],
+   "pt": []
+  },
+  {
+   "word": "क्षेत्र",
+   "readings": [
+    "kṣetra",
+    "kshetra"
+   ],
+   "en": [
+    "area [Ge]",
+    "field [Ge]",
+    "zone [Ge]"
+   ],
+   "ru": [
+    "поле [x]"
+   ]
+  },
+  {
+   "word": "राख",
+   "readings": [
+    "rākh"
+   ],
+   "en": [
+    "ash [Ge]",
+    "ashes [G]"
+   ],
+   "tr": [
+    "kül [N]"
+   ]
+  },
+  {
+   "word": "वो",
+   "readings": [
+    "vo"
+   ],
+   "en": [
+    "that [Ge]",
+    "it [G]",
+    "he [G]"
+   ],
+   "pl": []
+  },
+  {
+   "word": "ना",
+   "readings": [
+    "nā"
+   ],
+   "en": [
+    "not [G]",
+    "don't [G]",
+    "doesn't [G]"
+   ],
+   "nl": []
+  },
+  {
+   "word": "नरक",
+   "readings": [
+    "narak"
+   ],
+   "en": [
+    "hell [Ge]",
+    "underworld [G]",
+    "purgatory [G]"
+   ],
+   "hu": [
+    "pokol [B]"
+   ]
+  },
+  {
+   "word": "लक्ष्य",
+   "readings": [
+    "lakshya",
+    "lakṣya"
+   ],
+   "en": [
+    "object [Ge]",
+    "aim [Ge]",
+    "target [G]"
+   ],
+   "cs": []
+  },
+  {
+   "word": "पहेली",
+   "readings": [
+    "pahelī"
+   ],
+   "en": [
+    "puzzle [Ge]",
+    "riddle [Ge]",
+    "enigma [Ge]"
+   ],
+   "el": [
+    "αίνιγμα [B]",
+    "γρίφος [B]"
+   ]
+  },
+  {
+   "word": "सफेद",
+   "readings": [
+    "saphed"
+   ],
+   "en": [],
+   "es": []
+  },
+  {
+   "word": "लाइन",
+   "readings": [
+    "lāin"
+   ],
+   "en": [
+    "line [G]",
+    "way [G]",
+    "path [G]"
+   ],
+   "de": []
+  },
+  {
+   "word": "दुर्घटना",
+   "readings": [
+    "durghatnā",
+    "durghaṭnā"
+   ],
+   "en": [
+    "accident [Ge]",
+    "mishap [G]",
+    "incident [e]"
+   ],
+   "fr": []
+  },
+  {
+   "word": "फोटो",
+   "readings": [],
+   "en": [
+    "photograph [e]"
+   ],
+   "it": []
+  },
+  {
+   "word": "ये",
+   "readings": [
+    "ye"
+   ],
+   "en": [
+    "this [Ge]",
+    "they [Ge]",
+    "he [G]"
+   ],
+   "pt": []
+  },
+  {
+   "word": "आसानी",
+   "readings": [
+    "āsānī"
+   ],
+   "en": [
+    "ease [G]",
+    "convenience [G]",
+    "simpleness [G]"
+   ],
+   "ru": []
+  },
+  {
+   "word": "मित्र",
+   "readings": [
+    "mitra"
+   ],
+   "en": [
+    "friend [Ge]",
+    "ally [Ge]",
+    "boyfriend [e]"
+   ],
+   "tr": [
+    "arkadaş [N]"
+   ]
+  },
+  {
+   "word": "अभ्यास",
+   "readings": [
+    "abhyās"
+   ],
+   "en": [
+    "practice [Ge]",
+    "exercise [Ge]",
+    "habit [Ge]"
+   ],
+   "pl": [
+    "praktyka [Nx]"
+   ]
+  }
+ ],
+ "sa": [
+  {
+   "word": "विश्वविद्यालय",
+   "readings": [],
+   "en": [],
+   "es": []
+  },
+  {
+   "word": "मन्त्र",
+   "readings": [
+    "mántra"
+   ],
+   "en": [
+    "mantra [Ge]",
+    "spell [G]",
+    "charm [G]"
+   ],
+   "de": [
+    "Mantra [x]"
+   ]
+  },
+  {
+   "word": "अध्यापनं",
+   "readings": [],
+   "en": [],
+   "fr": []
+  },
+  {
+   "word": "अङ्गम्",
+   "readings": [],
+   "en": [],
+   "it": []
+  },
+  {
+   "word": "मयूर",
+   "readings": [
+    "mayū́ra"
+   ],
+   "en": [
+    "peacock [Ge]"
+   ],
+   "pt": []
+  },
+  {
+   "word": "स्विट्झर्ल्याण्ड्",
+   "readings": [],
+   "en": [
+    "Switzerland [e]"
+   ],
+   "ru": []
+  },
+  {
+   "word": "प्रीतिः",
+   "readings": [],
+   "en": [
+    "love [B]"
+   ],
+   "tr": []
+  },
+  {
+   "word": "पुरा",
+   "readings": [
+    "purā́"
+   ],
+   "en": [
+    "before [Ge]",
+    "formerly [Ge]",
+    "hitherto [G]"
+   ],
+   "pl": []
+  },
+  {
+   "word": "भूमि",
+   "readings": [
+    "bhū́mi"
+   ],
+   "en": [
+    "earth [Ge]",
+    "ground [G]",
+    "place [G]"
+   ],
+   "nl": [
+    "Aarde [B]",
+    "aarde [B]"
+   ]
+  },
+  {
+   "word": "सरला",
+   "readings": [],
+   "en": [
+    "pine [e]"
+   ],
+   "hu": []
+  },
+  {
+   "word": "विभजति",
+   "readings": [],
+   "en": [],
+   "cs": []
+  },
+  {
+   "word": "अथवा",
+   "readings": [],
+   "en": [],
+   "el": []
+  },
+  {
+   "word": "प्रिय",
+   "readings": [
+    "priyá"
+   ],
+   "en": [
+    "own [G]",
+    "liked [G]",
+    "beloved [G]"
+   ],
+   "es": [
+    "favorito [B]"
+   ]
+  },
+  {
+   "word": "राजन्",
+   "readings": [
+    "rā́jan"
+   ],
+   "en": [
+    "king [G]",
+    "chief [G]",
+    "prince [G]"
+   ],
+   "de": []
+  },
+  {
+   "word": "नरसिंह",
+   "readings": [
+    "narasiṃhá",
+    "narasinhá"
+   ],
+   "en": [
+    "narasimha [G]"
+   ],
+   "fr": []
+  },
+  {
+   "word": "करुणा",
+   "readings": [
+    "karunā",
+    "karuṇā"
+   ],
+   "en": [
+    "pity [Ge]",
+    "compassion [Ge]",
+    "mercy [e]"
+   ],
+   "it": [
+    "compassione [B]"
+   ]
+  },
+  {
+   "word": "धारा",
+   "readings": [
+    "dhārā",
+    "dhā́rā"
+   ],
+   "en": [
+    "blade [Ge]",
+    "drop [G]",
+    "rain [G]"
+   ],
+   "pt": [
+    "gume [B]"
+   ]
+  },
+  {
+   "word": "वाद",
+   "readings": [
+    "vāda"
+   ],
+   "en": [
+    "speech [Ge]",
+    "statement [Ge]",
+    "doctrine [Ge]"
+   ],
+   "ru": [
+    "речь [N]"
+   ]
+  },
+  {
+   "word": "अहङ्कार",
+   "readings": [],
+   "en": [],
+   "tr": []
+  },
+  {
+   "word": "स्थान",
+   "readings": [
+    "sthā́na"
+   ],
+   "en": [
+    "staying [G]",
+    "state [G]",
+    "condition [G]"
+   ],
+   "pl": []
+  }
+ ],
+ "ja": [
+  {
+   "word": "公",
+   "readings": [
+    "kimi",
+    "kou"
+   ],
+   "en": [
+    "lord [J]",
+    "duke [GJ]",
+    "prince [Je]"
+   ],
+   "es": [
+    "tú [J]",
+    "te [J]",
+    "ti [J]"
+   ]
+  },
+  {
+   "word": "はる",
+   "readings": [
+    "haru",
+    "はる"
+   ],
+   "en": [
+    "do [J]",
+    "spring [X]",
+    "span [X]"
+   ],
+   "de": [
+    "Frühling [X]",
+    "Frühjahr [X]",
+    "Lenz [X]"
+   ]
+  },
+  {
+   "word": "解散",
+   "readings": [
+    "kaisan",
+    "かいさん"
+   ],
+   "en": [
+    "dissolution [GJXen]",
+    "dissolve [GX]",
+    "disperse [GX]"
+   ],
+   "fr": [
+    "dissolution [Jn]",
+    "séparation [J]"
+   ]
+  },
+  {
+   "word": "決議",
+   "readings": [
+    "ketsugi",
+    "けつぎ"
+   ],
+   "en": [
+    "resolution [GJXn]",
+    "decision [J]",
+    "vote [J]"
+   ],
+   "it": [
+    "decisione [B]"
+   ]
+  },
+  {
+   "word": "命令",
+   "readings": [
+    "meirei",
+    "めいれい"
+   ],
+   "en": [
+    "order [GJXen]",
+    "command [GJXen]",
+    "instruction [GJXen]"
+   ],
+   "pt": [
+    "ordem [Nnx]"
+   ]
+  },
+  {
+   "word": "使命",
+   "readings": [
+    "shimei",
+    "しめい"
+   ],
+   "en": [
+    "mission [GJXen]",
+    "errand [GJen]",
+    "commission [en]"
+   ],
+   "ru": [
+    "миссия [J]",
+    "задание [J]",
+    "назначение [J]"
+   ]
+  },
+  {
+   "word": "確認",
+   "readings": [
+    "kakunin",
+    "かくにん"
+   ],
+   "en": [
+    "check [GJ]",
+    "confirmation [GJXen]",
+    "verification [Jn]"
+   ],
+   "tr": []
+  },
+  {
+   "word": "地下",
+   "readings": [
+    "chika",
+    "jige"
+   ],
+   "en": [
+    "underground [GJXen]",
+    "subterranean [GX]",
+    "secret [J]"
+   ],
+   "pl": [
+    "sklep [n]"
+   ]
+  },
+  {
+   "word": "沖縄",
+   "readings": [
+    "okinawa",
+    "おきなわ"
+   ],
+   "en": [
+    "okinawa [J]",
+    "Okinawa [e]"
+   ],
+   "nl": []
+  },
+  {
+   "word": "波",
+   "readings": [
+    "ha",
+    "nami"
+   ],
+   "en": [
+    "wave [GJen]",
+    "swell [J]",
+    "poland [J]"
+   ],
+   "hu": [
+    "hullám [Jn]"
+   ]
+  },
+  {
+   "word": "点",
+   "readings": [
+    "chobo",
+    "ten"
+   ],
+   "en": [
+    "point [GJen]",
+    "mark [GJ]",
+    "spot [GJ]"
+   ],
+   "cs": [
+    "tečka [B]",
+    "bod [B]"
+   ]
+  },
+  {
+   "word": "き",
+   "readings": [
+    "ki",
+    "き"
+   ],
+   "en": [
+    "because [GJ]",
+    "tree [X]",
+    "since [J]"
+   ],
+   "el": [
+    "δέντρο [X]",
+    "δένδρο [X]"
+   ]
+  },
+  {
+   "word": "要請",
+   "readings": [
+    "yousei",
+    "ようせい"
+   ],
+   "en": [
+    "request [JX]",
+    "claim [J]",
+    "demand [J]"
+   ],
+   "es": [
+    "petición [J]",
+    "reclamación [J]",
+    "exigencia [J]"
+   ]
+  },
+  {
+   "word": "結婚",
+   "readings": [
+    "kekkon",
+    "けっこん"
+   ],
+   "en": [
+    "marriage [GJXen]",
+    "marry [X]",
+    "union [en]"
+   ],
+   "de": [
+    "heiraten [JX]",
+    "Ehe [JXnx]",
+    "Heirat [JX]"
+   ]
+  },
+  {
+   "word": "場",
+   "readings": [
+    "ba",
+    "jou"
+   ],
+   "en": [
+    "field [GJen]",
+    "place [GJe]",
+    "situation [GJ]"
+   ],
+   "fr": [
+    "lieu [JNx]",
+    "endroit [Jx]",
+    "place [JN]"
+   ]
+  },
+  {
+   "word": "方向",
+   "readings": [
+    "houkou",
+    "ほうこう"
+   ],
+   "en": [
+    "direction [GJXen]",
+    "course [GJ]",
+    "bearing [Je]"
+   ],
+   "it": [
+    "direzione [Xn]"
+   ]
+  },
+  {
+   "word": "首都",
+   "readings": [
+    "shuto",
+    "しゅと"
+   ],
+   "en": [
+    "capital [GJXn]",
+    "capital city [Gen]",
+    "metropolis [J]"
+   ],
+   "pt": [
+    "capital [Xx]"
+   ]
+  },
+  {
+   "word": "父親",
+   "readings": [
+    "chichioya",
+    "teteoya"
+   ],
+   "en": [
+    "father [GJe]"
+   ],
+   "ru": [
+    "отец [Jn]",
+    "родитель [J]"
+   ]
+  },
+  {
+   "word": "最",
+   "readings": [
+    "sai",
+    "さい"
+   ],
+   "en": [
+    "most [Je]",
+    "extreme [J]",
+    "prime [J]"
+   ],
+   "tr": []
+  },
+  {
+   "word": "基盤",
+   "readings": [
+    "kiban",
+    "きばん"
+   ],
+   "en": [
+    "infrastructure [Jn]",
+    "foundation [GJn]",
+    "base [GJ]"
+   ],
+   "pl": []
+  }
+ ],
+ "en": [
+  {
+   "word": "wild",
+   "hi": [
+    "जंगली [Eg]",
+    "वन्य [g]",
+    "वहशी [g]"
+   ],
+   "sa": [
+    "रौद्र [g]",
+    "इन [g]",
+    "आरण्य [g]"
+   ],
+   "ja": [
+    "ワイルド [gj]",
+    "野生 [Nj]",
+    "奔放 [gj]"
+   ]
+  },
+  {
+   "word": "whose",
+   "hi": [
+    "जिसका [E]",
+    "किसका [E]"
+   ],
+   "sa": [
+    "किम् [g]"
+   ],
+   "ja": [
+    "誰の [EN]",
+    "だれ [x]",
+    "認証官 [x]"
+   ]
+  },
+  {
+   "word": "dear",
+   "hi": [
+    "प्रिय [Eg]",
+    "प्यारा [Eg]",
+    "आदरणीय [E]"
+   ],
+   "sa": [
+    "प्रिय [E]",
+    "चारु [g]",
+    "वल्लभ [g]"
+   ],
+   "ja": [
+    "親愛 [j]",
+    "愛しい [ENgj]",
+    "拝啓 [Egj]"
+   ]
+  },
+  {
+   "word": "spot",
+   "hi": [
+    "अंक [g]",
+    "चिन्ह [g]",
+    "दाग़ [g]"
+   ],
+   "sa": [
+    "रेपस् [Eg]",
+    "देश [g]",
+    "बिन्दु [g]"
+   ],
+   "ja": [
+    "スポット [Ngj]",
+    "斑点 [ENx]",
+    "染み [ENj]"
+   ]
+  },
+  {
+   "word": "idea",
+   "hi": [
+    "विचार [Eg]",
+    "ख़याल [g]",
+    "अवधारणा [g]"
+   ],
+   "sa": [
+    "विचार [g]",
+    "मान [g]",
+    "ख्याति [g]"
+   ],
+   "ja": [
+    "アイデア [Egj]",
+    "考え [ENgj]",
+    "着想 [ENgj]"
+   ]
+  },
+  {
+   "word": "pregnant",
+   "hi": [
+    "गर्भवती [Eg]",
+    "परिपूर्ण [E]",
+    "अर्थपूर्ण [E]"
+   ],
+   "sa": [
+    "गर्भवती [E]"
+   ],
+   "ja": [
+    "身重 [jx]",
+    "妊娠している [EN]",
+    "妊娠 [x]"
+   ]
+  },
+  {
+   "word": "any",
+   "hi": [
+    "कोई [Eg]"
+   ],
+   "sa": [
+    "सम [g]"
+   ],
+   "ja": [
+    "どれでも [ENgj]",
+    "任意 [Ej]",
+    "どれも [Egj]"
+   ]
+  },
+  {
+   "word": "arrest",
+   "hi": [
+    "गिरफ़्तारी [Eg]",
+    "पकड़ना [E]",
+    "निग्रह [E]"
+   ],
+   "sa": [
+    "निग्रह [E]",
+    "स्तभ्नाति [g]",
+    "संनिरुणद्धि [g]"
+   ],
+   "ja": [
+    "逮捕 [ENgjx]",
+    "停止 [ENg]",
+    "検挙 [Egj]"
+   ]
+  },
+  {
+   "word": "yes",
+   "hi": [
+    "हाँ [Eg]",
+    "जी [Eg]",
+    "हामी [g]"
+   ],
+   "sa": [
+    "आम् [Eg]",
+    "एवं [E]",
+    "तथा [g]"
+   ],
+   "ja": [
+    "はい [ENjx]",
+    "そう [Ng]",
+    "ええ [Egj]"
+   ]
+  },
+  {
+   "word": "involved",
+   "hi": [
+    "व्यस्त [g]",
+    "शामिल [g]",
+    "ग्रस्त [g]"
+   ],
+   "sa": [],
+   "ja": [
+    "当事者 [x]",
+    "手が込む [g]"
+   ]
+  },
+  {
+   "word": "lies",
+   "hi": [],
+   "sa": [],
+   "ja": [
+    "嘘 [L]",
+    "荒誕 [gj]",
+    "妄言 [g]"
+   ]
+  },
+  {
+   "word": "far",
+   "hi": [
+    "दूर [Eg]",
+    "पर [g]",
+    "न्यारा [g]"
+   ],
+   "sa": [
+    "दूर [Eg]",
+    "दूरे [g]",
+    "पर [g]"
+   ],
+   "ja": [
+    "遠い [ENgj]",
+    "遠く [j]",
+    "遥か [gj]"
+   ]
+  },
+  {
+   "word": "haven",
+   "hi": [],
+   "sa": [],
+   "ja": [
+    "港 [EN]",
+    "避難所 [EN]",
+    "海港 [E]"
+   ]
+  },
+  {
+   "word": "awesome",
+   "hi": [
+    "झकास [g]",
+    "चौचक [g]"
+   ],
+   "sa": [],
+   "ja": [
+    "すごい [EN]",
+    "卍 [gj]",
+    "素敵 [E]"
+   ]
+  },
+  {
+   "word": "agent",
+   "hi": [
+    "गुप्तचर [Eg]",
+    "एजेंट [g]",
+    "दलाल [g]"
+   ],
+   "sa": [
+    "कर्तृ [g]",
+    "पुरोहित [g]"
+   ],
+   "ja": [
+    "エージェント [gj]",
+    "代理人 [ENgj]",
+    "周旋人 [jx]"
+   ]
+  },
+  {
+   "word": "operation",
+   "hi": [
+    "अभियान [E]",
+    "कार्यवाही [g]",
+    "कार्रवाई [g]"
+   ],
+   "sa": [],
+   "ja": [
+    "作戦 [ENgx]",
+    "手術 [ENgjx]",
+    "オペレーション [Egj]"
+   ]
+  },
+  {
+   "word": "feelings",
+   "hi": [
+    "दिल [g]",
+    "जज़्बात [g]"
+   ],
+   "sa": [],
+   "ja": [
+    "感情 [gj]",
+    "気持ち [g]",
+    "所感 [gj]"
+   ]
+  },
+  {
+   "word": "hide",
+   "hi": [
+    "छिपाना [Eg]",
+    "छिपना [Eg]",
+    "छुपना [Eg]"
+   ],
+   "sa": [
+    "गूहति [Eg]",
+    "कृता [g]",
+    "त्वच् [g]"
+   ],
+   "ja": [
+    "隠れる [ENgj]",
+    "隠す [Egj]",
+    "皮革 [Egj]"
+   ]
+  },
+  {
+   "word": "sick",
+   "hi": [
+    "अस्वस्थ [E]",
+    "बीमार [g]",
+    "रोगी [g]"
+   ],
+   "sa": [
+    "आतुर [g]",
+    "रुग्ण [g]",
+    "उपतापिन् [g]"
+   ],
+   "ja": [
+    "やばい [Ng]",
+    "ヤバい [E]",
+    "病人 [x]"
+   ]
+  },
+  {
+   "word": "grand",
+   "hi": [
+    "विशाल [E]",
+    "भव्य [E]",
+    "अज़ीम [g]"
+   ],
+   "sa": [],
+   "ja": [
+    "壮大 [gj]",
+    "グランド [j]",
+    "広大 [gj]"
+   ]
+  }
+ ]
+}

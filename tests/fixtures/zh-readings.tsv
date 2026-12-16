@@ -1,0 +1,500 @@
+# Recorded 30 Nov 2026: zh-Hans readings (CC-CEDICT, CC BY-SA 4.0) from language-packs-v4, ranked by jieba dict.txt
+# word frequency (MIT, https://github.com/fxsjy/jieba). Columns: word, reading, search, rank (1 = most frequent).
+按	àn	an	342
+安	Ān	an	928
+安	ān	an	928
+暗	àn	an	2586
+案	àn	an	2948
+氨	ān	an	3088
+俺	ǎn	an	3271
+岸	àn	an	4182
+庵	ān	an	5358
+鞍	ān	an	11692
+的	de	de	9
+地	de	de	28
+得	de	de	38
+得	dè	de	38
+得	dé	de	38
+德	Dé	de	852
+德	dé	de	852
+底	de	de	1215
+锝	dé	de	41574
+嘚	dè	de	106193
+反	fǎn	fan	582
+饭	fàn	fan	1359
+凡	fán	fan	1615
+翻	fān	fan	1838
+犯	fàn	fan	2345
+番	fān	fan	3108
+返	fǎn	fan	5561
+烦	fán	fan	6125
+繁	fán	fan	6269
+泛	fàn	fan	6555
+放	fàng	fang	513
+方	Fāng	fang	592
+方	fāng	fang	592
+房	Fáng	fang	1343
+房	fáng	fang	1343
+防	fáng	fang	2849
+访	fǎng	fang	5316
+坊	Fāng	fang	7037
+坊	fáng	fang	7037
+坊	fāng	fang	7037
+方案	fāng àn	fangan	1201
+反感	fǎn gǎn	fangan	12242
+干	Gān	gan	366
+干	gàn	gan	366
+干	gān	gan	366
+敢	gǎn	gan	1061
+感	gǎn	gan	1521
+赶	gǎn	gan	1942
+肝	gān	gan	4603
+杆	gān	gan	5333
+杆	gǎn	gan	5333
+甘	Gān	gan	8447
+过	Guō	guo	57
+过	guo	guo	57
+过	guò	guo	57
+国	Guó	guo	201
+国	guó	guo	201
+果	guǒ	guo	1956
+郭	Guō	guo	2609
+郭	guō	guo	2609
+锅	guō	guo	3316
+裹	guǒ	guo	5533
+好	hào	hao	62
+好	hǎo	hao	62
+号	hào	hao	122
+号	háo	hao	122
+灏	hào	hao	3740
+豪	háo	hao	6327
+浩	hào	hao	7528
+蒿	hāo	hao	9627
+耗	hào	hao	10740
+镐	hào	hao	12234
+很	hěn	hen	79
+恨	hèn	hen	2114
+狠	hěn	hen	4856
+佷	hěn	hen	10108
+痕	hén	hen	13569
+拫	hén	hen	48143
+哏	hěn	hen	70289
+话	huà	hua	166
+花	Huā	hua	612
+花	huā	hua	612
+画	huà	hua	1130
+化	huà	hua	1206
+化	huā	hua	1206
+华	Huà	hua	2013
+华	Huá	hua	2013
+华	huá	hua	2013
+华	huā	hua	2013
+接	jiē	jie	748
+街	jiē	jie	950
+皆	jiē	jie	1136
+届	jiè	jie	1411
+界	jiè	jie	1471
+解	jiè	jie	1473
+解	jiě	jie	1473
+节	jié	jie	1821
+节	jiē	jie	1821
+借	jiè	jie	1991
+路	Lù	lu	225
+路	lù	lu	225
+率	lǜ	lu	968
+六	lù	lu	994
+绿	lù	lu	2377
+绿	lǜ	lu	2377
+露	Lù	lu	3035
+露	lù	lu	3035
+旅	lǚ	lu	3138
+陆	Lù	lu	3819
+吗	ma	ma	335
+吗	má	ma	335
+吗	mǎ	ma	335
+马	Mǎ	ma	362
+马	mǎ	ma	362
+么	ma	ma	690
+么	má	ma	690
+骂	mà	ma	1210
+妈	mā	ma	1752
+杩	mà	ma	2475
+们	men	men	134
+门	Mén	men	139
+门	mén	men	139
+闷	mèn	men	6122
+闷	mēn	men	6122
+焖	mèn	men	6530
+亹	mén	men	45979
+扪	mén	men	52406
+钔	mén	men	81270
+懑	mèn	men	86244
+你	nǐ	ni	18
+呢	ní	ni	214
+泥	nì	ni	2018
+泥	ní	ni	2018
+尼	ní	ni	3039
+拟	nǐ	ni	4200
+逆	nì	ni	5714
+腻	nì	ni	9906
+妮	nī	ni	12152
+霓	ní	ni	16681
+泥孩	ní hái	nihai	500000
+你好	nǐ hǎo	nihao	9314
+拟合	nǐ hé	nihe	55833
+尼赫鲁	Ní hè lǔ	nihelu	46882
+霓虹	ní hóng	nihong	75052
+霓虹灯	ní hóng dēng	nihongdeng	37642
+霓虹国	Ní hóng guó	nihongguo	500000
+泥灰	ní huī	nihui	240994
+逆回音	nì huí yīn	nihuiyin	500000
+逆火	nì huǒ	nihuo	290300
+女	nǚ	nu	223
+怒	Nù	nu	1887
+怒	nù	nu	1887
+奴	nú	nu	5362
+努	nǔ	nu	13196
+弩	nǔ	nu	14943
+呶	nǔ	nu	35244
+衄	nǜ	nu	48326
+钕	nǚ	nu	60375
+孥	nú	nu	66021
+人	rén	ren	10
+任	Rén	ren	438
+任	rèn	ren	438
+认	rèn	ren	3370
+忍	rěn	ren	3846
+仁	rén	ren	6368
+刃	rèn	ren	7067
+壬	rén	ren	25985
+韧	rèn	ren	26951
+纫	rèn	ren	42432
+省	shěng	sheng	203
+生	shēng	sheng	313
+声	shēng	sheng	491
+胜	shèng	sheng	1385
+升	shēng	sheng	1825
+乘	shèng	sheng	2107
+圣	shèng	sheng	2193
+盛	Shèng	sheng	2655
+盛	shèng	sheng	2655
+剩	shèng	sheng	4335
+是	shì	shi	2
+时	Shí	shi	53
+时	shí	shi	53
+使	shǐ	shi	83
+事	shì	shi	121
+市	shì	shi	138
+式	shì	shi	605
+师	Shī	shi	639
+师	shī	shi	639
+石	Shí	shi	711
+世界	shì jiè	shijie	164
+使节	shǐ jié	shijie	12474
+时节	shí jié	shijie	12536
+石阶	shí jiē	shijie	23590
+师姐	shī jiě	shijie	43591
+视界	shì jiè	shijie	47897
+失节	shī jié	shijie	58438
+十戒	shí jiè	shijie	176513
+十诫	shí jiè	shijie	176611
+诗节	shī jié	shijie	342008
+说	shuō	shuo	19
+数	shuò	shuo	731
+硕	shuò	shuo	13753
+朔	shuò	shuo	13781
+搠	shuò	shuo	22176
+烁	shuò	shuo	35705
+槊	shuò	shuo	38436
+蒴	shuò	shuo	41285
+铄	shuò	shuo	67623
+箾	shuò	shuo	145737
+说话	shuō huà	shuohua	783
+他	tā	ta	6
+她	tā	ta	39
+它	tā	ta	89
+塔	tǎ	ta	2872
+踏	tà	ta	4401
+踏	tā	ta	4401
+塌	tā	ta	9345
+榻	tà	ta	9777
+嗒	tà	ta	16991
+拓	tà	ta	19952
+我	wǒ	wo	8
+握	wò	wo	3667
+窝	wō	wo	3907
+卧	wò	wo	6936
+斡	wò	wo	7857
+倭	wō	wo	15888
+渥	wò	wo	23192
+涡	wō	wo	23519
+沃	wò	wo	26174
+硪	wò	wo	32028
+我们	wǒ men	women	56
+西	Xī	xi	401
+西	xī	xi	401
+系	xì	xi	776
+喜	xǐ	xi	1158
+浠	Xī	xi	1912
+细	xì	xi	2002
+洗	xǐ	xi	2705
+戏	xì	xi	2828
+袭	xí	xi	3196
+吸	xī	xi	3321
+见	xiàn	xian	92
+先	xiān	xian	251
+县	xiàn	xian	254
+现	xiàn	xian	967
+线	xiàn	xian	1102
+显	xiǎn	xian	1920
+仙	xiān	xian	2047
+弦	xián	xian	2150
+献	xiàn	xian	2223
+洗	xiǎn	xian	2705
+西安	Xī ān	xian	3294
+闲散	xián sǎn	xiansan	39252
+咸涩	xián sè	xianse	500000
+仙山	xiān shān	xianshan	46347
+锡安山	Xī ān shān	xianshan	296001
+献上	xiàn shàng	xianshang	27604
+线上	xiàn shàng	xianshang	500000
+线上查询	xiàn shàng chá xún	xianshangchaxun	500000
+显山露水	xiǎn shān lù shuǐ	xianshanlushui	111903
+仙山琼阁	xiān shān qióng gé	xianshanqiongge	312355
+鲜少	xiǎn shǎo	xianshao	306154
+献身	xiàn shēn	xianshen	18132
+现身	xiàn shēn	xianshen	19900
+先生	xiān sheng	xiansheng	545
+险胜	xiǎn shèng	xiansheng	37185
+先声	xiān shēng	xiansheng	45573
+线绳	xiàn shéng	xiansheng	82785
+显生代	Xiǎn shēng dài	xianshengdai	500000
+先声夺人	xiān shēng duó rén	xianshengduoren	52229
+显生宙	Xiǎn shēng zhòu	xianshengzhou	91066
+现身说法	xiàn shēn shuō fǎ	xianshenshuofa	50442
+显示	xiǎn shì	xianshi	1244
+现实	xiàn shí	xianshi	1727
+先师	xiān shī	xianshi	22674
+现时	xiàn shí	xianshi	23439
+现世	xiàn shì	xianshi	24514
+西安市	Xī ān Shì	xianshi	27048
+闲事	xián shì	xianshi	33722
+闲适	xián shì	xianshi	34077
+限时	xiàn shí	xianshi	50149
+贤士	xián shì	xianshi	52618
+显示板	xiǎn shì bǎn	xianshiban	500000
+现世宝	xiàn shì bǎo	xianshibao	251212
+现世报	xiàn shì bào	xianshibao	251213
+西安事变	Xī ān Shì biàn	xianshibian	23457
+显示卡	xiǎn shì kǎ	xianshika	328745
+显示屏	xiǎn shì píng	xianshiping	26008
+显示器	xiǎn shì qì	xianshiqi	9957
+现实情况	xiàn shí qíng kuàng	xianshiqingkuang	251260
+限时信	xiàn shí xìn	xianshixin	298772
+现实主义	xiàn shí zhǔ yì	xianshizhuyi	11379
+纤手	xiān shǒu	xianshou	64516
+纤瘦	xiān shòu	xianshou	108276
+岘首山	Xiàn shǒu shān	xianshoushan	500000
+娴熟	xián shú	xianshu	14252
+闲书	xián shū	xianshu	61161
+贤淑	xián shū	xianshu	61887
+娴淑	xián shū	xianshu	130426
+弦数	xián shù	xianshu	500000
+咸水	xián shuǐ	xianshui	49801
+涎水	xián shuǐ	xianshui	67271
+咸水湖	xián shuǐ hú	xianshuihu	40580
+咸水妹	xián shuǐ mèi	xianshuimei	500000
+腺鼠疫	xiàn shǔ yì	xianshuyi	500000
+咸丝丝	xián sī sī	xiansisi	500000
+咸丝丝儿	xián sī sī r	xiansisir	500000
+限速	xiàn sù	xiansu	87473
+线速度	xiàn sù dù	xiansudu	104118
+咸酥鸡	xián sū jī	xiansuji	319108
+线索	xiàn suǒ	xiansuo	9269
+现在	xiàn zài	xianzai	168
+闲在	xián zai	xianzai	500000
+在	zài	zai	3
+再	zài	zai	100
+载	zài	zai	2584
+载	zǎi	zai	2584
+灾	zāi	zai	6974
+栽	zāi	zai	8285
+宰	zǎi	zai	8639
+哉	zāi	zai	9770
+仔	zǎi	zai	12426
+崽	zǎi	zai	37069
+中	Zhōng	zhong	17
+中	zhòng	zhong	17
+中	zhōng	zhong	17
+种	zhòng	zhong	351
+种	zhǒng	zhong	351
+重	zhòng	zhong	490
+众	Zhòng	zhong	688
+众	zhòng	zhong	688
+钟	Zhōng	zhong	2437
+钟	zhōng	zhong	2437
+中概股	zhōng gài gǔ	zhonggaigu	500000
+中港	Zhōng Gǎng	zhonggang	67744
+中港台	Zhōng Gǎng Tái	zhonggangtai	155297
+忠肝义胆	zhōng gān yì dǎn	zhongganyidan	90840
+忠告	zhōng gào	zhonggao	30395
+中隔	zhōng gé	zhongge	500000
+中共	Zhōng Gòng	zhonggong	2751
+重工	zhòng gōng	zhonggong	38521
+种公畜	zhǒng gōng chù	zhonggongchu	500000
+重工业	zhòng gōng yè	zhonggongye	13577
+中共中央	Zhōng Gòng Zhōng yāng	zhonggongzhongyang	2226
+中共中央办公厅	Zhōng gòng Zhōng yāng Bàn gōng tīng	zhonggongzhongyangbangongting	54415
+中共中央宣传部	Zhōng gòng Zhōng yāng Xuān chuán bù	zhonggongzhongyangxuanchuanbu	51177
+中共中央组织部	Zhōng gòng Zhōng yāng Zǔ zhī bù	zhonggongzhongyangzuzhibu	95198
+中古	Zhōng Gǔ	zhonggu	29987
+中古	zhōng gǔ	zhonggu	29987
+众寡	zhòng guǎ	zhonggua	161663
+种瓜得瓜，种豆得豆	zhòng guā dé guā , zhòng dòu dé dòu	zhongguadeguazhongdoudedou	500000
+中关村	Zhōng guān cūn	zhongguancun	28190
+众寡悬殊	zhòng guǎ xuán shū	zhongguaxuanshu	75249
+中古汉语	zhōng gǔ Hàn yǔ	zhongguhanyu	500000
+终归	zhōng guī	zhonggui	32034
+中规中矩	zhòng guī zhòng jǔ	zhongguizhongju	58977
+中国	Zhōng guó	zhongguo	40
+中国白眉朱雀	Zhōng guó bái méi zhū què	zhongguobaimeizhuque	500000
+中国保险监督管理委员会	Zhōng guó Bǎo xiǎn Jiān dū Guǎn lǐ Wěi yuán huì	zhongguobaoxianjianduguanliweiyuanhui	154914
+中国北方工业公司	Zhōng guó Běi fāng Gōng yè Gōng sī	zhongguobeifanggongyegongsi	109614
+中国钹	Zhōng guó bó	zhongguobo	500000
+中国菜	Zhōng guó cài	zhongguocai	500000
+中国餐馆症候群	Zhōng guó cān guǎn zhèng hòu qún	zhongguocanguanzhenghouqun	500000
+中国残疾人联合会	Zhōng guó Cán jí rén Lián hé huì	zhongguocanjirenlianhehui	64827
+中国残联	Zhōng guó Cán lián	zhongguocanlian	83348
+中国产	Zhōng guó chǎn	zhongguochan	500000
+中国长城工业公司	Zhōng guó Cháng chéng Gōng yè Gōng sī	zhongguochangchenggongyegongsi	500000
+中国城	Zhōng guó chéng	zhongguocheng	500000
+中国船舶工业集团	Zhōng guó Chuán bó Gōng yè Jí tuán	zhongguochuanbogongyejituan	500000
+中国船舶贸易公司	Zhōng guó Chuán bó Mào yì Gōng sī	zhongguochuanbomaoyigongsi	500000
+中国船舶重工集团公司	Zhōng guó Chuán bó Zhòng gōng Jí tuán Gōng sī	zhongguochuanbozhonggongjituangongsi	137128
+中国传媒大学	Zhōng guó Chuán méi Dà xué	zhongguochuanmeidaxue	500000
+中国大百科全书出版社	Zhōng guó Dà Bǎi kē Quán shū Chū bǎn shè	zhongguodabaikequanshuchubanshe	87686
+中国大陆	Zhōng guó dà lù	zhongguodalu	500000
+中国大蝾螈	Zhōng guó dà róng yuán	zhongguodarongyuan	500000
+中国电视公司	Zhōng guó Diàn shì Gōng sī	zhongguodianshigongsi	500000
+中国电信	Zhōng guó Diàn xìn	zhongguodianxin	25685
+中国地球物理学会	Zhōng guó Dì qiú Wù lǐ Xué huì	zhongguodiqiuwulixuehui	500000
+中国地震局	Zhōng guó Dì zhèn jú	zhongguodizhenju	154931
+中国地震台网	Zhōng guó Dì zhèn Tái wǎng	zhongguodizhentaiwang	500000
+中国地质大学	Zhōng guó Dì zhì Dà xué	zhongguodizhidaxue	11651
+中国地质调查局	Zhōng guó Dì zhì Diào chá jú	zhongguodizhidiaochaju	500000
+中国东方航空	Zhōng guó Dōng fāng Háng kōng	zhongguodongfanghangkong	310484
+中国法学会	Zhōng guó Fǎ xué huì	zhongguofaxuehui	101533
+中国风	Zhōng guó fēng	zhongguofeng	500000
+中国共产党	Zhōng guó Gòng chǎn dǎng	zhongguogongchandang	1249
+中国共产党中央委员会	Zhōng guó Gòng chǎn dǎng Zhōng yāng Wěi yuán huì	zhongguogongchandangzhongyangweiyuanhui	17965
+中国共产党中央委员会宣传部	Zhōng guó Gòng chǎn dǎng Zhōng yāng Wěi yuán huì Xuān chuán bù	zhongguogongchandangzhongyangweiyuanhuixuanchuanbu	500000
+中国共产主义青年团	Zhōng guó Gòng chǎn zhǔ yì Qīng nián tuán	zhongguogongchanzhuyiqingniantuan	43129
+中国工程院	Zhōng guó Gōng chéng yuàn	zhongguogongchengyuan	37207
+中国工商银行	Zhōng guó Gōng shāng Yín háng	zhongguogongshangyinhang	62048
+中国广播公司	Zhōng guó Guǎng bō Gōng sī	zhongguoguangbogongsi	500000
+中国光大银行	Zhōng guó Guāng dà Yín háng	zhongguoguangdayinhang	137106
+中国国防科技信息中心	Zhōng guó Guó fáng Kē jì Xìn xī Zhōng xīn	zhongguoguofangkejixinxizhongxin	500000
+中国国家博物馆	Zhōng guó Guó jiā Bó wù guǎn	zhongguoguojiabowuguan	500000
+中国国家航天局	Zhōng guó Guó jiā Háng tiān jú	zhongguoguojiahangtianju	310498
+中国国家原子能机构	Zhōng guó Guó jiā Yuán zǐ néng Jī gòu	zhongguoguojiayuanzinengjigou	500000
+中国国际广播电台	Zhōng guó Guó jì Guǎng bō Diàn tái	zhongguoguojiguangbodiantai	92420
+中国国际航空公司	Zhōng guó Guó jì Háng kōng Gōng sī	zhongguoguojihangkonggongsi	95206
+中国国际贸易促进委员会	Zhōng guó Guó jì Mào yì Cù jìn Wěi yuán huì	zhongguoguojimaoyicujinweiyuanhui	87685
+中国国民党革命委员会	Zhōng guó Guó mín dǎng Gé mìng Wěi yuán huì	zhongguoguomindanggemingweiyuanhui	43483
+中国海	Zhōng guó Hǎi	zhongguohai	67742
+中国海事局	Zhōng guó hǎi shì jú	zhongguohaishiju	500000
+中国海洋石油总公司	Zhōng guó Hǎi yáng Shí yóu Zǒng gōng sī	zhongguohaiyangshiyouzonggongsi	109622
+中国航海日	Zhōng guó Háng hǎi rì	zhongguohanghairi	500000
+中国航空工业公司	Zhōng guó Háng kōng Gōng yè Gōng sī	zhongguohangkonggongyegongsi	500000
+中国航空运输协会	Zhōng guó Háng kōng Yùn shū Xié huì	zhongguohangkongyunshuxiehui	500000
+中国航天工业公司	Zhōng guó Háng tiān Gōng yè Gōng sī	zhongguohangtiangongyegongsi	500000
+中国好声音	Zhōng guó Hǎo Shēng yīn	zhongguohaoshengyin	500000
+中国核能总公司	Zhōng guó Hé néng Zǒng gōng sī	zhongguohenengzonggongsi	500000
+中国红	Zhōng guó hóng	zhongguohong	500000
+中国画	Zhōng guó huà	zhongguohua	21378
+中国化	Zhōng guó huà	zhongguohua	47570
+中国话	Zhōng guó huà	zhongguohua	500000
+中国籍	Zhōng guó jí	zhongguoji	60460
+中国建设银行	Zhōng guó Jiàn shè Yín háng	zhongguojiansheyinhang	64826
+中国交通建设	Zhōng guó Jiāo tōng Jiàn shè	zhongguojiaotongjianshe	500000
+中国交通运输协会	Zhōng guó Jiāo tōng Yùn shū Xié huì	zhongguojiaotongyunshuxiehui	500000
+中国教育和科研计算机网	Zhōng guó Jiào yù hé Kē yán Jì suàn jī Wǎng	zhongguojiaoyuhekeyanjisuanjiwang	500000
+中国教育网	Zhōng guó Jiào yù Wǎng	zhongguojiaoyuwang	500000
+中国结	zhōng guó jié	zhongguojie	500000
+中国进出口银行	Zhōng guó Jìn chū kǒu Yín háng	zhongguojinchukouyinhang	128038
+中国精密机械进出口公司	Zhōng guó Jīng mì Jī xiè Jìn Chū kǒu Gōng sī	zhongguojingmijixiejinchukougongsi	500000
+中国经营报	Zhōng guó Jīng yíng Bào	zhongguojingyingbao	500000
+中国科学院	Zhōng guó Kē xué yuàn	zhongguokexueyuan	8020
+中国联合航空	Zhōng guó Lián hé Háng kōng	zhongguolianhehangkong	500000
+中国联通	Zhōng guó Lián tōng	zhongguoliantong	21879
+中国林蛙	Zhōng guó lín wā	zhongguolinwa	500000
+中国美术馆	Zhōng guó Měi shù guǎn	zhongguomeishuguan	92423
+中国梦	Zhōng guó Mèng	zhongguomeng	500000
+中国民用航空局	Zhōng guó Mín yòng Háng kōng jú	zhongguominyonghangkongju	500000
+中国民主促进会	Zhōng guó Mín zhǔ Cù jìn huì	zhongguominzhucujinhui	45205
+中国民主建国会	Zhōng guó Mín zhǔ Jiàn guó huì	zhongguominzhujianguohui	44800
+中国民主同盟	Zhōng guó Mín zhǔ Tóng méng	zhongguominzhutongmeng	37663
+中国鸟类学会	Zhōng guó Niǎo lèi Xué huì	zhongguoniaoleixuehui	500000
+中国农业银行	Zhōng guó Nóng yè Yín háng	zhongguonongyeyinhang	44799
+中国青年报	Zhōng guó Qīng nián bào	zhongguoqingnianbao	36159
+中国气象局	Zhōng guó Qì xiàng jú	zhongguoqixiangju	95208
+中国人	Zhōng guó rén	zhongguoren	500000
+中国人大	Zhōng guó rén dà	zhongguorenda	500000
+中国人民大学	Zhōng guó Rén mín Dà xué	zhongguorenmindaxue	29851
+中国人民对外友好协会	Zhōng guó Rén mín Duì wài Yǒu hǎo Xié huì	zhongguorenminduiwaiyouhaoxiehui	105317
+中国人民解放军	Zhōng guó Rén mín Jiě fàng jūn	zhongguorenminjiefangjun	5710
+中国人民解放军海军	Zhōng guó Rén mín Jiě fàng jūn Hǎi jūn	zhongguorenminjiefangjunhaijun	70049
+中国人民解放军空军	Zhōng guó Rén mín Jiě fàng jūn Kōng jūn	zhongguorenminjiefangjunkongjun	87684
+中国人民武装警察部队	Zhōng guó Rén mín Wǔ zhuāng Jǐng chá Bù duì	zhongguorenminwuzhuangjingchabudui	79811
+中国人民银行	Zhōng guó Rén mín Yín háng	zhongguorenminyinhang	22202
+中国人民政治协商会议	Zhōng guó Rén mín Zhèng zhì Xié shāng Huì yì	zhongguorenminzhengzhixieshanghuiyi	10554
+中国人民志愿军	Zhōng guó rén mín zhì yuàn jūn	zhongguorenminzhiyuanjun	30235
+中国人权民运信息中心	Zhōng guó Rén quán Mín yùn Xìn xī Zhōng xīn	zhongguorenquanminyunxinxizhongxin	500000
+中国人权组织	Zhōng guó Rén quán Zǔ zhī	zhongguorenquanzuzhi	500000
+中国日报	Zhōng guó Rì bào	zhongguoribao	25873
+中国商飞	Zhōng guó Shāng fēi	zhongguoshangfei	500000
+中国商用飞机	Zhōng guó Shāng yòng Fēi jī	zhongguoshangyongfeiji	500000
+中国社会科学院	Zhōng guó Shè huì Kē xué yuàn	zhongguoshehuikexueyuan	27077
+中国剩余定理	Zhōng guó shèng yú dìng lǐ	zhongguoshengyudingli	500000
+中国式	Zhōng guó shì	zhongguoshi	30872
+中国时报	Zhōng guó Shí bào	zhongguoshibao	154952
+中国石化	Zhōng guó Shí huà	zhongguoshihua	500000
+中国石油和化学工业协会	Zhōng guó Shí yóu hé Huà xué Gōng yè Xié huì	zhongguoshiyouhehuaxuegongyexiehui	500000
+中国石油天然气集团公司	Zhōng guó Shí yóu Tiān rán qì Jí tuán Gōng sī	zhongguoshiyoutianranqijituangongsi	154969
+中国特色社会主义	Zhōng guó tè sè shè huì zhǔ yì	zhongguoteseshehuizhuyi	500000
+中国天主教爱国会	Zhōng guó Tiān zhǔ jiào Ài guó huì	zhongguotianzhujiaoaiguohui	109618
+中国通	Zhōng guó tōng	zhongguotong	71268
+中国同盟会	Zhōng guó Tóng méng huì	zhongguotongmenghui	53820
+中国文联	Zhōng guó wén lián	zhongguowenlian	44153
+中国文学艺术界联合会	Zhōng guó Wén xué Yì shù jiè Lián hé huì	zhongguowenxueyishujielianhehui	79813
+中国消费者协会	Zhōng guó Xiāo fèi zhě Xié huì	zhongguoxiaofeizhexiehui	85342
+中国小说史略	Zhōng guó Xiǎo shuō Shǐ lüè	zhongguoxiaoshuoshilue	500000
+中国新民党	Zhōng guó Xīn mín dǎng	zhongguoxinmindang	500000
+中国新闻社	Zhōng guó Xīn wén shè	zhongguoxinwenshe	137119
+中国新闻网	Zhōng guó Xīn wén wǎng	zhongguoxinwenwang	500000
+中国移动通信	Zhōng guó Yí dòng Tōng xìn	zhongguoyidongtongxin	87691
+中国银行	Zhōng guó Yín háng	zhongguoyinhang	24236
+中国银行业监督管理委员会	Zhōng guó Yín háng yè Jiān dū Guǎn lǐ Wěi yuán huì	zhongguoyinhangyejianduguanliweiyuanhui	500000
+中国银联	Zhōng guó Yín lián	zhongguoyinlian	154992
+中国伊斯兰教协会	Zhōng guó Yī sī lán jiào Xié huì	zhongguoyisilanjiaoxiehui	109612
+中国游艺机游乐园协会	Zhōng guó Yóu yì jī Yóu lè yuán Xié huì	zhongguoyouyijiyouleyuanxiehui	500000
+中国邮政	Zhōng guó Yóu zhèng	zhongguoyouzheng	154990
+中国政法大学	Zhōng guó Zhèng fǎ Dà xué	zhongguozhengfadaxue	46336
+中国证监会	Zhōng guó Zhèng jiān huì	zhongguozhengjianhui	19639
+中国证券报	Zhōng guó Zhèng quàn bào	zhongguozhengquanbao	500000
+中国证券监督管理委员会	Zhōng guó Zhèng quàn Jiān dū Guǎn lǐ Wěi yuán huì	zhongguozhengquanjianduguanliweiyuanhui	38552
+中国致公党	Zhōng guó Zhì gōng dǎng	zhongguozhigongdang	61250
+中国制造	Zhōng guó zhì zào	zhongguozhizao	500000
+中国中心主义	Zhōng guó zhōng xīn zhǔ yì	zhongguozhongxinzhuyi	500000
+中国中央电视台	Zhōng guó Zhōng yāng Diàn shì tái	zhongguozhongyangdianshitai	101527
+中国作家协会	Zhōng guó Zuò jiā Xié huì	zhongguozuojiaxiehui	40277
+中国作协	Zhōng guó Zuò Xié	zhongguozuoxie	95205
+中国左翼作家联盟	Zhōng guó Zuǒ yì Zuò jiā Lián méng	zhongguozuoyizuojialianmeng	500000
+# Added 11 Dec 2026: the xiang rows of the published zh-Hans v6 pack (向 74 before 想 88), for the previous-character test.
+向	xiàng	xiang	74
+想	xiǎng	xiang	88
+像	xiàng	xiang	190
+相	xiāng	xiang	373
+乡	xiāng	xiang	597
+项	xiàng	xiang	956
+象	xiàng	xiang	990

@@ -1,0 +1,38 @@
+{
+ "contract": "Spelling before fold in form and direct lookups (language-packs-v9)",
+ "doc": "Several spellings can share a fold (hu utálunk 'we hate' / utalunk 'we refer'; utál 'hate' / utal 'refer'). (1) Form -> lemma: when the typed word is not a headword, look its lemmas up in inflections by (language, folded). If any row's word equals the typed word (case-insensitive), use only the lemmas of those rows; otherwise use every lemma of the fold, ordered by lemma. SQL: SELECT lemma, max(word=? COLLATE NOCASE) FROM inflections WHERE language=? AND folded=? GROUP BY lemma ORDER BY 2 DESC, lemma. (2) Direct rows for a word (the typed word, or each lemma in turn): if the word is itself a direct_translations source spelling in any target language (src_word = word, case-insensitive, same src_lang and src_folded), use only the rows with that src_word; otherwise every row of the fold, the typed spelling first. Then the lookup takes the first lemma with direct rows, as before.",
+ "since": "language-packs-v9",
+ "inflections": [
+  {"language": "hu", "folded": "utalunk", "word": "utálunk", "lemma": "utál", "pos": "verb"},
+  {"language": "hu", "folded": "utalunk", "word": "utalunk", "lemma": "utal", "pos": "verb"},
+  {"language": "hu", "folded": "eszunk", "word": "eszünk", "lemma": "eszik", "pos": "verb"},
+  {"language": "hu", "folded": "eszunk", "word": "eszünk", "lemma": "ész", "pos": "noun"},
+  {"language": "es", "folded": "comemos", "word": "comemos", "lemma": "comer", "pos": "verb"},
+  {"language": "de", "folded": "gehst", "word": "gehst", "lemma": "gehen", "pos": "verb"}
+ ],
+ "direct_translations": [
+  {"src_lang": "hu", "src_folded": "utal", "src_word": "utál", "tgt_lang": "es", "tgt_word": "odiar", "rank": 0},
+  {"src_lang": "hu", "src_folded": "utal", "src_word": "utál", "tgt_lang": "en", "tgt_word": "hate", "rank": 0},
+  {"src_lang": "hu", "src_folded": "utal", "src_word": "utal", "tgt_lang": "en", "tgt_word": "refer", "rank": 0},
+  {"src_lang": "es", "src_folded": "comer", "src_word": "comer", "tgt_lang": "en", "tgt_word": "eat", "rank": 0},
+  {"src_lang": "es", "src_folded": "cancion", "src_word": "canción", "tgt_lang": "en", "tgt_word": "song", "rank": 0}
+ ],
+ "cases": [
+  {"language": "hu", "typed": "utálunk", "lemmas": ["utál"]},
+  {"language": "hu", "typed": "utalunk", "lemmas": ["utal"]},
+  {"language": "hu", "typed": "Utálunk", "lemmas": ["utál"]},
+  {"language": "hu", "typed": "eszunk", "lemmas": ["eszik", "ész"]},
+  {"language": "hu", "typed": "eszünk", "lemmas": ["eszik", "ész"]},
+  {"language": "es", "typed": "comemos", "lemmas": ["comer"]},
+  {"language": "de", "typed": "gehst", "lemmas": ["gehen"]}
+ ],
+ "direct_cases": [
+  {"language": "hu", "typed": "utálunk", "target": "es", "targets": ["odiar"]},
+  {"language": "hu", "typed": "utálunk", "target": "en", "targets": ["hate"]},
+  {"language": "hu", "typed": "utalunk", "target": "en", "targets": ["refer"]},
+  {"language": "hu", "typed": "utalunk", "target": "es", "targets": []},
+  {"language": "hu", "typed": "utal", "target": "es", "targets": []},
+  {"language": "es", "typed": "comemos", "target": "en", "targets": ["eat"]},
+  {"language": "es", "typed": "cancion", "target": "en", "targets": ["song"]}
+ ]
+}

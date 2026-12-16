@@ -1,0 +1,81 @@
+<ns0:teiHeader xmlns:ns0="http://www.tei-c.org/ns/1.0" xml:lang="en">
+    <ns0:fileDesc>
+      <ns0:titleStmt>
+        <ns0:title>English - German Ding/FreeDict dictionary</ns0:title>
+        <ns0:author>Frank Richter &lt;frank.richter.tu-chemnitz.de&gt;</ns0:author>
+        <ns0:editor>Einhard Leichtfuß</ns0:editor>
+        <ns0:respStmt>
+          <ns0:resp>Maintainer</ns0:resp>
+          <ns0:name>Einhard Leichtfuß</ns0:name>
+        </ns0:respStmt>
+      </ns0:titleStmt>
+      <ns0:editionStmt>
+        <ns0:edition>1.9-fd1</ns0:edition>
+      </ns0:editionStmt>
+      <ns0:extent>460315 headwords</ns0:extent>
+      <ns0:publicationStmt>
+        <ns0:publisher>FreeDict</ns0:publisher>
+        <ns0:availability status="free">
+          <ns0:p>Copyright (C) Frank Richter &lt;frank.richter.tu-chemnitz.de&gt; 1995 - 2020, Einhard Leichtfuß 2020-2022, Sebastian Humenda 2021</ns0:p>
+          <ns0:p>This dictionary is free software: you can redistribute it and/or modify it under the terms of both the <ns0:ref target="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License, version 3 (GPLv3)</ns0:ref> and the <ns0:ref target="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License, version 3 (AGPLv3)</ns0:ref>, where each of these licenses applies to different parts of this (combined) work.</ns0:p>
+          <ns0:p>This dictionary is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License and the GNU Affero General Public License for more details.</ns0:p>
+          <ns0:p>You should have received a copy of both the GNU General Public License and the GNU Affero General Public License along with this dictionary.  If not, see <ns0:ref target="https://www.gnu.org/licenses/">https://www.gnu.org/licenses/</ns0:ref>.</ns0:p>
+          <ns0:p>The "source form", as defined in both the GPLv3 and AGPLv3, of this dictionary is composed of the original Ding dictionary (licensed <ns0:ref target="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</ns0:ref>+) and the ding2tei-haskell program (licensed AGPLv3+).</ns0:p>
+        </ns0:availability>
+        <ns0:date when="2022-04-15">2022-04-15</ns0:date>
+        <ns0:pubPlace>
+          <ns0:ref>https://freedict.org/</ns0:ref>
+        </ns0:pubPlace>
+      </ns0:publicationStmt>
+      <ns0:notesStmt>
+        <ns0:note type="status">stable</ns0:note>
+      </ns0:notesStmt>
+      <ns0:sourceDesc>
+        <ns0:p>Home: <ns0:ptr target="https://dict.tu-chemnitz.de/" /></ns0:p>
+        <ns0:p>This dictionary was generated from the <ns0:ref target="https://dict.tu-chemnitz.de/">Ding</ns0:ref> dictionary, version 1.9 (2020-12-22) using the <ns0:ref target="https://github.com/freedict/tools/tree/master/importers/ding2tei">ding2tei-haskell</ns0:ref> program.</ns0:p>
+        <ns0:p>The Ding dictionary can be obtained from <ns0:ref target="https://ftp.tu-chemnitz.de/pub/Local/urz/ding/">https://ftp.tu-chemnitz.de/pub/Local/urz/ding/</ns0:ref>.</ns0:p>
+        <ns0:p>The ding2tei-haskell program can be obtained from <ns0:ref target="https://github.com/freedict/tools/tree/master/importers/ding2tei">https://github.com/freedict/tools/tree/master/importers/ding2tei</ns0:ref>.</ns0:p>
+      </ns0:sourceDesc>
+    </ns0:fileDesc>
+    <ns0:encodingDesc>
+      <ns0:projectDesc>
+        <ns0:p>This dictionary comes to you through nice people making it available for free and for good. It is part of the FreeDict project, <ns0:ref target="https://freedict.org/">https://freedict.org/</ns0:ref>. This project aims to make many translating dictionaries available for free. Your contributions are welcome!</ns0:p>
+      </ns0:projectDesc>
+    </ns0:encodingDesc>
+    <ns0:revisionDesc>
+      <ns0:change n="1.8.1-fd0.1" when="2020-09-11" who="#eleichtfuss">
+        <ns0:list type="bulleted">
+          <ns0:head>Version 1.8.1-fd0.1, <ns0:date>2020-09-11</ns0:date>. Changes by <ns0:name>Einhard Leichtfuß</ns0:name>.</ns0:head>
+          <ns0:item>Initial import from Ding (version 1.8.1).</ns0:item>
+          <ns0:item>Fixed many syntax errors and inconsistencies in the Ding dictionary.</ns0:item>
+          <ns0:item>Most explicit Ding annotations are transferred to TEI.</ns0:item>
+          <ns0:item>Several entries per Ding line are given references to one another (@type="see").</ns0:item>
+          <ns0:item>Entries with more than one keyword on the source language side are split up into multiple entries. These are linked using references of @type="syn".</ns0:item>
+        </ns0:list>
+      </ns0:change>
+      <ns0:change n="1.8.1-fd0.2" when="2020-10-14" who="#eleichtfuss">
+        <ns0:list type="bulleted">
+          <ns0:head>Version 1.8.1-fd0.2, <ns0:date>2020-10-14</ns0:date>. Changes by <ns0:name>Einhard Leichtfuß</ns0:name>.</ns0:head>
+          <ns0:item>Identify examples to some entries; add the former to the latter at 'entry/sense/cit[@type="example"]' and remove the examples from the list of regular entries.</ns0:item>
+          <ns0:item>Add annotations that are only implicitly present in the Ding dictionary, such as: {f}, but no {pl} -&gt; {noun}.</ns0:item>
+          <ns0:item>Transfer some annotations within Ding entries (e.g., when "Apfel" is a masculine noun, we may infer that its translation, "apple", is also a noun.</ns0:item>
+          <ns0:item>Fixed some TEI syntax, as per comments from Sebastian Humenda.</ns0:item>
+          <ns0:item>Recognize more types of annotations (notes).</ns0:item>
+        </ns0:list>
+      </ns0:change>
+      <ns0:change n="1.8.1-fd0.2.1" when="2020-10-28" who="#eleichtfuss">
+        <ns0:list type="bulleted">
+          <ns0:head>Version 1.8.1-fd0.2.1, <ns0:date>2020-10-28</ns0:date>. Changes by <ns0:name>Einhard Leichtfuß</ns0:name>.</ns0:head>
+          <ns0:item>Mark units with annotated inflected forms as verbs.</ns0:item>
+        </ns0:list>
+      </ns0:change>
+      <ns0:change n="1.9-fd1" when="2022-04-15" who="#eleichtfuss">
+        <ns0:list type="bulleted">
+          <ns0:head>Version 1.9-fd1, <ns0:date>2022-04-15</ns0:date>. Changes by <ns0:name>Einhard Leichtfuß</ns0:name>.</ns0:head>
+          <ns0:item>Update to Ding version 1.9.</ns0:item>
+          <ns0:item>Unify xr elements by @type. (Previously, each xr element contained exactly one ref element.)</ns0:item>
+        </ns0:list>
+      </ns0:change>
+    </ns0:revisionDesc>
+  </ns0:teiHeader>
+  

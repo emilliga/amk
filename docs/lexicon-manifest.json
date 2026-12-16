@@ -1,0 +1,344 @@
+{
+  "schema_version": 8,
+  "vocabulary_counts": {
+    "de": 174823,
+    "en": 635606,
+    "es": 168114,
+    "fr": 151419,
+    "hu": 120253,
+    "it": 214271,
+    "pt": 141690,
+    "tr": 112754
+  },
+  "translation_terms": {
+    "de": 161089,
+    "en": 161114,
+    "es": 146367,
+    "fr": 127875,
+    "hu": 83343,
+    "it": 97070,
+    "pt": 101722,
+    "tr": 50165
+  },
+  "sense_count": 161114,
+  "etymology_counts": {
+    "de": 39553,
+    "en": 246833,
+    "es": 41218,
+    "fr": 30520,
+    "hu": 25591,
+    "it": 43009,
+    "pt": 31430,
+    "tr": 16648
+  },
+  "sources": [
+    {
+      "code": "en",
+      "language": "English",
+      "file": "kaikki-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 523331798,
+      "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+      "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/English/index.html"
+    },
+    {
+      "code": "fr",
+      "language": "French",
+      "file": "kaikki-fr.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 58232930,
+      "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+      "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/French/index.html"
+    },
+    {
+      "code": "es",
+      "language": "Spanish",
+      "file": "kaikki-es.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 95164223,
+      "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+      "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/Spanish/index.html"
+    },
+    {
+      "code": "de",
+      "language": "German",
+      "file": "kaikki-de.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 98333861,
+      "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+      "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/German/index.html"
+    },
+    {
+      "code": "it",
+      "language": "Italian",
+      "file": "kaikki-it.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 75783149,
+      "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+      "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/Italian/index.html"
+    },
+    {
+      "code": "hu",
+      "language": "Hungarian",
+      "file": "kaikki-hu.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 54416427,
+      "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+      "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+    },
+    {
+      "code": "pt",
+      "language": "Portuguese",
+      "file": "kaikki-pt.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 56809380,
+      "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+      "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+    },
+    {
+      "code": "tr",
+      "language": "Turkish",
+      "file": "kaikki-tr.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+      "bytes": 35119711,
+      "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+      "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+      "edition": "English Wiktionary",
+      "dump_date": "2026-09-02",
+      "extraction_date": "2026-10-03",
+      "license": "CC BY-SA 4.0",
+      "page": "https://kaikki.org/dictionary/Turkish/index.html"
+    }
+  ],
+  "frequency_sources": [
+    {
+      "file": "frequency-es.txt",
+      "bytes": 658626,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+      "sha256": "dcff3ad4316192f4dc4ff7d26e637c6ff314ef1ca0f3f720c5649018a71056c0"
+    },
+    {
+      "file": "frequency-en.txt",
+      "bytes": 622749,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+      "sha256": "5351ff405b1126ef555791dd4d9798a48e3e9a501a9fc481a9da957752cfb458"
+    },
+    {
+      "file": "frequency-de.txt",
+      "bytes": 662497,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+      "sha256": "d9e50546fd7e8b6fe6542a2b33c51d1331092b2a3916ec09f80d97856068705b"
+    },
+    {
+      "file": "frequency-fr.txt",
+      "bytes": 653452,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fr/fr_50k.txt",
+      "sha256": "f81f7c570b6433764da99aa30f4dfb08d81c5926301377b709af23a13b1f9596"
+    },
+    {
+      "file": "frequency-it.txt",
+      "bytes": 653205,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/it/it_50k.txt",
+      "sha256": "bb96cdcb56d28342c1e909db6b2525448b7767136b7e86a2ccc649a1be66fc19"
+    },
+    {
+      "file": "frequency-hu.txt",
+      "bytes": 698652,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/hu/hu_50k.txt",
+      "sha256": "b765780a1277c3b1e326205c972b1ea1631732ec54ab489d13d21618ceab4fec"
+    },
+    {
+      "file": "frequency-pt.txt",
+      "bytes": 652361,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt/pt_50k.txt",
+      "sha256": "f97704382f97273ff59488b1885e7ac90d20f81fd92e5fbad3e3ce43633f495c"
+    },
+    {
+      "file": "eng-deu.tar.xz",
+      "bytes": 16742600,
+      "url": "https://download.freedict.org/dictionaries/eng-deu/1.9-fd1/freedict-eng-deu-1.9-fd1.src.tar.xz",
+      "sha256": "83a02d8eace3fbb460fa96c32c2d964a9bc1e1a63ea754021ac33042ee2d1d5f"
+    },
+    {
+      "file": "eng-fra.tar.xz",
+      "bytes": 212948,
+      "url": "https://download.freedict.org/dictionaries/eng-fra/0.1.6/freedict-eng-fra-0.1.6.src.tar.xz",
+      "sha256": "22dd26b7ff92007042ced20c2379bd3b182019758c3d58318c24e99206765d0b"
+    },
+    {
+      "file": "eng-hun.tar.xz",
+      "bytes": 1869568,
+      "url": "https://download.freedict.org/dictionaries/eng-hun/0.2.1/freedict-eng-hun-0.2.1.src.tar.xz",
+      "sha256": "f2aa642f38f0bade92c5ba9381324933024413590749a874e78a321f9d6f7a0e"
+    },
+    {
+      "file": "eng-ita.tar.xz",
+      "bytes": 2962524,
+      "url": "https://download.freedict.org/dictionaries/eng-ita/2025.11.23/freedict-eng-ita-2025.11.23.src.tar.xz",
+      "sha256": "8d3d4d353d0e28fbe973d07396c20a9cc50d13a1703a10641f6053eb26cb076f"
+    },
+    {
+      "file": "eng-por.tar.xz",
+      "bytes": 354072,
+      "url": "https://download.freedict.org/dictionaries/eng-por/0.3/freedict-eng-por-0.3.src.tar.xz",
+      "sha256": "9f02957f38ee97f711592de4542fc1e6e5c4fe82c11159c05fd69f4bd203ea94"
+    },
+    {
+      "file": "eng-spa.tar.xz",
+      "bytes": 3715012,
+      "url": "https://download.freedict.org/dictionaries/eng-spa/2025.11.23/freedict-eng-spa-2025.11.23.src.tar.xz",
+      "sha256": "dd724fb48c5701395c15d7d648a9e6f6b75d6ff4269e465dce6d3a292700198d"
+    },
+    {
+      "file": "frequency-README.md",
+      "bytes": 913,
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/README.md",
+      "sha256": "a92fcc50e27f7b2d5860ec1c1ce794dc4c892d945bfa4c8c3136cdfd213ee710"
+    },
+    {
+      "file": "frequency-es-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_full.txt",
+      "bytes": 14547688,
+      "sha256": "b4794c425f3500c21a0ff9367175e36795a978c928a36670e9ad6ae206fb7728"
+    },
+    {
+      "file": "frequency-en-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_full.txt",
+      "bytes": 19977552,
+      "sha256": "7fea67ab954e2c01df6c608c9826e594cf36f8823b3243554f88245fb75dc506"
+    },
+    {
+      "file": "frequency-de-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_full.txt",
+      "bytes": 17479451,
+      "sha256": "a5fc13f4efaaf70fd9226d11295fd3cd4c2264852ee1fad22c0abaf64acec8dc"
+    },
+    {
+      "file": "frequency-fr-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fr/fr_full.txt",
+      "bytes": 10161151,
+      "sha256": "dda23c3025fc195b3a7996af26371dcf3abd1aa2cd7218dbbb7c92a49780ab0c"
+    },
+    {
+      "file": "frequency-it-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/it/it_full.txt",
+      "bytes": 9677728,
+      "sha256": "b23b0c6a3f59c1da1c7caa667b9df5699e95323fee20a05f343c7d7dae73c4be"
+    },
+    {
+      "file": "frequency-hu-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/hu/hu_full.txt",
+      "bytes": 46693881,
+      "sha256": "d97b4e6017f16b1c0fc5c9bbb8a89e013adffd966c258951ed9067e0e0439689"
+    },
+    {
+      "file": "frequency-pt-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt/pt_full.txt",
+      "bytes": 9531379,
+      "sha256": "21ac5ba5840001d522f2a7b91cc7cd0b25d24a8dcea3ecf997277662859b8f2f"
+    },
+    {
+      "file": "frequency-tr-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/tr/tr_full.txt",
+      "sha256": "62fed3d295a3250920f8a151f597cb28208633b6ff6e7bff90faed51ee86a9a5",
+      "bytes": 29715432,
+      "license": "CC BY-SA 4.0",
+      "ranking_only": true
+    }
+  ],
+  "notice": "Translation terms share a labeled source-entry sense, never just an English spelling. Community/extraction errors remain possible; missing sense-specific translations are not filled by guessing.",
+  "database_sha256": "50853561ce1012aeedc0f1d7fb1a1b7f5e7fc2e20b7745d10942a6549b6ae434",
+  "dataset_id": "50853561ce1012ae",
+  "database_bytes": 912728064,
+  "compressed_bytes": 260285106,
+  "parts": [
+    {
+      "file": "lexicon-001.gzpart",
+      "bytes": 33554432,
+      "sha256": "3be452115165629f44f36a8443be03da132dc5fe1cf83aaec8db46dddf2ebeb5"
+    },
+    {
+      "file": "lexicon-002.gzpart",
+      "bytes": 33554432,
+      "sha256": "f4c3b7580da5f81023ba8444e7f77f3758769a0b30b3aa16f06c5c2ae9bb3d8f"
+    },
+    {
+      "file": "lexicon-003.gzpart",
+      "bytes": 33554432,
+      "sha256": "89daa5d0940021ad3241b535c60e7720a5427011e9781de682c0d9b8e76fd7fb"
+    },
+    {
+      "file": "lexicon-004.gzpart",
+      "bytes": 33554432,
+      "sha256": "257f6dc6d7b008afa1d68973f72b7cb30355b0f445fd6e88312d5582cf3db6db"
+    },
+    {
+      "file": "lexicon-005.gzpart",
+      "bytes": 33554432,
+      "sha256": "6476231f134b75ba6fa561e35b98de590dd568258db1f4004e850ac5764d756e"
+    },
+    {
+      "file": "lexicon-006.gzpart",
+      "bytes": 33554432,
+      "sha256": "7099e96ac35228f303de18c72afdb453930a88165ff8568814704380fd9a8b47"
+    },
+    {
+      "file": "lexicon-007.gzpart",
+      "bytes": 33554432,
+      "sha256": "64d5c8ed3b77547c62d556093fd854b5e96154cb1dc5579a5e7853544a0e0b47"
+    },
+    {
+      "file": "lexicon-008.gzpart",
+      "bytes": 25404082,
+      "sha256": "b46fa1d440abf357e318d3c216cd672ce7b123e06a814cda33c2482593bfc1f0"
+    }
+  ],
+  "quality_review_sha256": "3c7abcfc77637dea0af5ec9b297a43b1c5ed01ba288e0a43075d03b65c11d021",
+  "native_pos_records": 1154398,
+  "inflection_counts": {
+    "de": 50660,
+    "en": 255635,
+    "es": 158590,
+    "fr": 106106,
+    "hu": 26579,
+    "it": 163017,
+    "pt": 80389,
+    "tr": 12418
+  },
+  "contractions": 39
+}

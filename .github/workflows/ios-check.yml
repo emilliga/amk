@@ -1,0 +1,39 @@
+name: iOS build and tests
+
+on:
+  workflow_dispatch:
+  workflow_call:
+  push:
+    paths: ['ios/**', 'assets/**', '.github/workflows/ios-*.yml', 'scripts/ios-*.py']
+  pull_request:
+    paths: ['ios/**', 'assets/**', '.github/workflows/ios-*.yml', 'scripts/ios-*.py']
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    runs-on: xcode-27
+    # Allow time to boot the simulator and run the complete UI gate.
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Apple toolchain
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+      - name: Build app and keyboard and run XCTest
+        run: bash ios/mac-build.sh
+      - name: Preserve build log and test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: AMK-iOS-check-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            build/mac/*.log
+            build/mac/*.xcresult
+            build/mac/*.ips
+            build/mac/*.crash
+            build/mac/attachments/**
+          if-no-files-found: ignore
+          retention-days: 7

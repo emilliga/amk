@@ -1,0 +1,51 @@
+[
+  {
+    "file": "01-silhouette.jpg",
+    "sha256": "70345f8ee0f76d00aad175e724552629cf3b0ed779ca573b0679a228f63c682b",
+    "bytes": 155625,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "02-parfum.jpg",
+    "sha256": "b1f7ddd477f13de39ca2d5d8ef1e9947096f4b20a4dbb1c6f228bea273f2bc19",
+    "bytes": 144426,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "03-amazing.jpg",
+    "sha256": "1ee670938f2ded444b6f8e4841db11ed24cbe7461d848dcb71efd9ecb7cce234",
+    "bytes": 129817,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "04-ojala.jpg",
+    "sha256": "6ff96d2bb78969bf1440ebc0ee8a502e0f414af9ae6e92ba5801d5aed30f3c39",
+    "bytes": 130340,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "05-meanings.jpg",
+    "sha256": "a8bdf4bda9146ecaff51a73acd5a913efd92263279470b7a2e61afbc78acbe9a",
+    "bytes": 131551,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "06-languages.jpg",
+    "sha256": "aa3ed09906ffed454ded2a373b13b4baf4b6c8911ac38c8f5eb457396638fc40",
+    "bytes": 72899,
+    "width": 917,
+    "height": 2048
+  },
+  {
+    "file": "07-setup.jpg",
+    "sha256": "2f57c3d873597e6706f428bb418795afc60e370135cece67f62a07b453dba6c8",
+    "bytes": 155653,
+    "width": 917,
+    "height": 2048
+  }
+]

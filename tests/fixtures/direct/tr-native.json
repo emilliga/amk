@@ -1,0 +1,213 @@
+[
+ {
+  "word": "maymun",
+  "lang_code": "tr",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Küçük ila orta cüsseli, genellikle uzun kuyruklu, çoğunluğu ağaçta ve tropik ormanlarda yaşayan primat."
+    ],
+    "raw_tags": [
+     "primatlar"
+    ]
+   },
+   {
+    "glosses": [
+     "Hareketli ve çevik kişi (genellikle çocuk)."
+    ],
+    "tags": [
+     "informal",
+     "pejorative"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Almanca",
+    "word": "Affe",
+    "sense": "primat",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "Almanca",
+    "word": "Äffin",
+    "sense": "primat",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Fransızca",
+    "word": "singe",
+    "sense": "primat"
+   },
+   {
+    "lang_code": "en",
+    "lang": "İngilizce",
+    "word": "monkey",
+    "sense": "primat"
+   },
+   {
+    "lang_code": "es",
+    "lang": "İspanyolca",
+    "word": "mono",
+    "sense": "primat"
+   },
+   {
+    "lang_code": "it",
+    "lang": "İtalyanca",
+    "word": "scimmia",
+    "sense": "primat"
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Macarca",
+    "word": "majom",
+    "sense": "primat"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portekizce",
+    "word": "macaco",
+    "sense": "primat"
+   }
+  ]
+ },
+ {
+  "word": "ev",
+  "lang_code": "tr",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "bir kişinin veya ailenin içinde yaşadığı yer, içinde insanların yaşadığı, çevresi duvarlarla çevrili, odalara bölünmüş, kendine ait çatısı ve bazen de bahçesi olan ahşap, toprak veya betonarme yapı."
+    ]
+   },
+   {
+    "glosses": [
+     "aile"
+    ],
+    "tags": [
+     "metaphoric"
+    ],
+    "raw_tags": [
+     "aile"
+    ]
+   },
+   {
+    "glosses": [
+     "soy"
+    ],
+    "tags": [
+     "obsolete"
+    ],
+    "raw_tags": [
+     "sosyoloji"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Almanca",
+    "word": "Haus",
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Fransızca",
+    "word": "chez-soi"
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Fransızca",
+    "word": "domicile"
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Fransızca",
+    "word": "logis"
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Fransızca",
+    "word": "maison"
+   },
+   {
+    "lang_code": "en",
+    "lang": "İngilizce",
+    "word": "house"
+   },
+   {
+    "lang_code": "en",
+    "lang": "İngilizce",
+    "word": "home"
+   },
+   {
+    "lang_code": "es",
+    "lang": "İspanyolca",
+    "word": "casa",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "es",
+    "lang": "İspanyolca",
+    "word": "residencia",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "es",
+    "lang": "İspanyolca",
+    "word": "techo",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "it",
+    "lang": "İtalyanca",
+    "word": "abitazione"
+   },
+   {
+    "lang_code": "it",
+    "lang": "İtalyanca",
+    "word": "casa",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Macarca",
+    "word": "ház"
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Macarca",
+    "word": "lakás"
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Macarca",
+    "word": "otthon"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portekizce",
+    "word": "casa"
+   }
+  ]
+ }
+]

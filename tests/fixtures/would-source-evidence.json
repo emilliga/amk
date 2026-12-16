@@ -1,0 +1,1712 @@
+{
+  "source_url": "https://kaikki.org/dictionary/English/meaning/w/wo/would.jsonl",
+  "fetched_on": "2026-10-20",
+  "source_sha256": "6fa29c1ffec3fd5e47eab69a85470fb3f24cb5350aa60b62c735461857c2a73e",
+  "license": "CC BY-SA 4.0; Wiktionary contributors via Kaikki/Wiktextract",
+  "entries": [
+    {
+      "word": "would",
+      "pos": "verb",
+      "translations": [
+        {
+          "lang": "Arabic",
+          "code": "ar",
+          "lang_code": "ar",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Arabic",
+          "code": "ar",
+          "lang_code": "ar",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the windows!- !سنكون أكثر دفئًا إذا لم تفتح النافذة"
+        },
+        {
+          "lang": "Assamese",
+          "code": "as",
+          "lang_code": "as",
+          "sense": "indicating an action or state that is conditional on another",
+          "roman": "hẽten",
+          "word": "হেঁতেন"
+        },
+        {
+          "lang": "Assamese",
+          "code": "as",
+          "lang_code": "as",
+          "sense": "indicating an action or state that is conditional on another",
+          "roman": "hoy",
+          "word": "হয়"
+        },
+        {
+          "lang": "Early Assamese",
+          "code": "as",
+          "lang_code": "as",
+          "sense": "indicating an action or state that is conditional on another",
+          "roman": "honte",
+          "word": "হন্তে"
+        },
+        {
+          "lang": "Catalan",
+          "code": "ca",
+          "lang_code": "ca",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Catalan",
+          "code": "ca",
+          "lang_code": "ca",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Estariem més calents si no haguessis obert la finestra!"
+        },
+        {
+          "lang": "Czech",
+          "code": "cs",
+          "lang_code": "cs",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use conditional tense of být + infinitive"
+        },
+        {
+          "lang": "Czech",
+          "code": "cs",
+          "lang_code": "cs",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Bylo by nám tepleji"
+        },
+        {
+          "lang": "Czech",
+          "code": "cs",
+          "lang_code": "cs",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "kdybyste neotevřeli okno!"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action or state that is conditional on another",
+          "tags": [
+            "past"
+          ],
+          "word": "zou",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action or state that is conditional on another",
+          "tags": [
+            "past"
+          ],
+          "word": "zouden",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - We zouden warmer zijn als je het raam niet had geopend!"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Ni estus pli varmaj se ci ne malfermus la fenestron!"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional mood"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Meillä olisi lämpimämpää"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "jos et olisi avannut ikkunaa!"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Nous aurions plus chaud si tu n'avais pas ouvert la fenêtre !"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the subjunctive mood or \"würde + infinitive"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Uns wäre wärmer"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "wenn du das Fenster nicht geöffnet hättest!"
+        },
+        {
+          "lang": "Ancient Greek",
+          "code": "grc",
+          "lang_code": "grc",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the optative mood + ἄν (án)"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "-na"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "-ne"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "-ná"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "-né"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "It would be warmer if you hadn't opened the window! - Melegebb volna"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "ha nem nyitottad volna ki az ablakot!"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Staremmo più al caldo se tu non avessi aperto la finestra!"
+        },
+        {
+          "lang": "Latin",
+          "code": "la",
+          "lang_code": "la",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the imperfect subjunctive"
+        },
+        {
+          "lang": "Latin",
+          "code": "la",
+          "lang_code": "la",
+          "sense": "indicating an action or state that is conditional on another",
+          "english": "that",
+          "translation": "that",
+          "note": "We hoped the slave would carry the wine. - Sperabamus ut servus vinum portaret."
+        },
+        {
+          "lang": "Lithuanian",
+          "code": "lt",
+          "lang_code": "lt",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the subjunctive mood"
+        },
+        {
+          "lang": "Lithuanian",
+          "code": "lt",
+          "lang_code": "lt",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Mums būtų šilčiau"
+        },
+        {
+          "lang": "Lithuanian",
+          "code": "lt",
+          "lang_code": "lt",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "jei nebūtum atidaręs lango!"
+        },
+        {
+          "lang": "Polish",
+          "code": "pl",
+          "lang_code": "pl",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense (-by-)"
+        },
+        {
+          "lang": "Polish",
+          "code": "pl",
+          "lang_code": "pl",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "by"
+        },
+        {
+          "lang": "Polish",
+          "code": "pl",
+          "lang_code": "pl",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Byłoby nam cieplej"
+        },
+        {
+          "lang": "Polish",
+          "code": "pl",
+          "lang_code": "pl",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "gdybyś nie otworzył okna!"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "use the conditional tense"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Estaríamos sentindo mais calor se não tivesses aberto a janela!"
+        },
+        {
+          "lang": "Romanian",
+          "code": "ro",
+          "lang_code": "ro",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense of avea + infinitive"
+        },
+        {
+          "lang": "Romanian",
+          "code": "ro",
+          "lang_code": "ro",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "avea"
+        },
+        {
+          "lang": "Romanian",
+          "code": "ro",
+          "lang_code": "ro",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Ne-ar fi mai cald dacă n-ai fi deschis fereastra!"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense (бы)"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Нам было бы теплее"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "если бы ты не открыл окно!"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - ¡Tendríamos más calor si no hubieras abierto la ventana!"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "skulle"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Vi skulle vara varmare om du inte hade öppnat fönstret!"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "Use the aorist past tense"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action or state that is conditional on another",
+          "note": "We would be warmer if you hadn't opened the window! - Pencereyi açmasaydınız"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action or state that is conditional on another",
+          "word": "daha sıcak olurduk!"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "tags": [
+            "past"
+          ],
+          "word": "zou",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "tags": [
+            "past"
+          ],
+          "word": "zouden",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "We sat on the bench asking ourselves if the bus would be too late this time. - We zaten op de bank ons afvragend of de bus deze keer te laat zou zijn."
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the future tense"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Ni sidis sur la benko nin demandante"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "ĉu la buso malfruos ĉi tiun fojon."
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the conditional mood"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Istuimme rannalla miettien"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "tulisiko linja-auto tämän kerran myöhässä."
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Nous nous assîmes sur le banc"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "nous demandant si l'autobus serait en retard cette fois."
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the subjunctive mood"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Wir saßen auf der Bank und fragten uns"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "ob der Bus diesmal zu spät käme."
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the future or present tense with -e"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - A padon ültünk"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "és azon gondolkoztunk"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "hogy ezúttal elkésik-e a busz."
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the conditional perfect tense"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Ci sedemmo sulla panchina"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "domandandoci se il bus sarebbe in ritardo questa volta."
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the conditional tense (futuro do pretérito)"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Sentamo-nos ao banco"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "perguntando-nos se o ônibus/autocarro chegaria tarde desta vez."
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use the future tense with (ли)"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Мы сидели на скамейке и гадали"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "опоздает ли автобус."
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "conditional tense"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Nos sentamos en el banco"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "preguntándonos si el autobús llegaría tarde esta vez"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "skulle"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Vi satt på bänken och undrade om bussen skulle bli sen den här gången."
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "Use -ip/-ıp/-up/-üp and the negative prospective particle with the definitive accusative"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "word": "We sat on the bench"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating a possible (but not definite) future action or state",
+          "note": "wondering if the bus would be late this time. - Otobüsün bu sefer geç kalıp kalmayacağını merak ederek bankta oturduk."
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that was planned or intended",
+          "tags": [
+            "past"
+          ],
+          "word": "zou",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that was planned or intended",
+          "tags": [
+            "past"
+          ],
+          "word": "zouden",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said that he would be right back. - De ober zei dat hij meteen terug zou keren."
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the future tense"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - La kelnero diris"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "ke li tuj revenos."
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the present tense or omit the subject and use the active present participle with a possessive suffix congruent with the subject"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Tarjoilija sanoi"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "että hän palaa pian."
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "Tarjoilija sanoi palaavansa pian."
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Le garçon dit qu'il reviendrait tout de suite."
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use either the Subjunctive I or II form of the verb"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "or würde + infinitive"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Der Kellner sagte"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "er sei sofort wieder da."
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the future or present tense"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - A pincér azt mondta"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "hogy mindjárt visszajön."
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the conditional perfect tense"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Il cameriere disse che ritornerebbe subito."
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the conditional tense"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - O garçom disse que retornaria logo."
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the future tense"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Официант сказал"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "что скоро вернется."
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "conditional tense"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - El camarero dijo que volvería enseguida."
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action in the past that was planned or intended",
+          "word": "skulle"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Kyparen sa att han strax skulle komma tillbaka."
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "Use the prospective personal participle with the definitive accusative"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that was planned or intended",
+          "note": "The waiter said he would be right back. - Garson hemen geri geleceğini söyledi."
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the past tense with voorheen or vroeger"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - 's winters zaten we vroeger bij het gat in het bevroren meer en visten we urenlang."
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use antaŭe and the past tense"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - En la vintro"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "ni antaŭe sidis apud la truo sur la frostiĝinta lago kaj antaŭe fiŝkaptis dum horoj."
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the adessive case with the construction oli tapana"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - Talvisin meillä oli tapana istua jäisen järven avannon vieressä ja kalastaa tuntikausia."
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the imperfect tense"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - En hiver"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "nous nous asseyions près du trou sur le lac gelé et pêchions pendant des heures."
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the preterite tense and immer for emphasis on the repetitive nature"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - Winters saßen wir immer um das Loch auf dem zugefrorenen See und angelten stundenlang."
+        },
+        {
+          "lang": "Ancient Greek",
+          "code": "grc",
+          "lang_code": "grc",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use imperfect tense alone or past tense with ἄν (án)"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the past tense"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - Minden télen órákat ültünk a jégen a lyuk mellett"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "és halásztunk."
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the imperfect tense"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - D'inverno"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "ci sedevamo presso il buco sul lago ghiacciato e pescavamo per ore."
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the imperfect tense"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - No inverno"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "sentávamo-nos perto do buraco no lago congelado e pescávamos por horas."
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the past tense of the verb in the imperfective aspect"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - Зимой мы сидели у лунки на замерзшем озере и часами рыбачили."
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use of the imperfect tense"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - En invierno"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "nos sentábamos cerca del agujero en el lago congelado y pescábamos durante horas."
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use 'brukade' and the infinitive of the verb"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Swedish",
+          "code": "sv",
+          "lang_code": "sv",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - På vintrarna brukade vi sitta vid vaken i den frusna sjön och brukade fiska i flera timmar."
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "Use the aorist past tense"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "word": "In the winters"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "we would sit by the hole on the frozen lake and fish for hours. - Kışın"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "indicating an action in the past that happened repeatedly or commonly",
+          "note": "donmuş göldeki deliğin yanında oturup saatlerce balık tutardık."
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "tags": [
+            "past"
+          ],
+          "word": "zou",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "tags": [
+            "past"
+          ],
+          "word": "zouden",
+          "raw_tags": [
+            "of zullen"
+          ]
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "word": "gelieve"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Zou u a.u.b. de TV kunnen uitzetten"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "word": "Gelieve de TV uit te schakelen"
+        },
+        {
+          "lang": "Dutch",
+          "code": "nl",
+          "lang_code": "nl",
+          "sense": "used to express a polite request",
+          "word": "a.u.b."
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "used to express a polite request",
+          "word": "bonvoli"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Bonvolu malŝalti la televidon"
+        },
+        {
+          "lang": "Esperanto",
+          "code": "eo",
+          "lang_code": "eo",
+          "sense": "used to express a polite request",
+          "word": "mi petas?"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "used to express a polite request",
+          "note": "Use the conditional"
+        },
+        {
+          "lang": "Finnish",
+          "code": "fi",
+          "lang_code": "fi",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? — Sulkisitko television?"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "word": "vouloir"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "word": "veuillez"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "tags": [
+            "imperative"
+          ],
+          "word": "pouvoir"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Pourrais-tu éteindre la télé"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "tags": [
+            "informal"
+          ],
+          "word": "s'il te plaît?"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "word": "Pourriez-vous"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "word": "Veuillez éteindre la télévision"
+        },
+        {
+          "lang": "French",
+          "code": "fr",
+          "lang_code": "fr",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "s'il vous plaît?"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "used to express a polite request",
+          "note": "Use the conditional paraphrase employing würden"
+        },
+        {
+          "lang": "German",
+          "code": "de",
+          "lang_code": "de",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Würden Sie bitte den Fernseher ausschalten?"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "used to express a polite request",
+          "note": "Use the conditional"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? Kikapcsolnád a tv-t?"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "used to express a polite request",
+          "word": "Megtennéd"
+        },
+        {
+          "lang": "Hungarian",
+          "code": "hu",
+          "lang_code": "hu",
+          "sense": "used to express a polite request",
+          "word": "hogy kikapcsolod a tv-t?"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "used to express a polite request",
+          "word": "volere"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Vuoi spegnere la tivù"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "used to express a polite request",
+          "tags": [
+            "error-misspelling",
+            "informal"
+          ],
+          "word": "per favore?"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "used to express a polite request",
+          "word": "Vuole spegnere la televisione"
+        },
+        {
+          "lang": "Italian",
+          "code": "it",
+          "lang_code": "it",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "per favore?"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "word": "por favor"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Podes desligar a televisão/TV"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "tags": [
+            "informal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "word": "Poderia desligar a televisão"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "note": "Faria a gentileza de desligar a televisão"
+        },
+        {
+          "lang": "Portuguese",
+          "code": "pt",
+          "lang_code": "pt",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "used to express a polite request",
+          "note": "Use the conditional parafrase with negative or imperative with пожалуйста"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Телевизор не выключите?"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "used to express a polite request",
+          "word": "Выключите"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "used to express a polite request",
+          "word": "пожалуйста"
+        },
+        {
+          "lang": "Russian",
+          "code": "ru",
+          "lang_code": "ru",
+          "sense": "used to express a polite request",
+          "word": "телевизор."
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "word": "por favor"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - ¿Podrías apagar la televisión/telé"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "tags": [
+            "error-misspelling",
+            "informal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "word": "¿Podría usted apagar la televisión"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "note": "Me haría el favor de apagar la televisión"
+        },
+        {
+          "lang": "Spanish",
+          "code": "es",
+          "lang_code": "es",
+          "sense": "used to express a polite request",
+          "tags": [
+            "formal"
+          ],
+          "word": "por favor?"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "used to express a polite request",
+          "note": "Use the aorist present tense"
+        },
+        {
+          "lang": "Turkish",
+          "code": "tr",
+          "lang_code": "tr",
+          "sense": "used to express a polite request",
+          "note": "Would you please turn off the TV? - Televizyonu lütfen kapatır mısın?"
+        }
+      ]
+    }
+  ]
+}

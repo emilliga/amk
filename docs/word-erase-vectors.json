@@ -1,0 +1,27 @@
+{
+  "doc": "Word erase (rc45 undo arrow, owner 3 Dec 2026: 'if the user clicks it after typing a word, it should remove the whole word, if there is a sentence and the user clicks it erases word by word'). Once the keyboard's own undo steps are used up, each tap of the arrow erases one word. 'text' is the field with the cursor at '‸'. 'steps' is the field after each tap, until nothing is left to erase; then the arrow hides. Rules: (1) cursor inside a word or at its start: that whole word, plus one space so no double space is left; (2) otherwise the word before the cursor, the spaces typed after it and the spaces before it, so the text ends at the previous word; (3) a word is a run of non-space characters: attached punctuation goes with it, contractions are one word, combining marks (decomposed accents, Devanagari signs) stay in their word; (4) Han, kana and CJK punctuation: one character per tap; (5) a line break is erased on its own. With a selection, or nothing but spaces before the cursor, the arrow is hidden. Read in place by WordEraseTest.java (Android) and AMKCoreTests.swift testWordEraseVectors (iOS).",
+  "cursor": "‸",
+  "cases": [
+    {"name": "b: a word just typed, with its space", "text": "hello world ‸", "steps": ["hello‸", "‸"]},
+    {"name": "b: a word just typed, no space", "text": "hello‸", "steps": ["‸"]},
+    {"name": "d: a sentence, word by word", "text": "I don't see any‸", "steps": ["I don't see‸", "I don't‸", "I‸", "‸"]},
+    {"name": "c: inside a word", "text": "I don't s‸ee any", "steps": ["I don't ‸any", "I don't ‸", "I‸", "‸"]},
+    {"name": "c: at a word's start", "text": "one ‸two three", "steps": ["one ‸three", "one ‸", "‸"]},
+    {"name": "c: the first word", "text": "he‸llo world", "steps": ["‸world", "‸"]},
+    {"name": "mid-sentence, after a word", "text": "one two‸ three", "steps": ["one‸ three", "‸ three"]},
+    {"name": "f: punctuation goes with its word", "text": "Hello, (world)!‸", "steps": ["Hello,‸", "‸"]},
+    {"name": "f: contractions are one word", "text": "we're here, aren't we?‸", "steps": ["we're here, aren't‸", "we're here,‸", "we're‸", "‸"]},
+    {"name": "hu: accented words", "text": "Szép napot kívánok ‸", "steps": ["Szép napot‸", "Szép‸", "‸"]},
+    {"name": "hu: inside an accented word", "text": "kí‸vánok holnap", "steps": ["‸holnap", "‸"]},
+    {"name": "hu: decomposed accent stays with its word", "text": "a szép‸", "steps": ["a‸", "‸"]},
+    {"name": "hi: Devanagari words", "text": "नमस्ते दुनिया‸", "steps": ["नमस्ते‸", "‸"]},
+    {"name": "hi: inside a Devanagari word", "text": "नम‸स्ते जी", "steps": ["‸जी", "‸"]},
+    {"name": "hi: danda goes with its word", "text": "राम घर गया।‸", "steps": ["राम घर‸", "राम‸", "‸"]},
+    {"name": "f: Chinese, one character per tap", "text": "你好世界‸", "steps": ["你好世‸", "你好‸", "你‸", "‸"]},
+    {"name": "f: Japanese with CJK punctuation", "text": "はい。‸", "steps": ["はい‸", "は‸", "‸"]},
+    {"name": "line break on its own", "text": "Hi\nthere‸", "steps": ["Hi\n‸", "Hi‸", "‸"]},
+    {"name": "a: empty field, hidden", "text": "‸", "steps": []},
+    {"name": "a: only spaces before the cursor, hidden", "text": "  ‸", "steps": []},
+    {"name": "a: a selection, hidden", "text": "hello ‸", "selected": "world", "steps": []}
+  ]
+}

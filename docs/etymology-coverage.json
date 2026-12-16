@@ -1,0 +1,23 @@
+{
+  "dictionary_notes_by_word_language": {
+    "en": 246833,
+    "de": 39553,
+    "es": 41218,
+    "fr": 30520,
+    "it": 43009,
+    "hu": 25591,
+    "pt": 31430,
+    "tr": 16648
+  },
+  "display_languages": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "hu",
+    "pt",
+    "tr"
+  ],
+  "policy": "Curated stories fully translated; other dictionary notes remain visible with an explicit English-source label. Full source-note translation remains pending."
+}

@@ -1,0 +1,36 @@
+{
+  "description": "Sources of the Thai pack candidate (scripts/build-wiktionary-pack.py --code th), checked by SHA-256 before use. Owner, 12 Dec 2026: \"Build a thai ... dictionary and respective keyboard\".",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "th",
+      "file": "kaikki/en-th.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 8645753,
+      "sha256": "fcd83d053ccc7856192ba785fe8be00eaf9b8e50ff1efbc97b2a8758a34f2c2c",
+      "downloaded": "2026-12-14T11:23:00Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "th",
+      "file": "frequency/frequency-th-50k.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/th/th_50k.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018); no full list exists for Thai",
+      "bytes": 1504712,
+      "sha256": "20e7052f2d64222e1420c5d0b4ed6b68cd6290f0cf8b908d8bc6b0af781b6083",
+      "downloaded": "2026-12-14T11:23:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "note": "the same file as in new-language-sources-nordic.json"
+    }
+  ]
+}

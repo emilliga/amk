@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AMK App Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; diagram and raw-data panels may scroll sideways inside themselves. */
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#1c2a2a; --muted:#5b6b69; --line:#dcd7cc;
+  --teal:#03605f; --gold:#a77b1f; --code-bg:#eef1ee;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1716; --surface:#16211f; --ink:#e6ece9; --muted:#9db0ac; --line:#2a3836; --teal:#4fb3ad; --gold:#d9b25a; --code-bg:#1b2826; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1716; --surface:#16211f; --ink:#e6ece9; --muted:#9db0ac; --line:#2a3836; --teal:#4fb3ad; --gold:#d9b25a; --code-bg:#1b2826; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+.wrap{max-width:900px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:2.2rem}
+h2{font-size:1.45rem;color:var(--teal)}
+h3{font-size:1.05rem}
+p{margin:0;max-width:65ch}
+.lede{color:var(--muted);font-size:1.05rem}
+.eyebrow{font:600 .75rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+section{display:flex;flex-direction:column;gap:14px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .72rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+code,pre{font-family:var(--mono);font-size:.84rem}
+code{background:var(--code-bg);padding:1px 5px;border-radius:4px}
+pre{margin:0;padding:14px 16px;background:var(--code-bg);overflow-x:auto;line-height:1.5;border-radius:10px;border:1px solid var(--line)}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.part{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.part .n{font:700 1.4rem/1 var(--display);color:var(--teal);font-variant-numeric:tabular-nums}
+.part p{font-size:.9rem;color:var(--muted)}
+.flag{border-left:3px solid var(--gold);padding:10px 14px;background:var(--surface);border-radius:0 8px 8px 0}
+.mermaid{background:var(--surface)}
+a{color:var(--teal)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:10px">
+  <span class="eyebrow">AMK · how it works · 1 December 2026</span>
+  <h1>AMK App Map</h1>
+  <p class="lede">A map of the Adaptive Multilingual Keyboard: what runs on the phone, what runs in the cloud, and what a dictionary file looks like inside, with real rows from the published Spanish and Chinese packs (language-packs-v6).</p>
+</header>
+
+<section>
+  <h2>The four parts</h2>
+  <div class="parts">
+    <div class="part"><span class="eyebrow">Android</span><span class="n">73 files</span><p>Java, about 7,100 lines in <code>src/com/emili/adaptivekeyboard</code>. The keyboard service, setup screens and dictionary readers.</p></div>
+    <div class="part"><span class="eyebrow">iPhone</span><span class="n">41 files</span><p>Swift, about 8,000 lines. <code>ios/Keyboard</code> is the keyboard extension, <code>ios/App</code> the app, <code>ios/Shared</code> the code both use.</p></div>
+    <div class="part"><span class="eyebrow">Cloud gateway</span><span class="n">19 files</span><p>Node.js, about 3,500 lines in <code>services/phrase-translation</code>. It runs on Google Cloud Run and passes phrases to Google Cloud Translation.</p></div>
+    <div class="part"><span class="eyebrow">Build scripts</span><span class="n">61 files</span><p>Python and PowerShell, about 5,700 lines in <code>scripts</code>. They turn Wiktionary dumps into the dictionary packs and build the apps.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>What happens when you type</h2>
+  <p>Everything above the dashed line runs on the phone. Typing and suggestions never leave it. Only an Owl phrase translation, with cloud on, and an opened word's online notes go out.</p>
+  <div class="scroll">
+<pre class="mermaid">
+flowchart TD
+  K[Key press] --> E[Language engine<br/>detects language, folds accents]
+  E --> S[Suggestion strip<br/>your words first, then dictionary ranks]
+  S --> P[Pack SQLite on the phone<br/>vocabulary · readings · inflections]
+  S --> M[Eye / lion / pyramid panels<br/>meanings · synonyms · origins]
+  M --> P
+  M --> F[Safety filter<br/>blocked slurs never shown]
+  S --> O[Owl: translate phrase]
+  O --> ML[On-device translator<br/>Google ML Kit]
+  O -. cloud on .-> G[AMK gateway<br/>Cloud Run, EU]
+  G --> T[Google Cloud Translation]
+  M -. opened word .-> W[Kaikki.org<br/>Wiktionary notes]
+  D[GitHub release<br/>language-packs-v6] -->|download .gz, check SHA-256| P
+</pre>
+  </div>
+</section>
+
+<section>
+  <h2>The biggest source files</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>File</th><th>Lines</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td><code>ios/Keyboard/KeyboardViewController.swift</code></td><td class="num">1,907</td><td>The whole iPhone keyboard: keys, strip, Owl, panels.</td></tr>
+      <tr><td><code>AdaptiveIme.java</code></td><td class="num">1,455</td><td>The Android keyboard service, its equivalent.</td></tr>
+      <tr><td><code>services/phrase-translation/server.mjs</code></td><td class="num">527</td><td>The gateway: sessions, limits, the call to Google.</td></tr>
+      <tr><td><code>ios/Shared/OfflineDictionary.swift</code></td><td class="num">485</td><td>Reads packs on iPhone: meanings, origins, translations.</td></tr>
+      <tr><td><code>DictionaryStore.java</code></td><td class="num">434</td><td>Reads packs on Android.</td></tr>
+      <tr><td><code>ChineseInput.java</code> / <code>ChineseInput.swift</code></td><td class="num">364 / 346</td><td>Pinyin and Zhuyin composition and candidates.</td></tr>
+      <tr><td><code>TypoSuggestions.java</code></td><td class="num">293</td><td>Typo correction from neighbouring keys.</td></tr>
+      <tr><td><code>LanguagePacks.java</code> / <code>LanguagePacks.swift</code></td><td class="num">262 / 274</td><td>Downloads packs, checks hashes, installs them.</td></tr>
+      <tr><td><code>CloudTranslation.java</code></td><td class="num">195</td><td>The Android side of cloud phrase translation.</td></tr>
+      <tr><td><code>DirectTranslations.java</code></td><td class="num">163</td><td>Word-to-word translations between pack languages.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>A dictionary file, from the rawest level</h2>
+  <h3>1. The catalog the app reads first</h3>
+  <p>The app ships with <code>assets/language-packs.json</code>. Each language has an entry like this one for Spanish: where to download it and the fingerprints that must match.</p>
+<pre>"es": {
+  "version": 6,
+  "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v6/es.sqlite.gz",
+  "database_bytes":   132648960,
+  "compressed_bytes":  43174946,
+  "database_sha256":   "ad318a8b…f62cf7cfa2",
+  "compressed_sha256": "7f85ca9c…f35c08ef184fe0",
+  "counts": { "vocabulary": 168114, "terms": 146336, "direct_translations": 384659 },
+  "license": "CC BY-SA 4.0"
+}</pre>
+
+  <h3>2. The file itself</h3>
+  <p>Each pack is a gzip-compressed SQLite database: a single file with tables, the same format many apps use internally. Spanish is 43 MB downloaded and 133 MB installed. These are its tables:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Table</th><th>Rows</th><th>Holds</th></tr></thead>
+    <tbody>
+      <tr><td><code>vocabulary</code></td><td class="num">168,114</td><td>Every word with its frequency rank, which drives suggestions.</td></tr>
+      <tr><td><code>inflections</code></td><td class="num">158,590</td><td>Word forms linked to their base word (mundos → mundo).</td></tr>
+      <tr><td><code>direct_translations</code></td><td class="num">384,659</td><td>Spanish word → word in every other pack language, ranked.</td></tr>
+      <tr><td><code>terms</code> + <code>senses</code></td><td class="num">146,336 · 86,843</td><td>Meanings: each sense, and the words that express it.</td></tr>
+      <tr><td><code>etymologies</code></td><td class="num">41,218</td><td>Origin notes from Wiktionary.</td></tr>
+      <tr><td><code>capitalization</code></td><td class="num">90,278</td><td>How each word is normally capitalized.</td></tr>
+      <tr><td><code>readings</code></td><td class="num">0</td><td>Pronunciation search keys (used by Chinese, Japanese, Hindi).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3. Real rows for "mundo"</h3>
+<pre>vocabulary           ('es', 'mundo', 'mundo', rank 165)
+inflections          ('es', 'mundos' → 'mundo', masculine, plural, noun)
+direct_translations  mundo → en world (rank 0, conf 1.00) · earth (1) · globe (2)
+                     mundo → fr monde (0.99) · de Welt (0.99) · el κόσμος (0.72)
+etymologies          "Inherited from Old Spanish mundo, semi-learned borrowing
+                      from Latin mundus. Compare Old Spanish mondo …"</pre>
+
+  <h3>4. A Chinese row, where pronunciation matters</h3>
+<pre>readings  ('zh-Hans', '你好', 'nǐ hǎo', search 'nihao', rank 8941)</pre>
+  <p>Typing <code>nihao</code> matches the <code>search</code> column, and the strip shows <code>你好 / nǐ hǎo</code>. The rank comes from real usage frequency (v6), so common words come first.</p>
+</section>
+
+<section>
+  <h2>Two data problems this map turned up</h2>
+  <div class="flag"><p><strong>Template residue in origins.</strong> The stored origin for "mundo" begins with "Etymology tree / Latin mundusslbor. / …", a flattened Wiktionary diagram, before the real text. P4 is removing it in v7.</p></div>
+  <div class="flag"><p><strong>A heading stored as a meaning.</strong> One of "mundo"'s senses is labelled "Translations" and linked to the English "mound royal". P4 is checking how many such senses exist and removing them in v7.</p></div>
+</section>
+</div>
+<script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.esm.min.mjs";mermaid.initialize({startOnLoad:true});</script>
+</body>
+</html>

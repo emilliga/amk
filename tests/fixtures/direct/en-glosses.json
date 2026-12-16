@@ -1,0 +1,678 @@
+[
+ {
+  "lang": "es",
+  "word": "negro",
+  "pos": "noun",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "black (the color perceived in the absence of light)"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "es",
+  "word": "negro",
+  "pos": "noun",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "a black person; a person of black African descent"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "a member of any typically dark-skinned people"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "ghost writer"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "es",
+  "word": "negro",
+  "pos": "adj",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "black (absorbing all light and reflecting none; dark and hueless)"
+    ]
+   },
+   {
+    "glosses": [
+     "black (of or relating to any of various ethnic groups having dark pigmentation of the skin)"
+    ]
+   },
+   {
+    "glosses": [
+     "dirty"
+    ]
+   },
+   {
+    "glosses": [
+     "sad"
+    ]
+   },
+   {
+    "glosses": [
+     "clandestine"
+    ]
+   },
+   {
+    "glosses": [
+     "angry"
+    ],
+    "tags": [
+     "Spain"
+    ]
+   },
+   {
+    "glosses": [
+     "( mi ~) my darling, my honey"
+    ],
+    "tags": [
+     "Latin-America"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "es",
+  "word": "hola",
+  "pos": "intj",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "hello, hi, hey"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "es",
+  "word": "mono",
+  "pos": "noun",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "monkey"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "any monkey-looking animal"
+    ],
+    "tags": [
+     "informal",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "boiler suit, coveralls, overall, onesie (a one-piece suit combining trousers and jacket, worn for heavy or hot manual labour)"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "jumpsuit, overalls (a one-piece item of clothing originally by parachutists)"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "jumpsuit (a female one-piece item of clothing)"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "tracksuit, joggers (garment consisting of a top and trousers for sports and casual wear)"
+    ],
+    "tags": [
+     "Chile",
+     "Peru",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "vagina, vulva"
+    ],
+    "tags": [
+     "Costa-Rica",
+     "masculine",
+     "slang"
+    ]
+   },
+   {
+    "glosses": [
+     "doll, puppet"
+    ],
+    "tags": [
+     "Chile",
+     "Mexico",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "doodle"
+    ],
+    "tags": [
+     "colloquial",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "doodle",
+     "cartoon"
+    ],
+    "tags": [
+     "colloquial",
+     "in-plural",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "withdrawal symptom"
+    ],
+    "tags": [
+     "colloquial",
+     "masculine"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "es",
+  "word": "mono",
+  "pos": "adj",
+  "lang_code": "es",
+  "senses": [
+   {
+    "glosses": [
+     "cute, pretty"
+    ],
+    "tags": [
+     "Spain",
+     "colloquial"
+    ]
+   },
+   {
+    "glosses": [
+     "blond, blonde"
+    ],
+    "tags": [
+     "Colombia"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "Haus",
+  "pos": "noun",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "house, building"
+    ],
+    "tags": [
+     "neuter",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "home (in various phrases)"
+    ],
+    "tags": [
+     "neuter",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "theatre"
+    ],
+    "tags": [
+     "neuter",
+     "strong"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "Haus",
+  "pos": "name",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "a municipality of Styria, Austria"
+    ],
+    "tags": [
+     "neuter",
+     "proper-noun"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "weg",
+  "pos": "adv",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "away"
+    ]
+   },
+   {
+    "glosses": [
+     "gone, not there"
+    ]
+   },
+   {
+    "glosses": [
+     "from"
+    ],
+    "tags": [
+     "Westphalia",
+     "regional"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "weg",
+  "pos": "conj",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "minus"
+    ],
+    "tags": [
+     "archaic"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "weg",
+  "pos": "adj",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "unconscious; passed out"
+    ],
+    "tags": [
+     "indeclinable",
+     "informal",
+     "predicative"
+    ]
+   },
+   {
+    "glosses": [
+     "hammered; so drunk as being close to unconsciousness"
+    ],
+    "tags": [
+     "indeclinable",
+     "informal",
+     "predicative"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "laufen",
+  "pos": "verb",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "to walk; to jog; to run (to move on foot; either at a normal or an increased speed)"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong",
+     "transitive"
+    ]
+   },
+   {
+    "glosses": [
+     "to flow; to leak; to run"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "to be in progress; to run"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "to happen, to go on, to take place"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "to run, to execute (a program)"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "to be in order; to work; to function"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "to pass; to flow"
+    ],
+    "tags": [
+     "class-7",
+     "intransitive",
+     "strong"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "de",
+  "word": "Weg",
+  "pos": "noun",
+  "lang_code": "de",
+  "senses": [
+   {
+    "glosses": [
+     "path, trail, track (usually for foot traffic)"
+    ],
+    "tags": [
+     "masculine",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "route, way (to get from one place to another)"
+    ],
+    "tags": [
+     "masculine",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "method, way (of doing something)"
+    ],
+    "tags": [
+     "masculine",
+     "strong"
+    ]
+   },
+   {
+    "glosses": [
+     "someone's planned course or path, the space needed for movement"
+    ],
+    "tags": [
+     "masculine",
+     "strong"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "pt",
+  "word": "macaco",
+  "pos": "noun",
+  "lang_code": "pt",
+  "senses": [
+   {
+    "glosses": [
+     "monkey; ape"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "ape; savage (an uncivilised or unruly person)"
+    ],
+    "tags": [
+     "derogatory",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "monster; freak (a hideous person)"
+    ],
+    "tags": [
+     "derogatory",
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "monkey (derogatory term for a black person)"
+    ],
+    "tags": [
+     "Brazil",
+     "ethnic",
+     "masculine",
+     "offensive",
+     "slur"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "pt",
+  "word": "macaco",
+  "pos": "noun",
+  "lang_code": "pt",
+  "senses": [
+   {
+    "glosses": [
+     "jack (device for raising and supporting a heavy object)"
+    ],
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "glosses": [
+     "a booger (a piece of solid or semi-solid mucus)"
+    ],
+    "tags": [
+     "Portugal",
+     "informal",
+     "masculine"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "pt",
+  "word": "macaco",
+  "pos": "verb",
+  "lang_code": "pt",
+  "senses": [
+   {
+    "glosses": [
+     "first-person singular present indicative of macacar"
+    ],
+    "tags": [
+     "first-person",
+     "form-of",
+     "indicative",
+     "present",
+     "singular"
+    ],
+    "form_of": [
+     {
+      "word": "macacar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "pt",
+  "word": "preto",
+  "pos": "adj",
+  "lang_code": "pt",
+  "senses": [
+   {
+    "glosses": [
+     "black; black in colour"
+    ]
+   },
+   {
+    "glosses": [
+     "being the darkest of its kind"
+    ],
+    "tags": [
+     "broadly"
+    ]
+   },
+   {
+    "glosses": [
+     "black (dark-skinned)"
+    ]
+   },
+   {
+    "glosses": [
+     "bad; very adverse"
+    ],
+    "tags": [
+     "idiomatic"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "hu",
+  "word": "ház",
+  "pos": "noun",
+  "lang_code": "hu",
+  "senses": [
+   {
+    "glosses": [
+     "house, building (closed structure with walls and a roof)"
+    ]
+   },
+   {
+    "glosses": [
+     "home (the place of one’s dwelling, the house where one lives)"
+    ]
+   },
+   {
+    "glosses": [
+     "the residents of a house collectively"
+    ]
+   },
+   {
+    "glosses": [
+     "family, dynasty, house (family with its ancestors and descendants, especially a royal or noble one)"
+    ]
+   },
+   {
+    "glosses": [
+     "house, parliament (legislative or deliberative assembly)"
+    ]
+   },
+   {
+    "glosses": [
+     "home, base, home base (safe zone in the children’s game of tag)"
+    ]
+   },
+   {
+    "glosses": [
+     "house (one of the twelve divisions of an astrological chart)"
+    ]
+   }
+  ]
+ },
+ {
+  "lang": "hu",
+  "word": "majom",
+  "pos": "noun",
+  "lang_code": "hu",
+  "senses": [
+   {
+    "glosses": [
+     "ape, monkey"
+    ]
+   }
+  ]
+ }
+]

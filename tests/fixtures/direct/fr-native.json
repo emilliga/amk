@@ -1,0 +1,505 @@
+[
+ {
+  "word": "maison",
+  "lang_code": "fr",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Bâtiment servant de logis, d’habitation, de demeure."
+    ]
+   },
+   {
+    "glosses": [
+     "Ménage, foyer ; tout ce qui a rapport aux affaires domestiques (qu’il s’agisse réellement d’une maison ou d’une autre forme d’habitation)."
+    ]
+   },
+   {
+    "glosses": [
+     "Maisonnée, famille."
+    ],
+    "tags": [
+     "metonymically"
+    ]
+   },
+   {
+    "glosses": [
+     "Lignée ; famille, en parlant des familles nobles et illustres."
+    ],
+    "tags": [
+     "figuratively"
+    ]
+   },
+   {
+    "glosses": [
+     "Entreprise ayant une identité bien définie, souvent présentée comme prestigieuse."
+    ]
+   },
+   {
+    "glosses": [
+     "Commerce, boutique."
+    ]
+   },
+   {
+    "glosses": [
+     "Maison d’édition."
+    ],
+    "tags": [
+     "especially"
+    ]
+   },
+   {
+    "glosses": [
+     "Établissement d’une communauté religieuse."
+    ]
+   },
+   {
+    "glosses": [
+     "Un des fuseaux obtenus après division du ciel par les astrologues afin d’établir un thème astral."
+    ]
+   },
+   {
+    "glosses": [
+     "Maison close ; lupanar."
+    ],
+    "tags": [
+     "slang"
+    ]
+   },
+   {
+    "glosses": [
+     "Maison poulaga, police."
+    ],
+    "tags": [
+     "pejorative",
+     "slang"
+    ]
+   },
+   {
+    "glosses": [
+     "Redevance sur le transport des vins par voie fluviale."
+    ],
+    "raw_tags": [
+     "Droit féodal"
+    ]
+   },
+   {
+    "glosses": [
+     "Cible circulaire dessinée sur la glace ; là où la pierre doit être lancée."
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Allemand",
+    "word": "Haus",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1,
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "house",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "casa",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1,
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Hongrois",
+    "word": "ház",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italien",
+    "word": "casa",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "casa",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1,
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turc",
+    "word": "ev",
+    "sense": "Bâtiment servant de logis, d’habitation, de demeure",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "de",
+    "lang": "Allemand",
+    "word": "Heim",
+    "sense": "Foyer",
+    "sense_index": 2,
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "home",
+    "sense": "Foyer",
+    "sense_index": 2
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "casa",
+    "sense": "Foyer",
+    "sense_index": 2,
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "lar",
+    "sense": "Foyer",
+    "sense_index": 2,
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "Allemand",
+    "word": "Haus",
+    "sense": "Maisonnée",
+    "sense_index": 3
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "house",
+    "sense": "Maisonnée",
+    "sense_index": 3
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "household",
+    "sense": "Maisonnée",
+    "sense_index": 3
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "house",
+    "sense": "Lignée, famille",
+    "sense_index": 4
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "linaje",
+    "sense": "Lignée, famille",
+    "sense_index": 4,
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italien",
+    "word": "casa",
+    "sense": "Lignée, famille",
+    "sense_index": 4
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "outfit",
+    "sense": "Entreprise, commerce",
+    "sense_index": 5
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "casa",
+    "sense": "Entreprise, commerce",
+    "sense_index": 5,
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italien",
+    "word": "casa",
+    "sense": "Entreprise, commerce",
+    "sense_index": 5
+   },
+   {
+    "lang_code": "de",
+    "lang": "Allemand",
+    "word": "Haus",
+    "sense": "Fuseau astrologique",
+    "sense_index": 7,
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "house",
+    "sense": "Fuseau astrologique",
+    "sense_index": 7
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "family"
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "household"
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "building"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "habitação"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "vivenda"
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turc",
+    "word": "ev"
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turc",
+    "word": "mesken"
+   }
+  ]
+ },
+ {
+  "word": "singe",
+  "lang_code": "fr",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Mammifère de l’ordre des Primates, hors l’Homme et les lémuriens."
+    ],
+    "raw_tags": [
+     "Primatologie",
+     "Classiquement"
+    ]
+   },
+   {
+    "glosses": [
+     "Mammifère de l’ordre des Primates, l’homme inclus."
+    ],
+    "raw_tags": [
+     "Scientifique"
+    ]
+   },
+   {
+    "glosses": [
+     "Fourrure de certains de ces primates, comme le colobe."
+    ],
+    "tags": [
+     "metonymically",
+     "rare"
+    ]
+   },
+   {
+    "glosses": [
+     "Personne qui contrefait, qui imite les gestes, les actions, les manières, le style d’autrui."
+    ],
+    "tags": [
+     "figuratively"
+    ]
+   },
+   {
+    "glosses": [
+     "Machine qui sert à élever et à descendre des fardeaux, et qui est formée d’un treuil tournant sur deux chevalets ou sur deux montants."
+    ],
+    "raw_tags": [
+     "Échafaudage"
+    ]
+   },
+   {
+    "glosses": [
+     "Patron, supérieur hiérarchique."
+    ],
+    "tags": [
+     "colloquial",
+     "pejorative"
+    ],
+    "raw_tags": [
+     "France"
+    ]
+   },
+   {
+    "glosses": [
+     "Protecteur, celui qui entretient une femme."
+    ],
+    "tags": [
+     "colloquial",
+     "pejorative"
+    ]
+   },
+   {
+    "glosses": [
+     "Bœuf en conserve, corned-beef."
+    ],
+    "tags": [
+     "colloquial",
+     "slang"
+    ],
+    "raw_tags": [
+     "France"
+    ]
+   },
+   {
+    "glosses": [
+     "Casse-croûte."
+    ],
+    "tags": [
+     "broadly",
+     "slang"
+    ],
+    "raw_tags": [
+     "France"
+    ]
+   },
+   {
+    "glosses": [
+     "Habitant de la vallée de la Rance (Ille-et-Vilaine) dite « la vallée des singes » car elle fournissait aux voiliers des jeunes hommes pour grimper dans les voilures avec agilité."
+    ],
+    "tags": [
+     "dated",
+     "pejorative"
+    ]
+   },
+   {
+    "glosses": [
+     "Pantographe."
+    ],
+    "tags": [
+     "obsolete"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Allemand",
+    "word": "Affe",
+    "sense": "Mammifère",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "monkey",
+    "sense": "Mammifère"
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "ape",
+    "sense": "Mammifère"
+   },
+   {
+    "lang_code": "en",
+    "lang": "Anglais",
+    "word": "primate",
+    "sense": "Mammifère"
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "mono",
+    "sense": "Mammifère",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espagnol",
+    "word": "simio",
+    "sense": "Mammifère",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Hongrois",
+    "word": "majom",
+    "sense": "Mammifère"
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italien",
+    "word": "scimmia",
+    "sense": "Mammifère",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "macaco",
+    "sense": "Mammifère",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "pt",
+    "lang": "Portugais",
+    "word": "símio",
+    "sense": "Mammifère"
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turc",
+    "word": "maymun",
+    "sense": "Mammifère"
+   }
+  ]
+ }
+]

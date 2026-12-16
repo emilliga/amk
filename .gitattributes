@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+gradlew text eol=lf
+assets/bundled-origins.tsv text eol=lf
+assets/emoji-search.txt text eol=lf

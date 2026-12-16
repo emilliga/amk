@@ -1,0 +1,16 @@
+{
+  "schema_version": 8,
+  "dataset_id": "50853561ce1012ae",
+  "database_sha256": "50853561ce1012aeedc0f1d7fb1a1b7f5e7fc2e20b7745d10942a6549b6ae434",
+  "database_bytes": 912728064,
+  "parts": [
+    "lexicon-001.gzpart",
+    "lexicon-002.gzpart",
+    "lexicon-003.gzpart",
+    "lexicon-004.gzpart",
+    "lexicon-005.gzpart",
+    "lexicon-006.gzpart",
+    "lexicon-007.gzpart",
+    "lexicon-008.gzpart"
+  ]
+}

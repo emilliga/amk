@@ -1,0 +1,80 @@
+<style>
+#amk-layouts .stage { min-height: 590px; padding: 24px 12px; display: grid; place-items: center; }
+#amk-layouts .phone { width: min(100%, 390px); background: #161616; color: #fff; border-radius: 30px; overflow: hidden; font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; box-shadow: 0 12px 32px #0002; }
+#amk-layouts .context { padding: 22px 18px 20px; height: 116px; box-sizing: border-box; }
+#amk-layouts .caption { color: #b6b6ba; font-size: 12px; margin-bottom: 13px; }
+#amk-layouts .input { font-size: 21px; min-height: 28px; }
+#amk-layouts .caret { display: inline-block; height: 23px; border-right: 2px solid #72c4ff; vertical-align: -4px; }
+#amk-layouts .keyboard { background: #478592; padding: 6px 4px 5px; border-radius: 16px 16px 0 0; }
+#amk-layouts .suggest { display: flex; height: 56px; align-items: center; }
+#amk-layouts .suggest button { flex: 1; background: transparent; border: 0; color: #fff; padding: 4px; font: inherit; font-size: 17px; }
+#amk-layouts .suggest small { display: block; font-size: 10px; margin-top: 4px; color: #e2f3f5; }
+#amk-layouts .toolbar { display: flex; align-items: center; gap: 10px; height: 35px; padding: 0 8px; }
+#amk-layouts .languages { flex: 1; font-size: 10px; white-space: nowrap; }
+#amk-layouts .tool { border: 0; color: #fff; background: transparent; padding: 4px 2px; font: inherit; font-size: 12px; }
+#amk-layouts .tool svg { width: 19px; height: 19px; vertical-align: middle; }
+#amk-layouts .row { display: flex; gap: 4px; margin-top: 5px; height: 44px; }
+#amk-layouts .key { min-width: 0; flex: 1; border: 0; border-radius: 7px; background: #30083f; color: #fff; font: inherit; font-size: 22px; padding: 0; display: grid; place-items: center; box-shadow: 0 1px 0 #0003; }
+#amk-layouts .key svg { width: 20px; height: 20px; stroke-width: 1.8; }
+#amk-layouts .key.action { font-size: 14px; }
+#amk-layouts .key.space { flex: 5.8; }
+#amk-layouts .key.punct { flex: .65; font-size: 18px; }
+#amk-layouts .key.number { flex: 1.1; }
+#amk-layouts .key.enter { flex: 1.1; }
+#amk-layouts .row.home { padding: 0 10px; }
+#amk-layouts .row.letters .action { flex: .85; }
+#amk-layouts .system { height: 64px; padding: 12px 24px 0; display: flex; justify-content: space-between; box-sizing: border-box; color: #f1f1f1; }
+#amk-layouts .system svg { width: 26px; height: 26px; }
+#amk-layouts .system button { background: transparent; border: 0; color: inherit; padding: 0; height: 32px; }
+#amk-layouts .home-indicator { width: 120px; height: 4px; border-radius: 4px; background: #fff; margin: 0 auto 9px; }
+#amk-layouts .wide .key.space { flex: 7.6; }
+#amk-layouts .wide .key.punct { flex: .7; }
+#amk-layouts .wide .key.number, #amk-layouts .wide .key.enter { flex: 1; }
+#amk-layouts .clean .key.space { flex: 7.2; }
+#amk-layouts .clean .key.number { flex: 1.25; }
+#amk-layouts .clean .key.enter { flex: 1.35; }
+#amk-layouts .clean .toolbar { gap: 16px; }
+@media(max-width: 360px) { #amk-layouts .stage { padding: 14px 0; min-height: 570px; } #amk-layouts .row { gap: 3px; } #amk-layouts .languages { font-size: 9px; } }
+</style>
+<div id="amk-layouts" class="viz-carousel viz-dotted-background" aria-label="AMK iOS keyboard layout options">
+  <section data-variant="Balanced" aria-label="Balanced keyboard layout"><div class="stage"><div class="phone balanced" data-layout="balanced" aria-label="Balanced keyboard"><div class="context"><div class="caption">AMK · Balanced</div><div class="input" aria-live="polite">n<span class="caret"></span></div></div><div class="keyboard"></div><div class="system"></div><div class="home-indicator"></div></div></div></section>
+  <section data-variant="Wide spacebar" aria-label="Wide spacebar keyboard layout" hidden><div class="stage"><div class="phone wide" data-layout="wide" aria-label="Wide spacebar keyboard"><div class="context"><div class="caption">AMK · Wide spacebar</div><div class="input" aria-live="polite">n<span class="caret"></span></div></div><div class="keyboard"></div><div class="system"></div><div class="home-indicator"></div></div></div></section>
+  <section data-variant="Clean bottom row" aria-label="Clean bottom row keyboard layout" hidden><div class="stage"><div class="phone clean" data-layout="clean" aria-label="Clean bottom row keyboard"><div class="context"><div class="caption">AMK · Clean bottom row</div><div class="input" aria-live="polite">n<span class="caret"></span></div></div><div class="keyboard"></div><div class="system"></div><div class="home-indicator"></div></div></div></section>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('amk-layouts');
+  const iconNames = { shift: 'arrow-big-up', delete: 'delete', emoji: 'smile', enter: 'corner-down-left', globe: 'globe', mic: 'mic' };
+  const labels = { shift: 'Shift', delete: 'Backspace', emoji: 'Emoji', enter: 'Return', space: 'Space', globe: 'Next keyboard', mic: 'Dictation' };
+  const icon = name => `<i data-lucide="${iconNames[name]}" aria-hidden="true"></i>`;
+  for (const phone of root.querySelectorAll('.phone')) {
+    const layout = phone.dataset.layout;
+    const keyboard = phone.querySelector('.keyboard');
+    keyboard.innerHTML = `<div class="suggest"><button type="button" class="cursor-interaction" data-word="no">no<small>ES / EN / IT</small></button><button type="button" class="cursor-interaction" data-word="not">not<small>EN</small></button><button type="button" class="cursor-interaction" data-word="nem">nem<small>HU</small></button></div><div class="toolbar"><span class="languages">ES / EN / DE / FR / IT / HU / PT / TR</span>${layout === 'wide' ? `<button type="button" class="tool cursor-interaction" aria-label="Emoji">${icon('emoji')}</button>` : ''}${layout === 'clean' ? '<button type="button" class="tool cursor-interaction" data-char="," aria-label="Comma">,</button><button type="button" class="tool cursor-interaction" data-char="." aria-label="Period">.</button>' : ''}<button type="button" class="tool cursor-interaction" aria-label="Setup">Setup</button></div>`;
+    const rows = [['q','w','e','r','t','y','u','i','o','p'], ['a','s','d','f','g','h','j','k','l'], ['shift','z','x','c','v','b','n','m','delete'], layout === 'wide' ? ['123',',','space','.','enter'] : layout === 'clean' ? ['123','emoji','space','enter'] : ['123','emoji',',','space','.','enter']];
+    rows.forEach((values, index) => {
+      const row = document.createElement('div'); row.className = 'row' + (index === 1 ? ' home' : '') + (index === 2 ? ' letters' : '');
+      for (const value of values) {
+        const button = document.createElement('button'); button.type = 'button';
+        button.className = 'key cursor-interaction' + (value === 'space' ? ' space' : '') + (iconNames[value] || value === '123' ? ' action' : '') + (value === '123' ? ' number' : '') + (value === 'enter' ? ' enter' : '') + ([',','.'].includes(value) ? ' punct' : '');
+        button.setAttribute('aria-label', labels[value] || value);
+        button.innerHTML = iconNames[value] ? icon(value) : value === 'space' ? '' : value;
+        button.addEventListener('click', () => {
+          const input = phone.querySelector('.input');
+          const text = input.textContent;
+          if (value === 'delete') input.textContent = text.slice(0, -1);
+          else if (value === 'space') input.textContent = text + ' ';
+          else if (value === 'enter') input.textContent = '';
+          else if (!iconNames[value] && value !== '123') input.textContent = text + value;
+        });
+        row.appendChild(button);
+      }
+      keyboard.appendChild(row);
+    });
+    phone.querySelectorAll('[data-char]').forEach(button => button.addEventListener('click', () => { phone.querySelector('.input').textContent += button.dataset.char; }));
+    phone.querySelectorAll('[data-word]').forEach(button => button.addEventListener('click', () => { phone.querySelector('.input').textContent = button.dataset.word + ' '; }));
+    phone.querySelector('.system').innerHTML = `<button type="button" aria-label="Next keyboard">${icon('globe')}</button><button type="button" aria-label="Dictation">${icon('mic')}</button>`;
+  }
+  if (globalThis.lucide) lucide.createIcons({ attrs: { width: 20, height: 20 } });
+})();
+</script>

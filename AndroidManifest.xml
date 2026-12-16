@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.emili.adaptivekeyboard" android:versionCode="64" android:versionName="1.0.0-rc59">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Read aloud (owner, 28 Nov 2026): Android 11+ needs this to bind the system text-to-speech engine. No permission. -->
+    <queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent></queries>
+    <application android:label="AMK" android:icon="@mipmap/ic_launcher" android:theme="@style/AmkTheme" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".SetupActivity" android:exported="true" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <activity android:name=".FavoritesActivity" android:exported="false" />
+        <activity android:name=".PersonalWordsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ImprovementsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".FeedbackActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PlusActivity" android:exported="false" />
+        <service android:name=".AdaptiveIme" android:label="AMK" android:permission="android.permission.BIND_INPUT_METHOD" android:exported="true">
+            <intent-filter><action android:name="android.view.InputMethod" /></intent-filter>
+            <meta-data android:name="android.view.im" android:resource="@xml/input_method" />
+        </service>
+    </application>
+</manifest>

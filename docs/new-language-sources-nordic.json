@@ -1,0 +1,117 @@
+{
+  "description": "Sources of the Swedish, Norwegian Bokmål, Danish, Icelandic and Valencian (Catalan) pack candidates (scripts/build-wiktionary-pack.py), checked by SHA-256 before use. Owner, 13 Dec 2026.",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "sv",
+      "file": "kaikki/en-sv.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Swedish/kaikki.org-dictionary-Swedish.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 34178064,
+      "sha256": "b9c5b0f7dfe4f4895582449c5970c0efaa232f9861f5fe3527012555a234ae91",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "sv",
+      "file": "frequency/frequency-sv-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/sv/sv_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 12777666,
+      "sha256": "df148be93da2063d552205643992a71df32b8ef76e8364b962d77f243cb52896",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "nb",
+      "file": "kaikki/en-nb.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Norwegian%20Bokm%C3%A5l/kaikki.org-dictionary-NorwegianBokm%C3%A5l.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 11624423,
+      "sha256": "11e269eb3678b84f87ccdefbfc93844078fcd1ec3429d3aaea147fd2420e664f",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "nb",
+      "file": "frequency/frequency-nb-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/no/no_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 7634642,
+      "sha256": "28d797f331a7623d0655b725ba77a5e3bfd7cdde1c13ae0fba9c7608070f0ab2",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "da",
+      "file": "kaikki/en-da.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Danish/kaikki.org-dictionary-Danish.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 11685254,
+      "sha256": "0fed75cbc101a9a1fb7879c4f737d0d993fb7a26073a2ccc10cc951a1e604f1d",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "da",
+      "file": "frequency/frequency-da-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/da/da_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 9581891,
+      "sha256": "4a935f9edcb610082f71d5961e30fa8e147fd980c2dbfdf8c8d985c10ebe8115",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "is",
+      "file": "kaikki/en-is.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Icelandic/kaikki.org-dictionary-Icelandic.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 7880157,
+      "sha256": "097cb77e59109cbd54843989615c9b689e23138fed890a9d50941f31f200fcb5",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "is",
+      "file": "frequency/frequency-is-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/is/is_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 3484183,
+      "sha256": "157eee899453d9adf6c860d834f5e39e5c813b09611e12a730a06b4369d301eb",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "ca",
+      "file": "kaikki/en-ca.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Catalan/kaikki.org-dictionary-Catalan.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 23673149,
+      "sha256": "6896b67c910aca994c3eb7c631439113cce3456c04a5247ca00d85419e1447de",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "ca",
+      "file": "frequency/frequency-ca-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ca/ca_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 810300,
+      "sha256": "af4cc4d9e44a3d40a5fe038d677003ae725aecc02d1fae37023f9264749c8c5f",
+      "downloaded": "2026-12-13T21:15:01Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "last_modified": "Fri, 30 Oct 2026 23:09:26 GMT",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "note": "the same pinned file as docs/new-language-sources.json"
+    }
+  ]
+}

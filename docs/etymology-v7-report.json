@@ -1,0 +1,3241 @@
+{
+ "en": {
+  "before": {
+   "top5000_own": 0.7598,
+   "top5000_effective": 0.864,
+   "all_own": 0.3869,
+   "all_effective": 0.4041,
+   "words": 604274
+  },
+  "after": {
+   "top5000_own": 0.7766,
+   "top5000_effective": 0.8816,
+   "all_own": 0.6683,
+   "all_effective": 0.687,
+   "words": 604274
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "hyperpathetic",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From hyper- + pathetic.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "clandestineness",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From clandestine + -ness.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "meniscotibial",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From menisco- + tibial.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "snarker",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From snark + -er.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "adipocerous",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From adipocere + -ous.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "antiquitous",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From antiquity + -ous.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "pixelscape",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From pixel + -scape.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "balloony",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From balloon + -y.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "lagomorphous",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From lagomorph + -ous.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "racializer",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From racialize + -er.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "alt-rightist",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From alt-right + -ist.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "palaeobiomechanics",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From palaeo- + biomechanics.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "divicine",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From di- + vicine.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Tishbite",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Tishbe + -ite.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Charlton Horethorne",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "See Charlton. The second name Horethorne, derives from Old English hār (“grey, hoar”) + þorn (“thornbush”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Tarrafal",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Portuguese tarrafes (“dominant on the sandy shores”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Statenville",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From Staten + -ville, named after James Watson Staten.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Byarozawka",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Belarusian Бяро́заўка (Bjarózawka).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Kunthipuzha",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From Malayalam കുന്തിപ്പുഴ (kuntippuḻa).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Chittenden County",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Named after Thomas Chittenden.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "06f9bf8f17adc1621244eba6c863952cb466d90bc10710a7168a0d9f4223e11a",
+   "heading_senses": 13582,
+   "heading_direct_rows": 13915,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 44650,
+    "resolved": 44649,
+    "emptied": 66,
+    "never_target_cleaned": 59,
+    "unresolved_dropped": 1,
+    "left": 0
+   },
+   "v6_rows": 246743,
+   "v6_rows_placed": 199221,
+   "word_rows_added": {
+    "en": 170560
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 29250,
+    "already_has_origin": 224490,
+    "duplicate": 8078,
+    "placeholder": 262,
+    "over_limit": 1
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 32892
+   },
+   "name_kinds": {
+    "dropped_offensive": 927,
+    "dropped_other": 15524,
+    "given": 5558,
+    "city": 11539,
+    "place": 15378,
+    "dropped_surname": 23207,
+    "dropped_limit_or_placeholder": 168,
+    "country": 417
+   },
+   "database_bytes": 372822016,
+   "compressed_bytes": 125247234,
+   "v6_compressed_bytes": 114931693,
+   "growth": 0.0898,
+   "counts": {
+    "vocabulary": 635606,
+    "terms": 161110,
+    "readings": 39,
+    "direct_translations": 885643,
+    "etymologies": 417303,
+    "origin_editions": 417303,
+    "name_origins": 32870
+   }
+  }
+ },
+ "es": {
+  "before": {
+   "top5000_own": 0.4718,
+   "top5000_effective": 0.6042,
+   "all_own": 0.2537,
+   "all_effective": 0.3183,
+   "words": 158374
+  },
+  "after": {
+   "top5000_own": 0.5404,
+   "top5000_effective": 0.6712,
+   "all_own": 0.3792,
+   "all_effective": 0.4594,
+   "words": 158374
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "megaciudad",
+    "edition": "es",
+    "name_kind": "",
+    "text": "Del prefijo mega- y ciudad",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "crotaloteo",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From crótalo + -teo.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "preeminentemente",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From preeminente + -mente.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "anómico",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From anomia + -ico.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bajorrelieve",
+    "edition": "es",
+    "name_kind": "",
+    "text": "Compuesto de bajo y relieve.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "cachete",
+    "edition": "es",
+    "name_kind": "",
+    "text": "De cacha y el sufijo -ete.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "papeleta",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From papel + -eta.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "articulador",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From articular + -dor.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "yaacabó",
+    "edition": "es",
+    "name_kind": "",
+    "text": "Onomatopéyica (imitación de su canto).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "estadunidense",
+    "edition": "es",
+    "name_kind": "",
+    "text": "De Estados Unidos y el sufijo -ense.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ampulosidad",
+    "edition": "es",
+    "name_kind": "",
+    "text": "De ampuloso y el sufijo -idad.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "borbonista",
+    "edition": "es",
+    "name_kind": "",
+    "text": "De Borbón y el sufijo -ista.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "roncha",
+    "edition": "es",
+    "name_kind": "",
+    "text": "Alteración fonética de roancha, de rodancha.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "redención",
+    "edition": "es",
+    "name_kind": "",
+    "text": "Del latín redemptio, -onis.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Armenia",
+    "edition": "es",
+    "name_kind": "country",
+    "text": "Del latín Armenia, del griego antiguo Ἀρμενία (Armenía), del persa antiguo 𐎠𐎼𐎷𐎡𐎴 (Armina).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Eneas",
+    "edition": "es",
+    "name_kind": "given",
+    "text": "Del latín Aeneas, del griego antiguo Αἰνείας (Aineías).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Barrundia",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Borrowed from Basque Barrundia, from barruti (“enclosure, area”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Quemoy",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From the Postal Romanization of Hokkien 金門 /金门 (Kim-mûi), specifically the Zhangzhou Hokkien dialect.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Malén",
+    "edition": "es",
+    "name_kind": "given",
+    "text": "Del mapuche",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Araceli",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Shortened from María (de) Araceli, a Roman Catholic epithet of the Virgin Mary as the patron of Lucena, Andalusia, also the name of church in Rome (Madonna di Araceli), from Latin ara (“altar”) + coeli (“of heaven”).",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "ad318a8b9f6900b21bf24d32494f96f8d788049f2ced62f0776853af2cf7cfa2",
+   "heading_senses": 4375,
+   "heading_direct_rows": 223,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 18768,
+    "resolved": 18768,
+    "emptied": 3,
+    "left": 0
+   },
+   "v6_rows": 41207,
+   "v6_rows_placed": 38919,
+   "word_rows_added": {
+    "en": 10660,
+    "es": 37977
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 20692,
+    "already_has_origin": 43563,
+    "duplicate": 5395,
+    "placeholder": 118,
+    "over_limit": 127
+   },
+   "word_texts_capped": 2,
+   "name_rows_added": {
+    "en": 1709,
+    "es": 1193
+   },
+   "name_kinds": {
+    "dropped_other": 938,
+    "given": 1136,
+    "dropped_surname": 25709,
+    "place": 682,
+    "city": 916,
+    "country": 168,
+    "dropped_offensive": 35,
+    "dropped_limit_or_placeholder": 5
+   },
+   "database_bytes": 131723264,
+   "compressed_bytes": 45962876,
+   "v6_compressed_bytes": 43174946,
+   "growth": 0.0646,
+   "counts": {
+    "vocabulary": 168114,
+    "terms": 146336,
+    "readings": 0,
+    "direct_translations": 384659,
+    "etymologies": 89844,
+    "origin_editions": 89844,
+    "name_origins": 2898
+   }
+  }
+ },
+ "de": {
+  "before": {
+   "top5000_own": 0.4888,
+   "top5000_effective": 0.542,
+   "all_own": 0.2525,
+   "all_effective": 0.2799,
+   "words": 151905
+  },
+  "after": {
+   "top5000_own": 0.6118,
+   "top5000_effective": 0.6654,
+   "all_own": 0.5198,
+   "all_effective": 0.5569,
+   "words": 151905
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "Schüttkasten",
+    "edition": "en",
+    "name_kind": "",
+    "text": "schütten + Kasten.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Hauptkonkurrentin",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Ableitung (Motion, Movierung) des Femininums aus der männlichen Form Hauptkonkurrent mit dem Derivatem (Ableitungsmorphem) -in",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Vorsaison",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From vor- + Saison.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Blechkasten",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Determinativkompositum aus Blech und Kasten",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Diktatorin",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Ableitung (Motion, Movierung) des Femininums aus der männlichen Form Diktator mit dem Derivatem (Ableitungsmorphem) -in",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "median",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Entlehnung aus dem Lateinischen vom Adjektiv medianus ^(→ la) „in der Mitte liegend“",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Ermangelung",
+    "edition": "en",
+    "name_kind": "",
+    "text": "ermangeln + -ung",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Todeskampf",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Determinativkompositum aus den Substantiven Tod und Kampf sowie dem Fugenelement -es",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "tradieren",
+    "edition": "de",
+    "name_kind": "",
+    "text": "von lateinisch trādere ^(→ la) „überliefern, übergeben, anvertrauen, erzählen, lehren“, einer Derivation des lateinischen Verbs dare ^(→ la) „geben“ mit dem Präfix trāns- ^(→ la) „jenseits, über, über … hin“",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Bundeskanzleramt",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Determinativkompositum, zusammengesetzt aus den Substantiven „Bundeskanzler“ und „Amt“",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "heraufhalten",
+    "edition": "en",
+    "name_kind": "",
+    "text": "herauf- + halten",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Leidener",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Leiden + -er",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Beichtvater",
+    "edition": "de",
+    "name_kind": "",
+    "text": "[1] Determinativkompositum (Zusammensetzung) aus dem Stamm des Wortes Beichte und Vater",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Eisenwaren",
+    "edition": "de",
+    "name_kind": "",
+    "text": "Determinativkompositum, zusammengesetzt aus den Substantiven Eisen und Waren",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Niederlande",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "From nieder- (“low, nether”) + Lande (“lands (in a certain region)”), a plural of Land n, contrast with the more common plural Länder (“countries, nations”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Münchendorf",
+    "edition": "de",
+    "name_kind": "place",
+    "text": "Münchendorf wird 1147 nach Christus erstmals als Minchindorf urkundlich erwähnt. 1462 wird der Ort als Minkendorf bezeichnet.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Assisi",
+    "edition": "de",
+    "name_kind": "city",
+    "text": "[1] Name der antiken Stadt (lateinisch) Asisium ^(→ la)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Gotthard",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Name of a 10th - 11th century German saint, from Old High German got (“God”) + harti, herti (“hard, strong”). Cognate with English Goddard.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Baldger",
+    "edition": "de",
+    "name_kind": "given",
+    "text": "zusammengesetzt aus den althochdeutschen Begriffen bald ‚kühn‘, ‚freimütig‘ und ger ‚Wurfspeer‘",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Sophie",
+    "edition": "de",
+    "name_kind": "given",
+    "text": "ursprünglich französische Form von Sophia",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "5fd0a5045fea002476a0cf493bec18513bf94c9b608d105b0994c0ab172e2381",
+   "heading_senses": 4081,
+   "heading_direct_rows": 126,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 252,
+    "resolved": 252,
+    "never_target_cleaned": 2,
+    "emptied": 2,
+    "left": 0
+   },
+   "v6_rows": 39551,
+   "v6_rows_placed": 36801,
+   "word_rows_added": {
+    "en": 28451,
+    "de": 54206
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 37800,
+    "not_in_vocabulary": 71571,
+    "duplicate": 1012,
+    "placeholder": 37,
+    "over_limit": 40
+   },
+   "word_texts_capped": 124,
+   "name_rows_added": {
+    "en": 2328,
+    "de": 3120
+   },
+   "name_kinds": {
+    "dropped_offensive": 45,
+    "place": 2229,
+    "dropped_surname": 2441,
+    "dropped_other": 1368,
+    "city": 1047,
+    "given": 2017,
+    "country": 155,
+    "dropped_limit_or_placeholder": 19
+   },
+   "database_bytes": 168951808,
+   "compressed_bytes": 57691837,
+   "v6_compressed_bytes": 48894670,
+   "growth": 0.1799,
+   "counts": {
+    "vocabulary": 174823,
+    "terms": 161076,
+    "readings": 0,
+    "direct_translations": 585142,
+    "etymologies": 122208,
+    "origin_editions": 122208,
+    "name_origins": 5391
+   }
+  }
+ },
+ "fr": {
+  "before": {
+   "top5000_own": 0.4902,
+   "top5000_effective": 0.6122,
+   "all_own": 0.2103,
+   "all_effective": 0.2713,
+   "words": 140524
+  },
+  "after": {
+   "top5000_own": 0.641,
+   "top5000_effective": 0.7634,
+   "all_own": 0.4976,
+   "all_effective": 0.5883,
+   "words": 140524
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "immeuble",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Du latin immobilis (« qui ne bouge pas »).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "chevreuil",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Du latin capreolus.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "mire",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Déverbal de mirer, au sens de « signal fixe servant à orienter un instrument d’arpentage », de l’italien mira (« but, cible, visée » puis « visée, dispositif permettant d'ajuster un tir »).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "zéphirine",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "^([1]) De zéphyr dans le sens de tissu.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ale",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From English ale.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "aquavit",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Du scandinave akvavit, calque du latin aqua vitae (« eau de vie »).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "rubanière",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Dérivé de ruban, avec le suffixe -ière.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "badigeonner",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Dérivé de badigeon, avec le suffixe -er.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "lignée",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "De l’ancien français lignee (« ligne, alignement, lignée ») → voir ligne et -ée.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "superpréfet",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "De préfet avec le préfixe super-.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "andro",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Apocope de androgyne.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "quechua",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "De l’espagnol quechua.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "dzo",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Du tibétain མཛོ་, mdzo (même sens).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "acrimonieux",
+    "edition": "fr",
+    "name_kind": "",
+    "text": "Dérivé du nom acrimonie.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Brue-Auriac",
+    "edition": "fr",
+    "name_kind": "city",
+    "text": "Composé de Brue et de Auriac.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Rehoboth",
+    "edition": "fr",
+    "name_kind": "city",
+    "text": "D’un mot de l’hébreu biblique signifiant « larges espaces ».",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Port Mahon",
+    "edition": "fr",
+    "name_kind": "city",
+    "text": "De port et de l’espagnol Mahón.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Beuil",
+    "edition": "fr",
+    "name_kind": "city",
+    "text": "De l’occitan Buelh.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Isratine",
+    "edition": "fr",
+    "name_kind": "country",
+    "text": "Mot-Valise d’Israel et de Palestine.\n\nLe mot aurait été proposé par Saïf al-islam Kadhafi en 2009. référence nécessaire (résoudre le problème)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Béthencourt-sur-Somme",
+    "edition": "fr",
+    "name_kind": "city",
+    "text": "Composé de Béthencourt, sur et Somme.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "b9e6bfcf2f3572ed63bd148ec8cd28e3ae4b8748a5484d91ec35aba69b320629",
+   "heading_senses": 6337,
+   "heading_direct_rows": 112,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 774,
+    "resolved": 774,
+    "emptied": 3,
+    "left": 0
+   },
+   "v6_rows": 30511,
+   "v6_rows_placed": 26439,
+   "word_rows_added": {
+    "en": 17068,
+    "fr": 69893
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 28899,
+    "not_in_vocabulary": 227806,
+    "placeholder": 414,
+    "duplicate": 11339,
+    "over_limit": 453
+   },
+   "word_texts_capped": 42,
+   "name_rows_added": {
+    "en": 2706,
+    "fr": 37189
+   },
+   "name_kinds": {
+    "dropped_other": 9682,
+    "place": 11346,
+    "city": 21904,
+    "given": 5820,
+    "dropped_surname": 6645,
+    "country": 825,
+    "dropped_offensive": 99,
+    "dropped_limit_or_placeholder": 6396
+   },
+   "database_bytes": 162689024,
+   "compressed_bytes": 56142934,
+   "v6_compressed_bytes": 45335285,
+   "growth": 0.2384,
+   "counts": {
+    "vocabulary": 151419,
+    "terms": 127859,
+    "readings": 0,
+    "direct_translations": 634408,
+    "etymologies": 117472,
+    "origin_editions": 117472,
+    "name_origins": 39016
+   }
+  }
+ },
+ "it": {
+  "before": {
+   "top5000_own": 0.4044,
+   "top5000_effective": 0.5164,
+   "all_own": 0.2006,
+   "all_effective": 0.2376,
+   "words": 207323
+  },
+  "after": {
+   "top5000_own": 0.5946,
+   "top5000_effective": 0.7144,
+   "all_own": 0.4016,
+   "all_effective": 0.4656,
+   "words": 207323
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "monovalente",
+    "edition": "it",
+    "name_kind": "",
+    "text": "composto da mono-( dal greco μονο-, da μόνος ossia unico, solo) e da valente",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "dendrologia",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From dendro- + -logia.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "presento",
+    "edition": "it",
+    "name_kind": "",
+    "text": "vedi presentare",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "arsinico",
+    "edition": "it",
+    "name_kind": "",
+    "text": "Deriva da arsenico",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "biconcavo",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From bi- + concavo.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "trovandola",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From trovando + -la.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "capostazione",
+    "edition": "it",
+    "name_kind": "",
+    "text": "composto di capo ( dal latino caput) e stazione",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "patinatura",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From patinare + -tura.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "autoflagellazione",
+    "edition": "it",
+    "name_kind": "",
+    "text": "formato da auto- (dal grrco αὐτός cioè \"stesso\") e flagellazione",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "superalcolico",
+    "edition": "it",
+    "name_kind": "",
+    "text": "Da super- e alcolico",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "foularino",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From foulard + -ino.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "antimonio",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Latin antimonium.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bussare",
+    "edition": "it",
+    "name_kind": "",
+    "text": "Dal longobardo *bōzzan ‘battere’, che si ritrova nel tedesco meridionale boßen ‘trebbiare, percuotere’",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "rinevicare",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ri- + nevicare.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Istanbul",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Turkish İstanbul.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Amatrice",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Use of the name dates back to the late 15ᵗʰ century, from earlier Matrice, likely through a rebracketing of la Matrice.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Cracovia",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Learned borrowing from Latin Cracōvia.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Anzio",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Learned borrowing from Latin Antium.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Nola",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Latin Nola.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Kaliningrad",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Internationalism: Transliteration of Russian Калининград (Kaliningrad).",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "1ff953614e9d6980f4d682d393cd294f15c7abfdb0bbcd6c3dad33169fd60b99",
+   "heading_senses": 3967,
+   "heading_direct_rows": 57,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 190,
+    "resolved": 190,
+    "never_target_cleaned": 1,
+    "emptied": 1,
+    "left": 0
+   },
+   "v6_rows": 43008,
+   "v6_rows_placed": 38003,
+   "word_rows_added": {
+    "en": 27553,
+    "it": 45712
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 40995,
+    "not_in_vocabulary": 8715,
+    "duplicate": 7205,
+    "placeholder": 3177,
+    "over_limit": 1
+   },
+   "word_texts_capped": 4,
+   "name_rows_added": {
+    "en": 2204,
+    "it": 1147
+   },
+   "name_kinds": {
+    "dropped_other": 1024,
+    "city": 781,
+    "dropped_surname": 3844,
+    "place": 810,
+    "given": 1585,
+    "country": 175,
+    "dropped_limit_or_placeholder": 1255,
+    "dropped_offensive": 5
+   },
+   "database_bytes": 136970240,
+   "compressed_bytes": 45298797,
+   "v6_compressed_bytes": 39675507,
+   "growth": 0.1417,
+   "counts": {
+    "vocabulary": 214271,
+    "terms": 97058,
+    "readings": 0,
+    "direct_translations": 370284,
+    "etymologies": 116273,
+    "origin_editions": 116273,
+    "name_origins": 3333
+   }
+  }
+ },
+ "hu": {
+  "before": {
+   "top5000_own": 0.3484,
+   "top5000_effective": 0.3648,
+   "all_own": 0.2145,
+   "all_effective": 0.2316,
+   "words": 115924
+  },
+  "after": {
+   "top5000_own": 0.4316,
+   "top5000_effective": 0.45,
+   "all_own": 0.2702,
+   "all_effective": 0.2918,
+   "words": 115924
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "kiszabadul",
+    "edition": "en",
+    "name_kind": "",
+    "text": "ki- + szabadul",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "farkasember",
+    "edition": "en",
+    "name_kind": "",
+    "text": "farkas + ember",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "levet",
+    "edition": "en",
+    "name_kind": "",
+    "text": "le- + vet",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "tennivaló",
+    "edition": "en",
+    "name_kind": "",
+    "text": "tenni + való",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "burgonyaleves",
+    "edition": "en",
+    "name_kind": "",
+    "text": "burgonya + leves",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "csárda",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Ottoman Turkish چارطاق (çardak, “arbour, summerhouse”), from Persian چارتاق (čârtâq, “four-arch”), from چار (čâr, “four”) + طاق (tâq, “arch”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "poligráf",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From English polygraph.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "egyeztet",
+    "edition": "en",
+    "name_kind": "",
+    "text": "egyezik + -tet",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "környezetvédő",
+    "edition": "en",
+    "name_kind": "",
+    "text": "környezet + védő",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "statisztikai",
+    "edition": "en",
+    "name_kind": "",
+    "text": "statisztika + -i",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bőség",
+    "edition": "en",
+    "name_kind": "",
+    "text": "bő + -ség",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "nyelvészeti",
+    "edition": "en",
+    "name_kind": "",
+    "text": "nyelvészet + -i",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "gyűlölködő",
+    "edition": "en",
+    "name_kind": "",
+    "text": "gyűlölködik + -ő",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "beír",
+    "edition": "en",
+    "name_kind": "",
+    "text": "be- + ír",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bertalan",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From Ancient Greek Βαρθολομαῖος (Bartholomaîos), from Aramaic בר and תלמי.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Máriakálnok",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Mária + Kálnok",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Mianmar",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "From Burmese မြန်မာ (mranma, “Myanmar”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Barbados",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "Borrowed from English Barbados.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Hajdúböszörmény",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "hajdú + böszörmény",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bogdán",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Ultimately from Proto-Slavic *Bogъdanъ.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "12a08ea30ec0e882c5851be21593cbb17df753ebfd12b71a113be608c03d0c91",
+   "heading_senses": 785,
+   "heading_direct_rows": 34,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 15,
+    "resolved": 15,
+    "left": 0
+   },
+   "v6_rows": 25591,
+   "v6_rows_placed": 24824,
+   "word_rows_added": {
+    "en": 6502
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 26189,
+    "not_in_vocabulary": 1123,
+    "duplicate": 321,
+    "placeholder": 13
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 686
+   },
+   "name_kinds": {
+    "city": 144,
+    "place": 141,
+    "dropped_other": 393,
+    "country": 131,
+    "given": 270,
+    "dropped_surname": 119,
+    "dropped_limit_or_placeholder": 2
+   },
+   "database_bytes": 58765312,
+   "compressed_bytes": 22995266,
+   "v6_compressed_bytes": 22137775,
+   "growth": 0.0387,
+   "counts": {
+    "vocabulary": 120253,
+    "terms": 83326,
+    "readings": 0,
+    "direct_translations": 179255,
+    "etymologies": 32093,
+    "origin_editions": 32093,
+    "name_origins": 686
+   }
+  }
+ },
+ "pt": {
+  "before": {
+   "top5000_own": 0.4822,
+   "top5000_effective": 0.6206,
+   "all_own": 0.2257,
+   "all_effective": 0.2953,
+   "words": 134141
+  },
+  "after": {
+   "top5000_own": 0.5326,
+   "top5000_effective": 0.6746,
+   "all_own": 0.3118,
+   "all_effective": 0.3997,
+   "words": 134141
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "girino",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do grego antigo γυρίνος, pelo latim gyrinus.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "cardioscópio",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do grego antigo καρδία \"coração\" + σκοπειν \"observar\".",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "lucrativo",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do latim lucrativus⁽ˡᵃ⁾ (lucratīvus).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "alfaia",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do árabe da Hispânia الحَاجَ (alḥáya), do árabe clássico حَاجَة (ḥāyah), \"objeto necessário ou valioso\" ou de حِلْيَة (ḥilyah), \"ornato\". Confronte-se com alage.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "antifraude",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From anti- + fraude.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "revestimento",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From revestir + -mento.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "arrocha",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Deverbal from arrochar.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "institucionalizar",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From institucional + -izar.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "temperado",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do latim temperatus⁽ˡᵃ⁾, a, um.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "amorenar",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From a- + moreno + -ar.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "pusilanimidade",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do latim pusillanimitas⁽ˡᵃ⁾.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "demótico",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "Do grego demotikós (relativo à gente do povo, popular, plebeu).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "aeronauticamente",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From aeronáutico + -mente.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "apostrofar",
+    "edition": "pt",
+    "name_kind": "",
+    "text": "(Morfologia) apóstrofo + -ar",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Perúgia",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Latin Perusia. Cognate with Italian Perugia and Sicilian Pirùcia.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Oxford",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Unadapted borrowing from English Oxford.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ariège",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Unadapted borrowing from French Ariège.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Félix",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Borrowed from Latin Fēlīx, from fēlīx (“happy; lucky”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Barreiro",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From barreiro (“clay pit”), from barro (“mud, clay”) or -eiro.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Vila Nova de Gaia",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Vila Nova and Gaia, which were united into a single city in 1834. The second element comes from Old Galician-Portuguese Gaia, from Latin Cale, ultimately from Proto-Celtic.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "19af9c5a57b4c2a48bbf99d3e8980de0beb12a4162a2b80af327fc6689335c42",
+   "heading_senses": 1768,
+   "heading_direct_rows": 58,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 10788,
+    "resolved": 10788,
+    "emptied": 2,
+    "left": 0
+   },
+   "v6_rows": 31420,
+   "v6_rows_placed": 28541,
+   "word_rows_added": {
+    "en": 5554,
+    "pt": 25107
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 32526,
+    "not_in_vocabulary": 26284,
+    "duplicate": 4446,
+    "placeholder": 264,
+    "over_limit": 32
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 2434,
+    "pt": 2
+   },
+   "name_kinds": {
+    "city": 604,
+    "dropped_other": 656,
+    "given": 638,
+    "place": 1062,
+    "dropped_surname": 678,
+    "country": 132,
+    "dropped_offensive": 41,
+    "dropped_limit_or_placeholder": 30
+   },
+   "database_bytes": 92778496,
+   "compressed_bytes": 33575262,
+   "v6_compressed_bytes": 31757460,
+   "growth": 0.0572,
+   "counts": {
+    "vocabulary": 141690,
+    "terms": 101708,
+    "readings": 0,
+    "direct_translations": 306023,
+    "etymologies": 62081,
+    "origin_editions": 62081,
+    "name_origins": 2363
+   }
+  }
+ },
+ "tr": {
+  "before": {
+   "top5000_own": 0.3288,
+   "top5000_effective": 0.3398,
+   "all_own": 0.1475,
+   "all_effective": 0.1639,
+   "words": 107829
+  },
+  "after": {
+   "top5000_own": 0.3608,
+   "top5000_effective": 0.372,
+   "all_own": 0.1727,
+   "all_effective": 0.1901,
+   "words": 107829
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "muavin",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça معاوِن (muˁāwin, “yardım eden, yardımcı”) sözcüğünden.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "fasafiso",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Onomatopoeic.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "sakıt",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "asimetrik",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Fransızca",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bela",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça بَلَا (belā)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "cennet",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Ottoman Turkish جنت, from Old Anatolian Turkish جَنَّت, borrowed from Classical Persian جَنَّت (jannat), borrowed from Arabic جَنَّة (janna). Compare Azerbaijani cənnət and Albanian xhenet.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "periyot",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Fransızca période (fr)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ağılamak",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ağı (“poison”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "çoktan",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "çok + tan",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "irsen",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ani",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "buhran",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça بحران kökünden gelen buḥrān \"hastalığın dönüm noktası, kriz\" sözcüğünden alıntıdır. Arapça sözcük Aramice/Süryanice bḥr kökünden gelen bəḥrānā בחרנא \"sınav, sınayış; hastalığın dönüm noktası, kriz\" sözcüğünden alıntıdır. Bu sözcük Aramice/Süryanice bəḥar בְּחַר \"sınama, yargılama\" sözcüğünden türetilmiştir.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "talimat",
+    "edition": "tr",
+    "name_kind": "",
+    "text": "Arapça تعليمات (taʕli:ma:t(un), “m”)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "sporculuk",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From sporcu + -luk.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Aydınlık",
+    "edition": "tr",
+    "name_kind": "place",
+    "text": "Aydın + -lık",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Gölbaşı",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From göl (“lake”) + başı (“leader”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bamsı",
+    "edition": "tr",
+    "name_kind": "given",
+    "text": "Eski Türkçe",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Togay",
+    "edition": "tr",
+    "name_kind": "given",
+    "text": "Tugay kavramının farklı yazılışı",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Nartan",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From East Circassian Нартэн (Nartɛn) or West Circassian Нартэн (Nartɛn). The name is derived from the нарт (nart, “Nart”) sagas, the foundational mythology of the North Caucasus.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Asım",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Inherited from Ottoman Turkish عاصم, from Arabic عَاصِم (ʕāṣim, “protector”).",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "924ac374dcf040f70bc542403938f821f9c5fba59d5bb254d3a9fa0e9938a8eb",
+   "heading_senses": 697,
+   "heading_direct_rows": 39,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 224,
+    "resolved": 224,
+    "left": 0
+   },
+   "v6_rows": 16645,
+   "v6_rows_placed": 14457,
+   "word_rows_added": {
+    "en": 1842,
+    "tr": 6634
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 15816,
+    "not_in_vocabulary": 8806,
+    "duplicate": 952,
+    "placeholder": 35,
+    "over_limit": 2
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 2059,
+    "tr": 768
+   },
+   "name_kinds": {
+    "given": 1061,
+    "country": 137,
+    "dropped_other": 2147,
+    "city": 1083,
+    "place": 546,
+    "dropped_limit_or_placeholder": 852,
+    "dropped_surname": 1675,
+    "dropped_offensive": 11
+   },
+   "database_bytes": 45281280,
+   "compressed_bytes": 17523838,
+   "v6_compressed_bytes": 16460504,
+   "growth": 0.0646,
+   "counts": {
+    "vocabulary": 112754,
+    "terms": 50159,
+    "readings": 0,
+    "direct_translations": 164780,
+    "etymologies": 25121,
+    "origin_editions": 25121,
+    "name_origins": 2818
+   }
+  }
+ },
+ "ru": {
+  "before": {
+   "top5000_own": 0.3206,
+   "top5000_effective": 0.8468,
+   "all_own": 0.2961,
+   "all_effective": 0.6769,
+   "words": 133846
+  },
+  "after": {
+   "top5000_own": 0.388,
+   "top5000_effective": 0.9164,
+   "all_own": 0.3597,
+   "all_effective": 0.7833,
+   "words": 133846
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "планшет",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от франц. planchette, образовано суффиксальным способом от франц. planche «доска, планка», далее от лат. planca.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "жупан",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от праслав. *županъ, от которого в числе прочего произошли: др.-русск. жѹпанъ, жюпанъ, ст.-слав. жоупанъ[а также], болг. жупа́н, др.-сербск. жупань сербохорв. жупан, словен. župàn «должностное лицо, начальник комитата», чеш. župan «управитель округа», словац. župan «кондуктор», в.-луж. županᴵ; из праслав. *župa (см. жу́па). Связано чередованием гласных с др.-чеш. hpán, чеш. pán, др.-пол",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "рысь",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Из праслав. *rьstьjǫ, от которого в числе прочего произошли: ст.-слав. ристати, риштѫ (περιτρέχειν, Супр.), др.-русск. ристати, ри́щу «бегать, быстро ходить; скакать, прыгать», русск. риста́ть (риста́ю, рищу́) «бежать, скакать», риста́лище «место для состязаний в беге, скачек», укр. ристь «рысь». Связано чередованием гласных с польск. rześcią «рысью». Родственно лит. rìstas «быстрый, проворный», r",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "базироваться",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Образовано добавлением -ся к глаголу базировать, далее от ??",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "бурно",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от сущ. буря, далее из праслав., от которого в числе прочего произошли: ст.-слав. боурІА (др.-греч. λαῖλαψ), укр. бу́ря, болг. бура, буря, сербохорв. бу̏ра, словенск. búrja, чешск. bouře, польск. burza, др.-польск. burzá (вин. п. burzą); восходит к праиндоевр. *bhūr-. Родственно латышск. baũr̨uot «мычать», норв. būra «мычать», др.-ирл. búriud «мычание», búrach «разрывание земли», по-вид",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "воспрещённый",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от гл. воспрещать, воспретить, из праслав. *pret-, от которого в числе прочего произошли: церк.-слав., ст.-слав., русск.-церк.-слав. прѣтити, прѣштѫ (ἀπειλεῖν), русск. претить, болг. пре́тя, сербохорв. приjѐтити, при̏jети̑м «грозить», словенск. prẹtíti, prẹtím — то же, н.-луж. pśěśiś — то же. Предполагают родство с перёк, перечить или переть. Использованы данные словаря М. Фасмера. См. ",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "пропан",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "От нем. Propan «пропан», далее из франц. propionique, далее из pro- + pionique:\n* первая часть — из πρό «впереди, перед», из праиндоевр. *pro- «вперёд»;\n* вторая часть — из πίων «жир», далее из праиндоевр. *peyH- «жиреть; жирный (о молоке)».",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "беспошлинный",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от пошлинный, из пошлина, далее от др.-русск. пошьлина (также в знач. «старинный обычай», собственно: чьто пошьло есть), от пошьлъ (пошёл), далее из по- + шьлъ, далее из праслав. *šьdlъ «ходил, шёл», от которого в числе прочего произошли:др.-русск. шьлъ, ст.-слав. шьлъ, польск. szedł; связано с ход (*хoditi, ходить); восходит к праиндоевр. *sed- «ходить». Использованы данные словаря М. ",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "экстрасенс",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от лат. extra «вне, сверх, снаружи» + sensus «чувство, ощущение», далее от ??",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "крис",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "От малайск. keris, от яв. ꦏꦼꦫꦶꦱ꧀ (keris), от ст.-яван. ꦔꦶꦫꦶꦱ꧀ (ngiris), далее от ??",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ампула",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от лат. ampulla «ампула, фляга, пузырёк»; уменьш. от amphora, из др.-греч. ἀμφορεύς «носимый с обеих сторон», от др.-греч. ἀμφί «оба» + др.-греч. φορέω «нести».",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "вич",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Происходит от суффиксов -евич/-ович, далее от ??",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "стритфуд",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "Первая часть — от ср.-англ. strete «улица», далее из др.-англ. stret, stræt «улица, дорога», далее из прагерм. *strātu «дорога» (от которого также произошли: брет. straed «улица», валл. stryd «улица», датск. stræde «узкая улочка, переулок», ирл. sráid «улица», исл., фарерск. stræti «улица», корн. stret «улица», лимб. straot, sjtraot «улица», люксемб. Strooss «улица, дорога», мэн. straid «улица», н",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "снос",
+    "edition": "ru",
+    "name_kind": "",
+    "text": "От гл. сносить, из с- + носить, далее из формы, связанной чередованием с нести, от праслав. *nesti, от которого в числе прочего произошли: др.-русск., ст.-слав. нєсти, нєсѫ (др.-греч. φέρειν, ἐκκομίζειν), русск., укр. нести, болг. неса́, сербохорв. нѐсти, нѐсе̑м, словенск. nesti, nésem, чешск. nést, nesu, словацк. niesť, nesiem, польск. nieść, niosę, в.-луж. ńesć, н.-луж. ńasć; восходит к праиндое",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Анкара",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Transliteration of Turkish Ankara.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Икария",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Borrowed from Ancient Greek Ῑ̓κᾰρῐ́ᾱ (Īkărĭ́ā).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ахерон",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Borrowed from Latin Acheron, from Ancient Greek Ἀχέρων (Akhérōn, “lamentation”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ушково",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From the surname Ушко́в (Uškóv). The settlement was renamed from Тюрисевя (Tjurisevja) in 1948 after Dmitrij Konstantinovič Uškov (Russian Wikipedia article), who was killed in action on the Eastern Front in World War II and awarded the title Hero of the Soviet Union post mortem. It was thought that he died near the settlement.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Парфия",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From Ancient Greek Παρθία (Parthía).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Альметьевск",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From Альме́т (Alʹmét), from Tatar Әлмәт (Älmät), after the founder of the village.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "b9992090962cc7f8ca59655fa20757ad45b7e27833e1e28b5791ec323fe7b239",
+   "heading_senses": 1539,
+   "heading_direct_rows": 26,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 166,
+    "resolved": 166,
+    "never_target_cleaned": 2,
+    "emptied": 2,
+    "left": 0
+   },
+   "v6_rows": 40475,
+   "v6_rows_placed": 38439,
+   "word_rows_added": {
+    "en": 544,
+    "ru": 33016
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 39287,
+    "not_in_vocabulary": 372449,
+    "placeholder": 30145,
+    "duplicate": 997,
+    "over_limit": 51
+   },
+   "word_texts_capped": 218,
+   "name_rows_added": {
+    "en": 1278,
+    "ru": 13
+   },
+   "name_kinds": {
+    "dropped_other": 488,
+    "given": 445,
+    "city": 435,
+    "dropped_surname": 10441,
+    "dropped_limit_or_placeholder": 41,
+    "country": 112,
+    "dropped_offensive": 84,
+    "place": 299
+   },
+   "database_bytes": 244432896,
+   "compressed_bytes": 48101095,
+   "v6_compressed_bytes": 36626324,
+   "growth": 0.3133,
+   "counts": {
+    "vocabulary": 135165,
+    "terms": 131118,
+    "readings": 0,
+    "direct_translations": 387830,
+    "etymologies": 74035,
+    "origin_editions": 74035,
+    "name_origins": 1282
+   }
+  }
+ },
+ "pl": {
+  "before": {
+   "top5000_own": 0.3354,
+   "top5000_effective": 0.907,
+   "all_own": 0.3681,
+   "all_effective": 0.7044,
+   "words": 155660
+  },
+  "after": {
+   "top5000_own": 0.3694,
+   "top5000_effective": 0.9354,
+   "all_own": 0.4309,
+   "all_effective": 0.8038,
+   "words": 155660
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "poznawanie",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "pol. poznawać + -anie",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "gołkiem",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From goły + -kiem. Compare całkiem and chyłkiem.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "stalking",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "ang. stalking",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "atman",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Learned borrowing from Sanskrit आत्मन् (ātman).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bilokacja",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From bi- + lokacja. First attested in 1871.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "chujnia",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "prawdopodobnie z ros. хуйня",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "rozrzutność",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "pol. rozrzutny + -ość",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "baranica",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "pol. baran + -ica",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "łykowaty",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From łyko + -owaty.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "lirnik",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From lira + -nik.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "antybioza",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From anty- + -bioza.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bąblasty",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From bąbel + -asty.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "upozorowywać",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From upozorować + -ywać.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "tesla",
+    "edition": "pl",
+    "name_kind": "",
+    "text": "serbsko-chorwacki; od nazwiska wynalazcy Nikola Tesli",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bendery",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Middle Ukrainian, from Ottoman Turkish بندر (Bender), borrowed from Classical Persian بَنْدَر (bandar, “port”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Izydor",
+    "edition": "pl",
+    "name_kind": "given",
+    "text": "łac. Isidorus < gr. Ἰσίδωρος < gr. Ἶσις + δῶρον → dosł. „dar Izydy”",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bordeaux",
+    "edition": "pl",
+    "name_kind": "city",
+    "text": "franc. Bordeaux",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Symferopol",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Ukrainian Сімферо́поль (Simferópolʹ), from Ancient Greek Συμφερόπολις (Sumpherópolis, “city of usefulness”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Nowosybirsk",
+    "edition": "pl",
+    "name_kind": "city",
+    "text": "ros. Новосибирск (Nowosibirsk) < ros. новый + Сибирь + -ск → nowy + Sybir (Syberia) + -sk\n\nZałożony w 1893 roku jako wieś Nowaja Dieriewnia (ros. Новая Деревня), nieoficjalnie nazywana Gusiewką, od nazwiska Gusiew. W 1894 roku przemianowaną ją, nadając nazwę Aleksandrowskij, na cześć Aleksandra III Romanowa. W 1895 na Nowonikołajewskij, na cześć cesarza Mikołaja II Romanowa. Od 1903 roku miasto No",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Bamberga",
+    "edition": "pl",
+    "name_kind": "place",
+    "text": "łac. Bamberga",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "ba93864f6a5b214e29179d6c88f3cf1558c8e591c551987e44c1970ad79815d0",
+   "heading_senses": 3979,
+   "heading_direct_rows": 67,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 39370,
+    "resolved": 39370,
+    "emptied": 1,
+    "left": 0
+   },
+   "v6_rows": 59015,
+   "v6_rows_placed": 54178,
+   "word_rows_added": {
+    "en": 8125,
+    "pl": 20344
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 56958,
+    "not_in_vocabulary": 27428,
+    "duplicate": 1948,
+    "placeholder": 270,
+    "over_limit": 4
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 2897,
+    "pl": 2569
+   },
+   "name_kinds": {
+    "city": 1737,
+    "dropped_other": 1868,
+    "given": 1753,
+    "dropped_surname": 7640,
+    "country": 251,
+    "place": 1725,
+    "dropped_limit_or_placeholder": 117,
+    "dropped_offensive": 29
+   },
+   "database_bytes": 116723712,
+   "compressed_bytes": 40956697,
+   "v6_compressed_bytes": 40866630,
+   "growth": 0.0022,
+   "counts": {
+    "vocabulary": 164875,
+    "terms": 114415,
+    "readings": 0,
+    "direct_translations": 389868,
+    "etymologies": 87484,
+    "origin_editions": 87484,
+    "name_origins": 5400
+   }
+  }
+ },
+ "nl": {
+  "before": {
+   "top5000_own": 0.5392,
+   "top5000_effective": 0.801,
+   "all_own": 0.3298,
+   "all_effective": 0.4623,
+   "words": 133486
+  },
+  "after": {
+   "top5000_own": 0.6792,
+   "top5000_effective": 0.9018,
+   "all_own": 0.5045,
+   "all_effective": 0.6657,
+   "words": 133486
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "haaruitval",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van haar zn en uitval zn",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "breedgeschouderd",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van breed en geschouderd",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "kalkachtig",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From kalk + -achtig.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "relaxen",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From English relax.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "afscheiding",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "Naamwoord van handeling van afscheiden met het achtervoegsel -ing",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "asla",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van as zn en la zn",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "verkiezingsbelofte",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van verkiezing en belofte met het invoegsel -s-",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "omgooien",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From om + gooien.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "begoocheling",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "Naamwoord van handeling van begoochelen met het achtervoegsel -ing.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ijkpunt",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van ijk ww en punt zn",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "origine",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "Leenwoord uit het Frans, in de betekenis van ‘oorsprong’ voor het eerst aangetroffen in het jaar 1720\n\nvan Frans origine",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "allergie",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "Leenwoord uit het Duits, in de betekenis van ‘overgevoeligheid voor bepaalde stoffen’ voor het eerst aangetroffen in 1910",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "zelfonderricht",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "samenstelling van zelf zn en onderricht zn",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "morsecode",
+    "edition": "nl",
+    "name_kind": "",
+    "text": "van Engels Morse code, een eponiem dat verwijst naar de Amerikaanse kunstschilder S. Morse die rond 1837 een manier bedacht om berichten om te zetten in een patroon van signalen die telegrafisch konden worden overgebracht, tegenwoordig op te vatten als samenstelling van morse zn en code zn",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Hartwerd",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "First attested as hertwarth in the 13th century. Borrowed from West Frisian Hartwert, derived in turn from a compound of Old Frisian Harte (a personal name) and wert (“artificial mound used for habitation”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Balinge",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "First attested as balinghe in 1381-1383. Derived from a familiar form of Old Dutch Baldo (a personal name) suffixed with the collectivising suffix -ing-.\nSee also Dutch Low Saxon Baoling.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Buiten de Veste",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Derived from buiten (“outside of”) and veste (“fortress, fortifications”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Planetenbuurt",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "All compounds of the plural form of planeet (“planet”) and buurt (“neighbourhood, quarter”). The neighbourhoods' streets are named after planets.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Oudendijk",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "* (Noord-Holland) First attested as oudendyc in 1423 and 1424. Compound of Middle Dutch out (“old”) and dyc (“levee”).\n* (Noord-Brabant) Compound of oud (“old”) and dijk (“levee”). So named to distinguish the settlement from Nieuwendijk.\n* (Hoeksche Waard, near Goudswaard) Attested as Ouden Dyk in 1773. Compound of an inflected form of oud (“old”) and dijk (“levee”). So named to distinguish the se",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Borne",
+    "edition": "nl",
+    "name_kind": "place",
+    "text": "van Middelnederlands Borgonden via Protogermaans *burgundjô, te vergelijken met Protokeltisch *brigantī \"hooggelegen plaats\", van Proto-Indo-Europees *bʰérǵʰonts \"hoog\"",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "58b9952be07bb2997fb6f3be43531719f4f764b5ceb13e7a1420b25ca02151c5",
+   "heading_senses": 1031,
+   "heading_direct_rows": 52,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 98,
+    "resolved": 98,
+    "never_target_cleaned": 1,
+    "emptied": 1,
+    "left": 0
+   },
+   "v6_rows": 45531,
+   "v6_rows_placed": 37304,
+   "word_rows_added": {
+    "en": 9162,
+    "nl": 51531
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 130651,
+    "already_has_origin": 38726,
+    "placeholder": 16,
+    "duplicate": 2619,
+    "over_limit": 8
+   },
+   "word_texts_capped": 1,
+   "name_rows_added": {
+    "en": 9162,
+    "nl": 960
+   },
+   "name_kinds": {
+    "place": 8880,
+    "dropped_other": 2264,
+    "city": 452,
+    "dropped_surname": 350,
+    "given": 547,
+    "country": 243,
+    "dropped_offensive": 22,
+    "dropped_limit_or_placeholder": 2
+   },
+   "database_bytes": 105541632,
+   "compressed_bytes": 36757432,
+   "v6_compressed_bytes": 30285631,
+   "growth": 0.2137,
+   "counts": {
+    "vocabulary": 136447,
+    "terms": 77632,
+    "readings": 0,
+    "direct_translations": 373160,
+    "etymologies": 106224,
+    "origin_editions": 106224,
+    "name_origins": 10108
+   }
+  }
+ },
+ "cs": {
+  "before": {
+   "top5000_own": 0.2894,
+   "top5000_effective": 0.7668,
+   "all_own": 0.16,
+   "all_effective": 0.4377,
+   "words": 119261
+  },
+  "after": {
+   "top5000_own": 0.3444,
+   "top5000_effective": 0.827,
+   "all_own": 0.2097,
+   "all_effective": 0.5219,
+   "words": 119261
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "ostřelovač",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ostřelovat + -č.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "hovorné",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From hovor (“talk”) + -né.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "pygmejský",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Pygmej + -ský.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bangkokský",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Bangkok + -ský.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "bědný",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Proto-Slavic *bědьnъ.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "vinšovat",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From German wünschen + Czech -ovat.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "diktátor",
+    "edition": "cs",
+    "name_kind": "",
+    "text": "Z latinského dictātor odvozeného činitelskou příponou -or od supinového kmene slovesa dictāre, což je vlastně frekventativum slovesa dīcĕre.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "posedlost",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From posedlý + -ost.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "začít",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Old Czech začieti, from Proto-Slavic *začęti. By surface analysis, za- + -čieti. By surface analysis, za + -čít.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "blahopřát",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From blaho + přát.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "troll",
+    "edition": "cs",
+    "name_kind": "",
+    "text": "Ze švédského troll.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "kůrovec",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From kůra + -ovec.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "amorfní",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Derived from Ancient Greek ἄμορφος (ámorphos, “without form, shapeless, deformed”). First attested in the 19th century.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "cukrovka",
+    "edition": "cs",
+    "name_kind": "",
+    "text": "Složením základu cukr a přípony -ovka.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ligurie",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From Latin Liguria, from Ancient Greek Λίγυς (Lígus).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Lazce",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "(generally): From Old Czech lazce, a plural form of lazec, which is a diminutive of Old Czech laz (“land acquired by forest burning”). Compare also other Czech toponyms Laz, Lazy, Lazníky or Lažany.\n(quarter of Olomouc): The oldest written mention of the name of the place is from 1298, when the settlement was called in singular Lasecz. The singular was used solely until the end of the 14 century (",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Azory",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Derived from Portuguese Açores (“Azores”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Gustav",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Derived from Swedish Gustav.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Benjamín",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Borrowed from Late Latin Benjamin, from Ancient Greek Βενιαμίν (Beniamín), from Biblical Hebrew בִּנְיָמִין (binyamīn).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Norimberk",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Possibly from Medieval Latin Norinberga. Compare Polish Norymberga.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "830da5b350afb1a3b9654103ea3b9aea82ebe637b45800b992029d9751a0176b",
+   "heading_senses": 422,
+   "heading_direct_rows": 12,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 12615,
+    "resolved": 12615,
+    "left": 0
+   },
+   "v6_rows": 19509,
+   "v6_rows_placed": 18384,
+   "word_rows_added": {
+    "en": 4318,
+    "cs": 4348
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 18732,
+    "not_in_vocabulary": 3735,
+    "placeholder": 51,
+    "duplicate": 309,
+    "over_limit": 5
+   },
+   "word_texts_capped": 6,
+   "name_rows_added": {
+    "en": 476
+   },
+   "name_kinds": {
+    "dropped_surname": 1319,
+    "dropped_offensive": 4,
+    "city": 99,
+    "given": 157,
+    "place": 129,
+    "dropped_other": 118,
+    "country": 91
+   },
+   "database_bytes": 65941504,
+   "compressed_bytes": 24513511,
+   "v6_compressed_bytes": 23973249,
+   "growth": 0.0225,
+   "counts": {
+    "vocabulary": 128115,
+    "terms": 58398,
+    "readings": 0,
+    "direct_translations": 274212,
+    "etymologies": 28175,
+    "origin_editions": 28175,
+    "name_origins": 470
+   }
+  }
+ },
+ "el": {
+  "before": {
+   "top5000_own": 0.3008,
+   "top5000_effective": 0.8356,
+   "all_own": 0.1287,
+   "all_effective": 0.4327,
+   "words": 103863
+  },
+  "after": {
+   "top5000_own": 0.3914,
+   "top5000_effective": 0.8954,
+   "all_own": 0.2785,
+   "all_effective": 0.6275,
+   "words": 103863
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "διοικητής",
+    "edition": "el",
+    "name_kind": "",
+    "text": "διοικητής < (διαχρονικό δάνειο) ελληνιστική κοινή διοικητής < αρχαία ελληνική διοικέω / διοικῶ, διοικη- + -τής < διά + οἶκος",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "αντικειμενοστρεφής",
+    "edition": "el",
+    "name_kind": "",
+    "text": "αντικειμενοστρεφής < αντικείμενο + -στρεφής Δείτε και τη συζήτηση σελίδας.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ζωηράδα",
+    "edition": "el",
+    "name_kind": "",
+    "text": "ζωηράδα < ζωηρός + -άδα",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "πολυβόλο",
+    "edition": "el",
+    "name_kind": "",
+    "text": "πολυβόλο < (διαχρονικό δάνειο) καθαρεύουσα πολυβόλον < ουσιαστικοποιημένο ουδέτερο από την ελληνιστική κοινή πολυβόλος.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "αδερφικός",
+    "edition": "el",
+    "name_kind": "",
+    "text": "αδερφικός < αδερφός < αδελφός",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ακμή",
+    "edition": "el",
+    "name_kind": "",
+    "text": "ακμή < (διαχρονικό δάνειο) αρχαία ελληνική ἀκμή < πρωτοϊνδοευρωπαϊκή ρίζα *h₂eḱ- (κοφτερός)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "χαλάστρα",
+    "edition": "el",
+    "name_kind": "",
+    "text": "χαλάστρα < μεσαιωνική ελληνική < χαλώ",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "μικροφίλμ",
+    "edition": "el",
+    "name_kind": "",
+    "text": "μικροφίλμ < αγγλική microfilm < micro- (<αρχαία ελληνική μικρός) + film (< μέση αγγλική filme < αγγλοσαξονικά filmen < πρωτογερμανική *filminją (δέρμα, μεμβράνη) < πρωτοϊνδοευρωπαϊκή ρίζα *pélno-mo (μεμβράνη) < *pel- (καλύπτω, δέρμα)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "αμερικανάκι",
+    "edition": "el",
+    "name_kind": "",
+    "text": "αμερικανάκι < Αμερικανός + υποκοριστικό επίθημα -άκι",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "επάγγελμα",
+    "edition": "el",
+    "name_kind": "",
+    "text": "επάγγελμα < αρχαία ελληνική ἐπάγγελμα < ἐπαγγέλλομαι",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ξυστά",
+    "edition": "el",
+    "name_kind": "",
+    "text": "ξυστά < ξυστός",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "αηδιαστικός",
+    "edition": "el",
+    "name_kind": "",
+    "text": "αηδιαστικός < (αηδιάζω) αοριστικό θέμα αηδιασ- + -τικός (μαρτυρείται από το 1886)",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "μάκενα",
+    "edition": "el",
+    "name_kind": "",
+    "text": "μάκενα < ιταλική macchina < λατινική machina < αρχαία ελληνική μαχανά",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "αρτηριοσκλήρωση",
+    "edition": "el",
+    "name_kind": "",
+    "text": "αρτηριοσκλήρωση < αρτηρί(α) + -ο- + σκλήρωση, (διαχρονικό δάνειο) καθαρεύουσα ἀρτηριοσκλήρω(σις) + -ση, λόγιο ενδογενές δάνειο: γαλλική artériosclérose < αρχαία ελληνική ἀρτηρία + σκλήρωσις",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Αλεξάνδρεια",
+    "edition": "el",
+    "name_kind": "city",
+    "text": "Αλεξάνδρεια < (κληρονομημένο) αρχαία ελληνική Ἀλεξάνδρεια < Μέγας Ἀλέξανδρος (ιδρυτής της πόλης)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Αφθονία",
+    "edition": "el",
+    "name_kind": "given",
+    "text": "Αφθονία < αφθονία",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ροδία",
+    "edition": "el",
+    "name_kind": "given",
+    "text": "Ροδία < ροδιά",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Πομπηία",
+    "edition": "el",
+    "name_kind": "city",
+    "text": "Πομπηία < ελληνιστική κοινή Πομπήϊα < λατινική Pompeii",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Αρκιτσαίος",
+    "edition": "el",
+    "name_kind": "place",
+    "text": "Αρκιτσαίος < πατριδωνυμικό Αρκιτσαίος",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Καρακατσάνης",
+    "edition": "el",
+    "name_kind": "place",
+    "text": "Καρακατσάνης < εθνικό Καρακατσάνης",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "f20f1a1018463729617aa7afb95978485e4c6e99da53a5f8729575b49f35a96b",
+   "heading_senses": 649,
+   "heading_direct_rows": 14,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 63,
+    "resolved": 63,
+    "left": 0
+   },
+   "v6_rows": 13623,
+   "v6_rows_placed": 12643,
+   "word_rows_added": {
+    "en": 252,
+    "el": 27545
+   },
+   "word_rows_dropped": {
+    "already_has_origin": 12938,
+    "not_in_vocabulary": 62319,
+    "duplicate": 724,
+    "placeholder": 1361,
+    "over_limit": 10
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 783,
+    "el": 8001
+   },
+   "name_kinds": {
+    "dropped_other": 17805,
+    "given": 3755,
+    "city": 922,
+    "dropped_surname": 324441,
+    "place": 3443,
+    "country": 664,
+    "dropped_offensive": 77,
+    "dropped_limit_or_placeholder": 20447
+   },
+   "database_bytes": 92995584,
+   "compressed_bytes": 26105221,
+   "v6_compressed_bytes": 22379113,
+   "growth": 0.1665,
+   "counts": {
+    "vocabulary": 116467,
+    "terms": 50429,
+    "readings": 0,
+    "direct_translations": 259563,
+    "etymologies": 41420,
+    "origin_editions": 41420,
+    "name_origins": 8743
+   }
+  }
+ },
+ "la": {
+  "before": {
+   "top5000_own": 0.275,
+   "top5000_effective": 0.9066,
+   "all_own": 0.2347,
+   "all_effective": 0.6933,
+   "words": 133340
+  },
+  "after": {
+   "top5000_own": 0.2848,
+   "top5000_effective": 0.919,
+   "all_own": 0.2473,
+   "all_effective": 0.7156,
+   "words": 133340
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "deruo",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From dē- + ruō (“to rush; throw down”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "variabilis",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From variō + -bilis.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "attribulo",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ad- (“to”) + tribulō (“press”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "exhortatio",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From exhortor + -tiō.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "obsidium",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From obses (“hostage”) + -ium.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "Semita",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Sēm + -īta.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "acervalis",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From acervus + -ālis.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "saetosus",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From saeta + -ōsus.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "intercido",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From inter- + caedō (“cut; strike”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "aestifer",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From aestus (“heat”) + -fer (“-carrying”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "effloreo",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ex- (“out of”) + flōreō (“bloom, blossom, flower”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "lucidus",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From lūceō (“shine”) + -idus.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "a",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Expressive.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "tenebresco",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From tenebrae (“darkness”) + -ēscō.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Oechalia",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Ancient Greek Οἰχαλία (Oikhalía).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Coronta",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Ancient Greek Κόροντα (Kóronta).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Ambrysus",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Ancient Greek Ἄμβρυσος (Ámbrusos).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Asturiae",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Astur + -ia",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Macedonia",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "From Ancient Greek Μακεδονία (Makedonía, “Macedonia”), from μακεδονία (makedonía, “highland”), from μακεδνός (makednós, “high, tall”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "Lindus",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Derived from Ancient Greek Λίνδος (Líndos).",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "c0b384a0eb66c3696ddc195f9e0e5a41a3f7c138588c85334121de393bc7f940",
+   "heading_senses": 405,
+   "heading_direct_rows": 33,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 14308,
+    "resolved": 14308,
+    "emptied": 2,
+    "left": 0
+   },
+   "v6_rows": 32235,
+   "v6_rows_placed": 26803,
+   "word_rows_added": {
+    "en": 1677
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 321,
+    "already_has_origin": 27551,
+    "placeholder": 51,
+    "duplicate": 51
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 3136
+   },
+   "name_kinds": {
+    "dropped_other": 2633,
+    "given": 484,
+    "city": 1360,
+    "place": 1163,
+    "dropped_surname": 390,
+    "country": 129,
+    "dropped_limit_or_placeholder": 13,
+    "dropped_offensive": 6
+   },
+   "database_bytes": 67186688,
+   "compressed_bytes": 21766641,
+   "v6_compressed_bytes": 21762074,
+   "growth": 0.0002,
+   "counts": {
+    "vocabulary": 135933,
+    "terms": 32052,
+    "readings": 0,
+    "direct_translations": 103478,
+    "etymologies": 33912,
+    "origin_editions": 33912,
+    "name_origins": 3131
+   }
+  }
+ }
+}

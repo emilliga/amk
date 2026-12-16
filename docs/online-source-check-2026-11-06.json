@@ -1,0 +1,74 @@
+[
+  {
+    "language": "es",
+    "word": "feliz",
+    "url": "https://kaikki.org/dictionary/Spanish/meaning/f/fe/feliz.jsonl",
+    "entries": 1,
+    "origins": 1,
+    "definitions": 3,
+    "synonyms": 2
+  },
+  {
+    "language": "en",
+    "word": "happy",
+    "url": "https://kaikki.org/dictionary/English/meaning/h/ha/happy.jsonl",
+    "entries": 3,
+    "origins": 3,
+    "definitions": 12,
+    "synonyms": 145
+  },
+  {
+    "language": "de",
+    "word": "glücklich",
+    "url": "https://kaikki.org/dictionary/German/meaning/g/gl/gl%C3%BCcklich.jsonl",
+    "entries": 1,
+    "origins": 1,
+    "definitions": 2,
+    "synonyms": 1
+  },
+  {
+    "language": "fr",
+    "word": "heureux",
+    "url": "https://kaikki.org/dictionary/French/meaning/h/he/heureux.jsonl",
+    "entries": 2,
+    "origins": 2,
+    "definitions": 5,
+    "synonyms": 2
+  },
+  {
+    "language": "it",
+    "word": "felice",
+    "url": "https://kaikki.org/dictionary/Italian/meaning/f/fe/felice.jsonl",
+    "entries": 1,
+    "origins": 1,
+    "definitions": 6,
+    "synonyms": 6
+  },
+  {
+    "language": "hu",
+    "word": "boldog",
+    "url": "https://kaikki.org/dictionary/Hungarian/meaning/b/bo/boldog.jsonl",
+    "entries": 1,
+    "origins": 1,
+    "definitions": 2,
+    "synonyms": 1
+  },
+  {
+    "language": "pt",
+    "word": "feliz",
+    "url": "https://kaikki.org/dictionary/Portuguese/meaning/f/fe/feliz.jsonl",
+    "entries": 1,
+    "origins": 1,
+    "definitions": 2,
+    "synonyms": 1
+  },
+  {
+    "language": "tr",
+    "word": "mutlu",
+    "url": "https://kaikki.org/dictionary/Turkish/meaning/m/mu/mutlu.jsonl",
+    "entries": 2,
+    "origins": 2,
+    "definitions": 2,
+    "synonyms": 1
+  }
+]

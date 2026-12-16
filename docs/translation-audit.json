@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-15",
+  "scope": "All packaged translation term links scanned for native grammatical support; frequent mismatches queued. This is not semantic validation.",
+  "term_links_scanned": 928745,
+  "links_with_native_pos_support": 586957,
+  "common_word_pos_mismatch_flags": 4511,
+  "queue_rows_exported": 2000,
+  "flags_by_language": {
+    "es": 551,
+    "fr": 600,
+    "hu": 868,
+    "it": 406,
+    "pt": 483,
+    "tr": 566,
+    "de": 983,
+    "en": 54
+  },
+  "known_rejected_edges": 1,
+  "source_checked_default_lookups": 1,
+  "native_speaker_approvals": 0,
+  "common_word_translation_coverage": {
+    "en": {
+      "frequent_spellings": 4986,
+      "have_any_translation_link": 3814,
+      "semantically_validated_count": "not established"
+    },
+    "fr": {
+      "frequent_spellings": 4792,
+      "have_any_translation_link": 3096,
+      "semantically_validated_count": "not established"
+    },
+    "es": {
+      "frequent_spellings": 4852,
+      "have_any_translation_link": 2792,
+      "semantically_validated_count": "not established"
+    },
+    "de": {
+      "frequent_spellings": 4915,
+      "have_any_translation_link": 3187,
+      "semantically_validated_count": "not established"
+    },
+    "it": {
+      "frequent_spellings": 4901,
+      "have_any_translation_link": 2672,
+      "semantically_validated_count": "not established"
+    },
+    "hu": {
+      "frequent_spellings": 4906,
+      "have_any_translation_link": 1973,
+      "semantically_validated_count": "not established"
+    },
+    "pt": {
+      "frequent_spellings": 4934,
+      "have_any_translation_link": 2789,
+      "semantically_validated_count": "not established"
+    },
+    "tr": {
+      "frequent_spellings": 4887,
+      "have_any_translation_link": 1825,
+      "semantically_validated_count": "not established"
+    }
+  },
+  "elapsed_seconds": 224.3,
+  "caution": "Supported grammar is not proof of meaning. Missing grammar or mismatched POS can be legitimate. No audit flag was automatically removed."
+}

@@ -1,0 +1,291 @@
+[
+ {
+  "word": "preto",
+  "lang_code": "pt",
+  "pos": "adj",
+  "senses": [
+   {
+    "glosses": [
+     "que tem cor preta"
+    ]
+   },
+   {
+    "glosses": [
+     "alto, elevado"
+    ]
+   },
+   {
+    "glosses": [
+     "ruim, difícil, complicado; periclitante"
+    ]
+   },
+   {
+    "glosses": [
+     "serviçal residencial negro"
+    ],
+    "raw_tags": [
+     "racismo"
+    ]
+   },
+   {
+    "glosses": [
+     "escravo negro"
+    ],
+    "raw_tags": [
+     "racismo"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Alemão",
+    "word": "schwarz",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "de",
+    "lang": "Alemão",
+    "word": "dunkel",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espanhol",
+    "word": "negro",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Francês",
+    "word": "noir",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Húngaro",
+    "word": "fekete",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "en",
+    "lang": "Inglês",
+    "word": "black",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italiano",
+    "word": "nero",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turco",
+    "word": "kara",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turco",
+    "word": "siyah",
+    "sense": "que tem cor preta",
+    "sense_index": 1
+   }
+  ]
+ },
+ {
+  "word": "casa",
+  "lang_code": "pt",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "construção que serve de moradia"
+    ]
+   },
+   {
+    "glosses": [
+     "domicílio, residência"
+    ]
+   },
+   {
+    "glosses": [
+     "quantidade de dígitos de um número"
+    ]
+   },
+   {
+    "glosses": [
+     "quantificação graduativa métrica"
+    ]
+   },
+   {
+    "glosses": [
+     "orifício por onde passa o botão da roupa ao ser abotoada"
+    ]
+   },
+   {
+    "glosses": [
+     "família nobre"
+    ]
+   },
+   {
+    "glosses": [
+     "lugar onde se comercializa produto específico"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "de",
+    "lang": "Alemão",
+    "word": "Haus",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "de",
+    "lang": "Alemão",
+    "word": "Wohnung",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espanhol",
+    "word": "casa",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espanhol",
+    "word": "techo",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espanhol",
+    "word": "residencia",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "es",
+    "lang": "Espanhol",
+    "word": "vivienda",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Francês",
+    "word": "maison",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Francês",
+    "word": "chez-soi",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Francês",
+    "word": "domicile",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "fr",
+    "lang": "Francês",
+    "word": "logis",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Húngaro",
+    "word": "ház",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "hu",
+    "lang": "Húngaro",
+    "word": "lakás",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "en",
+    "lang": "Inglês",
+    "word": "house",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "en",
+    "lang": "Inglês",
+    "word": "home",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italiano",
+    "word": "casa",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italiano",
+    "word": "abitazione",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "it",
+    "lang": "Italiano",
+    "word": "duomo",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   },
+   {
+    "lang_code": "tr",
+    "lang": "Turco",
+    "word": "ev",
+    "sense": "e 2 (local de moradia",
+    "sense_index": 1
+   }
+  ]
+ },
+ {
+  "word": "macaco",
+  "lang_code": "pt",
+  "pos": "adj",
+  "senses": [
+   {
+    "glosses": [
+     "diz-se de quem é muito agitado, especialmente crianças"
+    ],
+    "tags": [
+     "rare"
+    ]
+   }
+  ],
+  "translations": []
+ }
+]

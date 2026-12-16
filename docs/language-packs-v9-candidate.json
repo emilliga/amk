@@ -1,0 +1,2384 @@
+{
+  "schema": 2,
+  "packs": {
+    "zh-Hans": {
+      "version": 6,
+      "schema": 1,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v6/zh-Hans.sqlite.gz",
+      "database_bytes": 71757824,
+      "compressed_bytes": 27921876,
+      "database_sha256": "21368a9a0abaafb4d6cde3b5d5dbefa65fe89a102d98b1753e3b5422fc044623",
+      "compressed_sha256": "709670f5b25154c969fee419470c3c9f49fa33c540ef8c274a6c7b8f4e97e0a0",
+      "counts": {
+        "vocabulary": 121540,
+        "terms": 125178,
+        "readings": 124065
+      },
+      "license": "CC BY-SA 4.0 (CC-CEDICT); frequency order: jieba (MIT), Unihan kHanyuPinlu (Unicode License v3)",
+      "sources": [
+        {
+          "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sha256": "3681b52f0f733e0caada3fa2fbe2236bfa1234333397f35f10f285ac292abec9"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/jieba/dict.txt",
+          "sha256": "7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8",
+          "license": "MIT (jieba, Sun Junyi)"
+        },
+        {
+          "url": "https://www.unicode.org/Public/16.0.0/ucd/Unihan.zip",
+          "sha256": "b8f000df69de7828d21326a2ffea462b04bc7560022989f7cc704f10521ef3e0",
+          "license": "Unicode License v3"
+        }
+      ],
+      "reading_rank": "frequency",
+      "fallback_url": "https://api.github.com/repos/emilliga/amk-language-packs/releases/assets/816297045"
+    },
+    "zh-Hant": {
+      "version": 6,
+      "schema": 1,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v6/zh-Hant.sqlite.gz",
+      "database_bytes": 71991296,
+      "compressed_bytes": 28022289,
+      "database_sha256": "b8eb34f0748682b9ff122edc5def491c9e9be1bb73731a3b38dc5dd5c9bf05c6",
+      "compressed_sha256": "4966d9556720a0aa12a8a77b039a037553e1592c5597505fc2c78b165b7adb14",
+      "counts": {
+        "vocabulary": 122726,
+        "terms": 125300,
+        "readings": 125270
+      },
+      "license": "CC BY-SA 4.0 (CC-CEDICT); frequency order: jieba (MIT), Unihan kHanyuPinlu (Unicode License v3)",
+      "sources": [
+        {
+          "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+          "sha256": "3681b52f0f733e0caada3fa2fbe2236bfa1234333397f35f10f285ac292abec9"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/jieba/dict.txt",
+          "sha256": "7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8",
+          "license": "MIT (jieba, Sun Junyi)"
+        },
+        {
+          "url": "https://www.unicode.org/Public/16.0.0/ucd/Unihan.zip",
+          "sha256": "b8f000df69de7828d21326a2ffea462b04bc7560022989f7cc704f10521ef3e0",
+          "license": "Unicode License v3"
+        }
+      ],
+      "reading_rank": "frequency",
+      "fallback_url": "https://api.github.com/repos/emilliga/amk-language-packs/releases/assets/816297075"
+    },
+    "ja": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/ja.sqlite.gz",
+      "database_bytes": 336510976,
+      "compressed_bytes": 102402721,
+      "database_sha256": "f4584639f29dd9d117d4ec6b86c0ca20c10f262c4bd9f4a4da549af650c5cc8f",
+      "compressed_sha256": "f28e0c5bdad6da8e64bd56fecb7988f3e040df819ed07f13bbbe6c2ac4b63752",
+      "counts": {
+        "vocabulary": 329796,
+        "terms": 375213,
+        "readings": 644855,
+        "direct_translations": 431291,
+        "inflections": 301667,
+        "etymologies": 47643,
+        "origin_editions": 47643,
+        "name_origins": 2417
+      },
+      "license": "CC BY-SA 4.0 (JMdict / EDRDG; Wiktionary / Kaikki; FrequencyWords)",
+      "sources": [
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "sha256": "f25554f314b2d0af8c958035d56bab78edeb22bbbcb2d7b0306d417291e5d4b0"
+        },
+        {
+          "url": "https://kaikki.org/dictionary/Japanese/kaikki.org-dictionary-Japanese.jsonl.gz",
+          "sha256": "1e0b1e48498e5af6665bad258c5b713b824ff6cc8f6b7d8d9e33c2ad89838158",
+          "license": "CC BY-SA 4.0 / GFDL (Wiktionary)"
+        },
+        {
+          "url": "https://kaikki.org/dictionary/downloads/ja/ja-extract.jsonl.gz",
+          "sha256": "cf8d3f8e35b87d9c94fe61baa0dd9bf5abbe84a2bc4b656c9465a15538c3394d",
+          "license": "CC BY-SA 4.0 / GFDL (Wiktionary)"
+        },
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict.gz",
+          "sha256": "3dfbea2f2a5ec37b07a0271c7184b28006e7aad96952a6126b87a45c5b56039a",
+          "license": "CC BY-SA 4.0 (JMdict / EDRDG)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ja/ja_full.txt",
+          "sha256": "581dd106a134ff9f2706e23cde9fe95cd24d96ead6357cd3bd3bba9e166a764e",
+          "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)"
+        }
+      ],
+      "reading_rank": "frequency",
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-ja.jsonl.gz",
+          "sha256": "1e0b1e48498e5af6665bad258c5b713b824ff6cc8f6b7d8d9e33c2ad89838158"
+        },
+        {
+          "edition": "Japanese Wiktionary",
+          "file": "kaikki/ja-extract.jsonl.gz",
+          "sha256": "cf8d3f8e35b87d9c94fe61baa0dd9bf5abbe84a2bc4b656c9465a15538c3394d"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "ja-Hira": {
+      "version": 8,
+      "schema": 1,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/ja-Hira.sqlite.gz",
+      "database_bytes": 213848064,
+      "compressed_bytes": 51871845,
+      "database_sha256": "184ea0d4b0c69065ba9c81bde5ddcd2398dfb52b946f6f0f7959a547f2808f0f",
+      "compressed_sha256": "0f842f61430b213b3021e78c289bbfd4a857d6dd28db34b937c6e445948b9714",
+      "counts": {
+        "vocabulary": 225693,
+        "terms": 255686,
+        "readings": 451485,
+        "inflections": 0,
+        "etymologies": 0
+      },
+      "license": "CC BY-SA 4.0 (JMdict / EDRDG)",
+      "sources": [
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "sha256": "f25554f314b2d0af8c958035d56bab78edeb22bbbcb2d7b0306d417291e5d4b0"
+        },
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict.gz",
+          "sha256": "3dfbea2f2a5ec37b07a0271c7184b28006e7aad96952a6126b87a45c5b56039a",
+          "license": "CC BY-SA 4.0 (JMdict / EDRDG)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ja/ja_full.txt",
+          "sha256": "581dd106a134ff9f2706e23cde9fe95cd24d96ead6357cd3bd3bba9e166a764e",
+          "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)"
+        }
+      ],
+      "reading_rank": "frequency"
+    },
+    "ja-Kana": {
+      "version": 8,
+      "schema": 1,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/ja-Kana.sqlite.gz",
+      "database_bytes": 213848064,
+      "compressed_bytes": 53762582,
+      "database_sha256": "9c574d5e7c698fbf9e9849c492515dd93380f331f97ac8f6a98d4c8e89fa1405",
+      "compressed_sha256": "a20a2eab13923c146dc6615a7e7647c27e891ba35becb3d7a15f663c37c19390",
+      "counts": {
+        "vocabulary": 225693,
+        "terms": 255686,
+        "readings": 451485,
+        "inflections": 0,
+        "etymologies": 0
+      },
+      "license": "CC BY-SA 4.0 (JMdict / EDRDG)",
+      "sources": [
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "sha256": "f25554f314b2d0af8c958035d56bab78edeb22bbbcb2d7b0306d417291e5d4b0"
+        },
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict.gz",
+          "sha256": "3dfbea2f2a5ec37b07a0271c7184b28006e7aad96952a6126b87a45c5b56039a",
+          "license": "CC BY-SA 4.0 (JMdict / EDRDG)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ja/ja_full.txt",
+          "sha256": "581dd106a134ff9f2706e23cde9fe95cd24d96ead6357cd3bd3bba9e166a764e",
+          "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)"
+        }
+      ],
+      "reading_rank": "frequency"
+    },
+    "hi": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/hi.sqlite.gz",
+      "database_bytes": 69222400,
+      "compressed_bytes": 19491408,
+      "database_sha256": "57b361f68832c3c7b34efb329a1ade10c10ec5a712f998bd19fced0782879fa3",
+      "compressed_sha256": "30eeec6541fc57ab476d306d16cf76934a44de44ca247631b605164ede656ca9",
+      "counts": {
+        "vocabulary": 116770,
+        "terms": 61520,
+        "readings": 50946,
+        "direct_translations": 83588,
+        "inflections": 30815,
+        "etymologies": 19213,
+        "origin_editions": 19213,
+        "name_origins": 1879
+      },
+      "license": "CC BY-SA 4.0 (Wiktionary / Kaikki; FrequencyWords; Wikipedia word counts)",
+      "sources": [
+        {
+          "url": "https://kaikki.org/dictionary/Hindi/kaikki.org-dictionary-Hindi.jsonl.gz",
+          "sha256": "e60b373dbec502cbbd916e286b6156f582bb5cab85e279d8f0c09a763331e0e7",
+          "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+          "file": "kaikki/en-hi.jsonl.gz"
+        },
+        {
+          "sha256": "7cb8d6b5b91b3d83de9772b95f1a2bd2f5dfac9b12d55ce2fe59e068ec3c6aee",
+          "license": "CC BY-SA 4.0 (counts derived from Hindi Wikipedia)",
+          "file": "frequency/frequency-hi-wiki.txt"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/hi/hi_full.txt",
+          "sha256": "7ea1238ba983a3aae456c73d14e5f031ec59a1316d665af9b120d0c0fee61a8c",
+          "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+          "file": "frequency/frequency-hi-full.txt"
+        }
+      ],
+      "reading_rank": "frequency",
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-hi.jsonl.gz",
+          "sha256": "e60b373dbec502cbbd916e286b6156f582bb5cab85e279d8f0c09a763331e0e7"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "ru": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/ru.sqlite.gz",
+      "database_bytes": 249937920,
+      "compressed_bytes": 49874465,
+      "database_sha256": "b73ad83470c5f841696147065b07a938595286f05332925a4543a50394910246",
+      "compressed_sha256": "e836ba217b2d0a63f95da13fb7491ded600aead451792e401e30b5fdbc470631",
+      "counts": {
+        "vocabulary": 135165,
+        "terms": 131118,
+        "readings": 0,
+        "direct_translations": 430290,
+        "etymologies": 74035,
+        "origin_editions": 74035,
+        "name_origins": 1282,
+        "inflections": 87693
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-ru.jsonl.gz",
+          "sha256": "86a781a5685d614efd439e326eed0bf0ad9cda9f67b854f8b6c93212c5345b3e"
+        },
+        {
+          "edition": "Russian Wiktionary",
+          "file": "kaikki/ru-extract.jsonl.gz",
+          "sha256": "fdcb978c76b660e0e43977bbf7487c812e6d42e965b0a73e3f5b4ba6981174c4"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "pl": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/pl.sqlite.gz",
+      "database_bytes": 118329344,
+      "compressed_bytes": 41530510,
+      "database_sha256": "4d5e2e6e70bc62658349215a289695810b42d810ffae7b5c4770d766a14b5469",
+      "compressed_sha256": "7c251d2a1b55fc58e1064747e07fa2180467a9189304ee0a29c58a57f9953a45",
+      "counts": {
+        "vocabulary": 164875,
+        "terms": 114415,
+        "readings": 0,
+        "direct_translations": 406948,
+        "etymologies": 87484,
+        "origin_editions": 87484,
+        "name_origins": 5400,
+        "inflections": 93112
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-pl.jsonl.gz",
+          "sha256": "c620e7fc1fe4287720cbb72939e5fa0e4cd95797c1719a5c480b16de5d959bd0"
+        },
+        {
+          "edition": "Polish Wiktionary",
+          "file": "kaikki/pl-extract.jsonl.gz",
+          "sha256": "c76fa8c844231ab2d27b79a88eb105b19ed6e873b2fdbc54826713fd8353db2c"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "nl": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/nl.sqlite.gz",
+      "database_bytes": 111034368,
+      "compressed_bytes": 38617160,
+      "database_sha256": "3f226e5eb9a1acc8b43ad5eec6565871921fd21d6e5bde20f9d156330d869f6a",
+      "compressed_sha256": "adb39acb589cba48192acc0974d9851a7bc6f23e0866a4b3f495374ace2e4f23",
+      "counts": {
+        "vocabulary": 136447,
+        "terms": 77632,
+        "readings": 0,
+        "direct_translations": 441296,
+        "etymologies": 106224,
+        "origin_editions": 106224,
+        "name_origins": 10108,
+        "inflections": 41715
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-nl.jsonl.gz",
+          "sha256": "17499b37f390857aa36aa59cff7370d09158db15b3c09ee2dc9e8d7790c4eb4d"
+        },
+        {
+          "edition": "Dutch Wiktionary",
+          "file": "kaikki/nl-extract.jsonl.gz",
+          "sha256": "6eee5015514661292f5915c6c2fcc7da7ebff32714dd704217ea28ae37650801"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "cs": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/cs.sqlite.gz",
+      "database_bytes": 66940928,
+      "compressed_bytes": 24894124,
+      "database_sha256": "12cad9946bfb80b8632a5936487dc50fd33ae35917590af11823772d54de8afe",
+      "compressed_sha256": "48e1b43d63b2a0dbc4086030bb7398fe1e6820a3101e731646e95c24f47ad605",
+      "counts": {
+        "vocabulary": 128115,
+        "terms": 58398,
+        "readings": 0,
+        "direct_translations": 286870,
+        "etymologies": 28175,
+        "origin_editions": 28175,
+        "name_origins": 470,
+        "inflections": 80354
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-cs.jsonl.gz",
+          "sha256": "059a3ce05418761b751f22d588b58b46adc927d8dbccb50cc53cb9962b6b0037"
+        },
+        {
+          "edition": "Czech Wiktionary",
+          "file": "kaikki/cs-extract.jsonl.gz",
+          "sha256": "bb7bde6f575d081ae8d3d19e68e8975c541b9102822c7651af401f0b04f98bb8"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "es": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/es.sqlite.gz",
+      "database_bytes": 140972032,
+      "compressed_bytes": 48631548,
+      "database_sha256": "716eb35c1fe447cb70ed590304897b65f08552ce4d08b1dbb366fcbfd8fe289c",
+      "compressed_sha256": "930ac6563f862655e5fa8b5016199afe157fb9ecead6e768764208b595ecb9a0",
+      "counts": {
+        "vocabulary": 168114,
+        "terms": 146336,
+        "readings": 0,
+        "direct_translations": 423601,
+        "etymologies": 89844,
+        "origin_editions": 89844,
+        "name_origins": 2898,
+        "inflections": 211829
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-es.jsonl.gz",
+          "sha256": "b25cd18584e510c516e4c9afac42a87e5acfd6bc1a13ea96a94057899521a427"
+        },
+        {
+          "edition": "Spanish Wiktionary",
+          "file": "kaikki/es-extract.jsonl.gz",
+          "sha256": "0a7a02456ecf34dd3419e0d5adf4f18da5531487dde31829d126afe86eade861"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "en": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/en.sqlite.gz",
+      "database_bytes": 388849664,
+      "compressed_bytes": 130670462,
+      "database_sha256": "27f600cb1dad75a373957929d2a67ffe22dc2f297560ce1f898e942d0ac6fed1",
+      "compressed_sha256": "0ea086362af7760e903d51bba71cc56fe48d497b179ea9a967cff59dfcc49845",
+      "counts": {
+        "vocabulary": 635606,
+        "terms": 161110,
+        "readings": 39,
+        "direct_translations": 1028363,
+        "etymologies": 417303,
+        "origin_editions": 417303,
+        "name_origins": 32870,
+        "inflections": 282147
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-en.jsonl.gz",
+          "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "de": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/de.sqlite.gz",
+      "database_bytes": 181690368,
+      "compressed_bytes": 61545104,
+      "database_sha256": "6b7c4cef731d38ec6ef1765a1db437deafb09e2566c32c11f23930273fffbff3",
+      "compressed_sha256": "00504d20b370d8b240bf24c4a67ff146762c0e20f86ca22a2f108362d663e3a4",
+      "counts": {
+        "vocabulary": 174823,
+        "terms": 161076,
+        "readings": 0,
+        "direct_translations": 663670,
+        "etymologies": 122208,
+        "origin_editions": 122208,
+        "name_origins": 5391,
+        "inflections": 100363
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-de.jsonl.gz",
+          "sha256": "e16ea346863a1d0bc9e0533f83015b3847ec8b0a065ad2620b76a19bb005b520"
+        },
+        {
+          "edition": "German Wiktionary",
+          "file": "kaikki/de-extract.jsonl.gz",
+          "sha256": "39ea559834e4cbcd2f1cc686037fc6ddc4590f29af94fd143292146ad9bf24c5"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "fr": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/fr.sqlite.gz",
+      "database_bytes": 169283584,
+      "compressed_bytes": 58189472,
+      "database_sha256": "b5a3450a7e9a2c1b6db24ef7e56bc806a4eae7bc0df03a95a091404dc1c8be97",
+      "compressed_sha256": "dbbaa2042bc96b5c7544d6e108ebd33612017bc160254802b73b2b90e14ca31d",
+      "counts": {
+        "vocabulary": 151419,
+        "terms": 127859,
+        "readings": 0,
+        "direct_translations": 668802,
+        "etymologies": 117472,
+        "origin_editions": 117472,
+        "name_origins": 39016,
+        "inflections": 138246
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-fr.jsonl.gz",
+          "sha256": "224fce45865bad43c4f43f11d0f6fc84e044ffda8407c549609639cfc7d38cc7"
+        },
+        {
+          "edition": "French Wiktionary",
+          "file": "kaikki/fr-extract.jsonl.gz",
+          "sha256": "61d27bfc4bef9eb8f19d6e280ebf310adb07196da41d2f5777ff5942bef66a28"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "it": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/it.sqlite.gz",
+      "database_bytes": 147283968,
+      "compressed_bytes": 47952841,
+      "database_sha256": "ab027533e33092fa08e671780a949fc2c3456a5aba955b6fdfa3b704b9abd59b",
+      "compressed_sha256": "5e38b601edf986f58735ffb6b91f86d3b296b4ab0b294b64fadd129f40b7ab6e",
+      "counts": {
+        "vocabulary": 214271,
+        "terms": 97058,
+        "readings": 0,
+        "direct_translations": 386709,
+        "etymologies": 116273,
+        "origin_editions": 116273,
+        "name_origins": 3333,
+        "inflections": 238095
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-it.jsonl.gz",
+          "sha256": "edfb787898b80c6ed20db5601741c8d42ad6f59c1c618e396ab34c702a448b63"
+        },
+        {
+          "edition": "Italian Wiktionary",
+          "file": "kaikki/it-extract.jsonl.gz",
+          "sha256": "9f35d5ac30f2fbab4774eb3e81ec6394806bd2723f802b405e7e9901185d5229"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "hu": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/hu.sqlite.gz",
+      "database_bytes": 69701632,
+      "compressed_bytes": 26132338,
+      "database_sha256": "4865f7ee791d2dcc872ae3150ed19e2f36ca3bd0de37fbfa9f83649ef901f376",
+      "compressed_sha256": "2c163a03a5e2706cae107aded069aeea1cde429fe30b6e32bb95d3779c0fd963",
+      "counts": {
+        "vocabulary": 120253,
+        "terms": 83326,
+        "readings": 0,
+        "direct_translations": 216065,
+        "etymologies": 32093,
+        "origin_editions": 32093,
+        "name_origins": 686,
+        "inflections": 94510
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-hu.jsonl.gz",
+          "sha256": "fd68f9a34aafe2e866880dc0fa10b553117f96da692dea6f5740f603c2ccebaa"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "pt": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/pt.sqlite.gz",
+      "database_bytes": 98324480,
+      "compressed_bytes": 35121932,
+      "database_sha256": "949c3d3b361770da8d0ff45f6d64a67468915abeacb451172a1378c5fe065efa",
+      "compressed_sha256": "8c8c0e2d6357f37469c5fc9e5afb5e00f6dae82c8824015b54e1cc7ffe40a975",
+      "counts": {
+        "vocabulary": 141690,
+        "terms": 101708,
+        "readings": 0,
+        "direct_translations": 324018,
+        "etymologies": 62081,
+        "origin_editions": 62081,
+        "name_origins": 2363,
+        "inflections": 116065
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-pt.jsonl.gz",
+          "sha256": "0db87ddd508032c4e986fe818826801c9b167b2ee4f8315763166f0fa4014480"
+        },
+        {
+          "edition": "Portuguese Wiktionary",
+          "file": "kaikki/pt-extract.jsonl.gz",
+          "sha256": "26b244e5b25629e9a88cf926813e6987289fa61e8b8a2faa68aef78ed6efaaa6"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "tr": {
+      "version": 9,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/tr.sqlite.gz",
+      "database_bytes": 53051392,
+      "compressed_bytes": 19493204,
+      "database_sha256": "a7496b80267c1c8a2aa1553063dbe73975cb222dc8590f72ff21af32cfbc5a19",
+      "compressed_sha256": "5461d36ed130357aeab3c3e29511608001352687214105cfd75c632bc7473435",
+      "counts": {
+        "vocabulary": 112754,
+        "terms": 50159,
+        "readings": 0,
+        "direct_translations": 175158,
+        "etymologies": 25121,
+        "origin_editions": 25121,
+        "name_origins": 2818,
+        "inflections": 70896
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-tr.jsonl.gz",
+          "sha256": "ccaa8909f6f6ad3403d5891cbbd94799b56c67176d18967502f20baa29a6cb32"
+        },
+        {
+          "edition": "Turkish Wiktionary",
+          "file": "kaikki/tr-extract.jsonl.gz",
+          "sha256": "09bc9e87b010dcee5e22c48ae1f8379cef3e4fefaefbb7c8e5453b8c0ea88f6d"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "el": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/el.sqlite.gz",
+      "database_bytes": 94183424,
+      "compressed_bytes": 26458101,
+      "database_sha256": "7a7a5dcd49611f4379f90295946568d5d35b4e24e51f368d653309d10656d69e",
+      "compressed_sha256": "b25bfa61b4e552931bf454080d98afb44af4c0ce391a7f937c3ea755c260d363",
+      "counts": {
+        "vocabulary": 116467,
+        "terms": 50429,
+        "readings": 0,
+        "direct_translations": 271504,
+        "etymologies": 41420,
+        "origin_editions": 41420,
+        "name_origins": 8743,
+        "inflections": 64364
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-el.jsonl.gz",
+          "sha256": "cbf73c15005e143c496dc46c155a593e8d59880ef2059761d26e89fe2f96ff25"
+        },
+        {
+          "edition": "Greek Wiktionary",
+          "file": "kaikki/el-extract.jsonl.gz",
+          "sha256": "ddaf58feaaf2ade2cf382421569ac71a36546286845784e523fbf35251d11133"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "la": {
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/la.sqlite.gz",
+      "database_bytes": 67702784,
+      "compressed_bytes": 21980355,
+      "database_sha256": "5f0869dbb131fd42e4ec266f826e32d01855d90504355bf442955f8f0d5bbbd0",
+      "compressed_sha256": "64f902b79f8623b0a494ec07fb30ae38374ff4dcf326542d3b9db75eb6b957eb",
+      "counts": {
+        "vocabulary": 135933,
+        "terms": 32052,
+        "readings": 0,
+        "direct_translations": 109938,
+        "etymologies": 33912,
+        "origin_editions": 33912,
+        "name_origins": 3131,
+        "inflections": 202142
+      },
+      "license": "CC BY-SA 4.0",
+      "sources": [
+        {
+          "code": "en",
+          "language": "English",
+          "file": "kaikki-en.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 523331798,
+          "sha256": "6d40e0067718aeb3321db30297761ca803838390627111a29a5426fee4557faf",
+          "last_modified": "Sat, 03 Oct 2026 11:09:45 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/English/index.html"
+        },
+        {
+          "code": "fr",
+          "language": "French",
+          "file": "kaikki-fr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 58232930,
+          "sha256": "d59a0a31764dd0d8619e7d0d8c2c664a1de7804e47f17251488042715f800182",
+          "last_modified": "Sat, 03 Oct 2026 10:49:52 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/French/index.html"
+        },
+        {
+          "code": "es",
+          "language": "Spanish",
+          "file": "kaikki-es.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 95164223,
+          "sha256": "c805cfb9f13c1769400d08e4a01bc4aeefb67775cbb36e2e4deb199e0af57b38",
+          "last_modified": "Sat, 03 Oct 2026 10:55:10 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Spanish/index.html"
+        },
+        {
+          "code": "de",
+          "language": "German",
+          "file": "kaikki-de.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/German/kaikki.org-dictionary-German.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 98333861,
+          "sha256": "ff03802fa4d034a80c03fd72a78243834cc06e69d7031c7be9d745a02c78b34e",
+          "last_modified": "Sat, 03 Oct 2026 11:01:05 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/German/index.html"
+        },
+        {
+          "code": "it",
+          "language": "Italian",
+          "file": "kaikki-it.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 75783149,
+          "sha256": "3c0f2de534fc3eda11ac16a6f0f13bd522213e593669ce9182f927f96bbffb4f",
+          "last_modified": "Sat, 03 Oct 2026 10:31:43 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Italian/index.html"
+        },
+        {
+          "code": "hu",
+          "language": "Hungarian",
+          "file": "kaikki-hu.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Hungarian/kaikki.org-dictionary-Hungarian.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 54416427,
+          "sha256": "73f683ddd4fc54ec5418e717fd760c43b0ccba4e57af5fb13988fcbdb3c962c1",
+          "last_modified": "Sat, 03 Oct 2026 10:30:38 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Hungarian/index.html"
+        },
+        {
+          "code": "pt",
+          "language": "Portuguese",
+          "file": "kaikki-pt.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Portuguese/kaikki.org-dictionary-Portuguese.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 56809380,
+          "sha256": "026e1bd88b2652fb2ae8a5ade030a4273d74bdf3522f9caadea68558a788cb1d",
+          "last_modified": "Sat, 03 Oct 2026 10:41:44 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Portuguese/index.html"
+        },
+        {
+          "code": "tr",
+          "language": "Turkish",
+          "file": "kaikki-tr.jsonl.gz",
+          "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz?amk-snapshot=20261014",
+          "bytes": 35119711,
+          "sha256": "b60cc23f5e90c8fed4e92fd0bd913fd7ed758f37ed998ad558749116de2a6bc4",
+          "last_modified": "Sat, 03 Oct 2026 10:45:14 GMT",
+          "edition": "English Wiktionary",
+          "dump_date": "2026-09-02",
+          "extraction_date": "2026-10-03",
+          "license": "CC BY-SA 4.0",
+          "page": "https://kaikki.org/dictionary/Turkish/index.html"
+        }
+      ],
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-la.jsonl.gz",
+          "sha256": "621efbea7ffcec747aa39d03fbf54eb316de47a9af9cf7fa5a0a95a9fbf19b1a"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    },
+    "sa": {
+      "reading_rank": "frequency",
+      "license": "CC BY-SA 4.0 (Wiktionary / Kaikki; FrequencyWords; Wikipedia word counts)",
+      "sources": [
+        {
+          "url": "https://kaikki.org/dictionary/Sanskrit/kaikki.org-dictionary-Sanskrit.jsonl.gz",
+          "sha256": "4b3c033ca581e199c47018d0db9e1c4490a368e2763ded22065c25d0879bdd86",
+          "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+          "file": "kaikki/en-sa.jsonl.gz"
+        },
+        {
+          "sha256": "39ce6b42bb603efa969560fd49bd0a3b9287884d289fdd1d61bfd128377a0600",
+          "license": "CC BY-SA 4.0 (counts derived from Sanskrit Wikipedia)",
+          "file": "frequency/frequency-sa-wiki.txt"
+        }
+      ],
+      "rank_source": "wikipedia",
+      "version": 8,
+      "schema": 2,
+      "url": "https://github.com/emilliga/amk-language-packs/releases/download/language-packs-v9/sa.sqlite.gz",
+      "database_bytes": 38367232,
+      "compressed_bytes": 8356785,
+      "database_sha256": "d172ecd2e988122dcf5203d42ec51f237c90e01e51c787bb978e508cc844f832",
+      "compressed_sha256": "1da508b92beccd608e20df9a2950d10ece79393cfd02d99863c276f70757dc21",
+      "counts": {
+        "vocabulary": 103593,
+        "terms": 5707,
+        "readings": 14406,
+        "direct_translations": 26356,
+        "inflections": 27209,
+        "etymologies": 8085,
+        "origin_editions": 8085,
+        "name_origins": 98
+      },
+      "origin_sources": [
+        {
+          "edition": "English Wiktionary",
+          "file": "kaikki/en-sa.jsonl.gz",
+          "sha256": "4b3c033ca581e199c47018d0db9e1c4490a368e2763ded22065c25d0879bdd86"
+        }
+      ],
+      "origin_tables": [
+        "origin_editions",
+        "name_origins"
+      ]
+    }
+  }
+}

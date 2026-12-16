@@ -1,0 +1,4 @@
+Google Translate attribution badges
+Downloaded unchanged from https://docs.cloud.google.com/static/translate/images/google-translate-attribution.zip on 28 October 2026. Google marks belong to Google. Usage: https://developers.google.com/ml-kit/language/translation/translation-terms and https://cloud.google.com/translate/attribution .
+
+ML Kit on-device Translation 17.0.3 and its transitive dependencies are resolved through the Gradle dependency lockfile. Terms and privacy: https://developers.google.com/ml-kit/terms . Google Translate powers automatic Android word, phrase and dictionary-detail translations. No warranty of accuracy, reliability, merchantability, fitness for a particular purpose or non-infringement is provided by Google.

@@ -1,0 +1,14 @@
+# AMK iOS build 27 — automatic dictionary details
+
+- AMK's upper corners use a continuous 20 pt radius in keyboard, settings and word detail views.
+- Removed the manual dictionary-model preparation screen. Opening a detail page starts an iOS 18+ SwiftUI Translation session for the phone's supported interface language, with one batch for etymology and sense labels. Apple may request permission to download models on first use. Translations stay on device and are cached by content and target language.
+- Source text remains readable when models are unsupported, offline, declined, or the OS predates iOS 18. Never replace dictionary content with a setup instruction. Editorial localized text bypasses machine translation.
+- Added sourced editorial explanations of Hungarian általánosan and Spanish maravilloso in all eight UI languages, plus localized sense labels. These examples need neither models nor configuration.
+- Repaired the missing Hungarian általánosan translation edge for the existing broad/widely sense of generally. Preserves source sense identity and equivalents from all seven other language packs; not an arbitrary gloss join. Evidence: docs/ios-dictionary-repairs.json. Repair ships in the app, so existing installs need no pack redownload.
+- Expanded the bundled fallback from 36 to 1,576 senses and 10,950 language/sense pairs using the top 300 vocabulary entries per language and at most two existing senses per entry. The JSON is 1.2 MB; extra dictionary-only senses do not enter the per-keystroke phrase/suggestion scans. Full packs remain optional for broader coverage. Unknown vocabulary still cannot acquire fabricated equivalents.
+
+Local verification: Swift syntax, Xcode project/plists, localization, dictionary provenance/coverage and existing data checks. Native Xcode gate passed on edaae5b: 35 unit tests and all 3 UI tests. Signed archive/export succeeded; Apple validation and upload accepted without errors. Processing/tester assignment pending.
+
+Limitations requiring physical testing: WhatsApp's gray accessory strip is outside AMK's root view. AMK can round its own area but has no supported API to delete another app's accessory view. No private API or host-view mutation is used. Simulator checks cannot verify WhatsApp's physical-device rendering or Apple's actual model download/translation UI. On unsupported translation pairs/older iOS, noneditorial content remains labeled English.
+
+Physical checks: Spanish phone with Hungarian/Spanish/German keyboard languages; tap both reported words without preparing models; verify Spanish etymology and meanings; generally ↔ általánosan; fresh-install common words before packs finish; unknown-word behavior; back navigation while a translation is pending; rounded corners in portrait/landscape; WhatsApp accessory strip.

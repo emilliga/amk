@@ -1,0 +1,24 @@
+{
+  "output": "C:\\Users\\emili\\Documents\\Codex\\AMK\\adaptive-multilingual-keyboard\\.claude\\worktrees\\dictionary-overhaul-5ea940\\build\\lexicon\\lexicon-12.sqlite",
+  "bytes": 995295232,
+  "sha256": "2d7f8eb986d5d1683079956b586c6c08b7cc062bce94aca1151ecfad41daee0b",
+  "counts": {
+    "ru_vocabulary": 135165,
+    "ru_etymologies": 41328,
+    "ru_inflections": 87693,
+    "pl_vocabulary": 164875,
+    "pl_etymologies": 63315,
+    "pl_inflections": 93112,
+    "nl_vocabulary": 136447,
+    "nl_etymologies": 46773,
+    "nl_inflections": 41715,
+    "cs_vocabulary": 128115,
+    "cs_etymologies": 19835,
+    "cs_inflections": 80354,
+    "new_language_senses_skipped": 21485,
+    "ru_terms": 131127,
+    "pl_terms": 114418,
+    "nl_terms": 77636,
+    "cs_terms": 58399
+  }
+}

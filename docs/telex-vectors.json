@@ -1,0 +1,305 @@
+{
+ "doc": "Vietnamese Telex (scripts/telex.py): keys → the word typed. Shared with Telex.java and Telex.swift. Modern tone placement (hoà, thuỷ).",
+ "vectors": [
+  {
+   "keys": "tooi",
+   "word": "tôi"
+  },
+  {
+   "keys": "tooif",
+   "word": "tồi"
+  },
+  {
+   "keys": "tieengs",
+   "word": "tiếng"
+  },
+  {
+   "keys": "vieetj",
+   "word": "việt"
+  },
+  {
+   "keys": "nam",
+   "word": "nam"
+  },
+  {
+   "keys": "xin",
+   "word": "xin"
+  },
+  {
+   "keys": "chaof",
+   "word": "chào"
+  },
+  {
+   "keys": "camr",
+   "word": "cảm"
+  },
+  {
+   "keys": "own",
+   "word": "ơn"
+  },
+  {
+   "keys": "cams",
+   "word": "cám"
+  },
+  {
+   "keys": "ddepj",
+   "word": "đẹp"
+  },
+  {
+   "keys": "nguwowif",
+   "word": "người"
+  },
+  {
+   "keys": "nguowif",
+   "word": "người"
+  },
+  {
+   "keys": "hoaf",
+   "word": "hoà"
+  },
+  {
+   "keys": "hoafn",
+   "word": "hoàn"
+  },
+  {
+   "keys": "thuyr",
+   "word": "thuỷ"
+  },
+  {
+   "keys": "quas",
+   "word": "quá"
+  },
+  {
+   "keys": "gif",
+   "word": "gì"
+  },
+  {
+   "keys": "giaf",
+   "word": "già"
+  },
+  {
+   "keys": "khoais",
+   "word": "khoái"
+  },
+  {
+   "keys": "tuwowngf",
+   "word": "tường"
+  },
+  {
+   "keys": "ass",
+   "word": "as"
+  },
+  {
+   "keys": "aaa",
+   "word": "aa"
+  },
+  {
+   "keys": "dd",
+   "word": "đ"
+  },
+  {
+   "keys": "ddd",
+   "word": "dd"
+  },
+  {
+   "keys": "w",
+   "word": "ư"
+  },
+  {
+   "keys": "uw",
+   "word": "ư"
+  },
+  {
+   "keys": "muwaf",
+   "word": "mừa"
+  },
+  {
+   "keys": "Vieejt",
+   "word": "Việt"
+  },
+  {
+   "keys": "TOOI",
+   "word": "TÔI"
+  },
+  {
+   "keys": "tooisz",
+   "word": "tôi"
+  },
+  {
+   "keys": "chuyeenj",
+   "word": "chuyện"
+  },
+  {
+   "keys": "ddi",
+   "word": "đi"
+  },
+  {
+   "keys": "yeeu",
+   "word": "yêu"
+  },
+  {
+   "keys": "sao",
+   "word": "sao"
+  },
+  {
+   "keys": "ruwowuj",
+   "word": "rượu"
+  },
+  {
+   "keys": "nuwowcs",
+   "word": "nước"
+  },
+  {
+   "keys": "xaayx",
+   "word": "xẫy"
+  },
+  {
+   "keys": "awn",
+   "word": "ăn"
+  },
+  {
+   "keys": "aww",
+   "word": "aw"
+  },
+  {
+   "keys": "hoaif",
+   "word": "hoài"
+  },
+  {
+   "keys": "mais",
+   "word": "mái"
+  },
+  {
+   "keys": "Ddaaf",
+   "word": "Đầ"
+  },
+  {
+   "keys": "ddeepj",
+   "word": "đệp"
+  },
+  {
+   "keys": "khoong",
+   "word": "không"
+  },
+  {
+   "keys": "dduwowcj",
+   "word": "được"
+  },
+  {
+   "keys": "cuar",
+   "word": "của"
+  },
+  {
+   "keys": "nhuwng",
+   "word": "nhưng"
+  },
+  {
+   "keys": "gias",
+   "word": "giá"
+  },
+  {
+   "keys": "quyeets",
+   "word": "quyết"
+  },
+  {
+   "keys": "thuwowngf",
+   "word": "thường"
+  },
+  {
+   "keys": "baan",
+   "word": "bân"
+  },
+  {
+   "keys": "uow",
+   "word": "uơ"
+  },
+  {
+   "keys": "khoer",
+   "word": "khoẻ"
+  },
+  {
+   "keys": "huyr",
+   "word": "huỷ"
+  },
+  {
+   "keys": "choes",
+   "word": "choé"
+  },
+  {
+   "keys": "Nguwowif",
+   "word": "Người"
+  },
+  {
+   "keys": "HOAF",
+   "word": "HOÀ"
+  },
+  {
+   "keys": "xinf",
+   "word": "xìn"
+  },
+  {
+   "keys": "casm",
+   "word": "cám"
+  },
+  {
+   "keys": "khoeo",
+   "word": "khoeo"
+  },
+  {
+   "keys": "thuowr",
+   "word": "thuở"
+  },
+  {
+   "keys": "huow",
+   "word": "huơ"
+  },
+  {
+   "keys": "tieen",
+   "word": "tiên"
+  },
+  {
+   "keys": "alpha",
+   "word": "alpha"
+  },
+  {
+   "keys": "adrenalin",
+   "word": "adrenalin"
+  },
+  {
+   "keys": "apatit",
+   "word": "apatit"
+  },
+  {
+   "keys": "asen",
+   "word": "asen"
+  },
+  {
+   "keys": "giair",
+   "word": "giải"
+  },
+  {
+   "keys": "giowf",
+   "word": "giờ"
+  },
+  {
+   "keys": "buwu",
+   "word": "bưu"
+  },
+  {
+   "keys": "ngoaof",
+   "word": "ngoào"
+  },
+  {
+   "keys": "ddeef",
+   "word": "đề"
+  },
+  {
+   "keys": "Ddi",
+   "word": "Đi"
+  },
+  {
+   "keys": "q",
+   "word": "q"
+  }
+ ]
+}

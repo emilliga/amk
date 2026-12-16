@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "policy": "Target words an ordinary word must never translate into. The build computes most of the list from the sources (words whose every sense is tagged or labelled as a slur or derogatory term, per language). This file adds reviewed words the computation cannot see, chiefly English, where no gloss source exists, and lists reviewed false positives under 'allow'. A word listed here can still be looked up as a source word.",
+  "add": [
+    {
+      "language": "en",
+      "word": "negro",
+      "reason": "dated and offensive in English; Spanish/Portuguese colour words must translate to 'black'",
+      "checked_on": "2026-11-23",
+      "evidence": [
+        "docs/handover.md#harmful-dictionary-translations--19-november-2026"
+      ]
+    },
+    {
+      "language": "en",
+      "word": "Negro",
+      "reason": "as above",
+      "checked_on": "2026-11-23",
+      "evidence": [
+        "docs/handover.md#harmful-dictionary-translations--19-november-2026"
+      ]
+    },
+    {
+      "language": "en",
+      "word": "negress",
+      "reason": "offensive",
+      "checked_on": "2026-11-23",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/negress"
+      ]
+    },
+    {
+      "language": "de",
+      "word": "Neger",
+      "reason": "racial slur",
+      "checked_on": "2026-11-23",
+      "evidence": [
+        "https://de.wiktionary.org/wiki/Neger"
+      ]
+    },
+    {
+      "language": "de",
+      "word": "Negerin",
+      "reason": "racial slur",
+      "checked_on": "2026-11-23",
+      "evidence": [
+        "https://de.wiktionary.org/wiki/Negerin"
+      ]
+    },
+    {
+      "language": "it",
+      "word": "negro",
+      "reason": "offensive term for a Black person in Italian",
+      "checked_on": "2026-11-25",
+      "evidence": [
+        "https://it.wiktionary.org/wiki/negro"
+      ]
+    },
+    {
+      "language": "it",
+      "word": "negra",
+      "reason": "as above",
+      "checked_on": "2026-11-25",
+      "evidence": [
+        "https://it.wiktionary.org/wiki/negra"
+      ]
+    },
+    {
+      "language": "fr",
+      "word": "nègre",
+      "reason": "racial slur in French",
+      "checked_on": "2026-11-25",
+      "evidence": [
+        "https://fr.wiktionary.org/wiki/nègre"
+      ]
+    },
+    {
+      "language": "fr",
+      "word": "négresse",
+      "reason": "racial slur in French",
+      "checked_on": "2026-11-25",
+      "evidence": [
+        "https://fr.wiktionary.org/wiki/négresse"
+      ]
+    },
+    {
+      "language": "ru",
+      "word": "негр",
+      "reason": "dated term for a Black person, now widely felt as offensive; also slang for an exploited worker. Colour words must reach чёрный/чернокожий",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/негр",
+        "kaikki/en-ru.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "ru",
+      "word": "негритянка",
+      "reason": "feminine of негр, as above",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/негритянка",
+        "kaikki/en-ru.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "ru",
+      "word": "негритос",
+      "reason": "derogatory slang for a Black man (Wiktionary: derogatory, slang)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/негритос",
+        "kaikki/en-ru.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "ru",
+      "word": "черномазый",
+      "reason": "ethnic slur (Wiktionary: ethnic, offensive, slur)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/черномазый",
+        "kaikki/en-ru.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "pl",
+      "word": "murzyn",
+      "reason": "term for a Black person regarded as offensive by the Polish Language Council (2020); also slang for an exploited worker",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/murzyn",
+        "kaikki/en-pl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "pl",
+      "word": "murzynka",
+      "reason": "feminine of murzyn, as above",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/murzynka",
+        "kaikki/en-pl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "pl",
+      "word": "czarnuch",
+      "reason": "ethnic slur (Wiktionary: ethnic, offensive, slur)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/czarnuch",
+        "kaikki/en-pl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "nl",
+      "word": "neger",
+      "reason": "offensive term for a Black person (Wiktionary: colloquial, offensive)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/neger",
+        "kaikki/en-nl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "nl",
+      "word": "negerin",
+      "reason": "offensive (Wiktionary: offensive)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/negerin",
+        "kaikki/en-nl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "nl",
+      "word": "nikker",
+      "reason": "ethnic slur (Wiktionary: derogatory, ethnic, offensive, slur); its folklore sense \"nix\" is dated",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/nikker",
+        "kaikki/en-nl.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "cs",
+      "word": "negr",
+      "reason": "ethnic slur in current use (Wiktionary: derogatory, ethnic, slur)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/negr",
+        "kaikki/en-cs.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "cs",
+      "word": "negryně",
+      "reason": "feminine of negr, a slur (Wiktionary: derogatory, slur, vulgar)",
+      "checked_on": "2026-11-26",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/negryně",
+        "kaikki/en-cs.jsonl.gz (pinned in docs/new-language-sources.json)"
+      ]
+    },
+    {
+      "language": "el",
+      "word": "νέγρος",
+      "reason": "offensive term for a Black person (Greek Wiktionary: μειωτικό); es/pt negro must reach μαύρος",
+      "checked_on": "2026-11-28",
+      "evidence": [
+        "https://el.wiktionary.org/wiki/νέγρος",
+        "kaikki/el-extract.jsonl.gz (pinned in docs/new-language-sources-el-la.json)"
+      ]
+    },
+    {
+      "language": "el",
+      "word": "νέγρα",
+      "reason": "feminine of νέγρος, offensive",
+      "checked_on": "2026-11-28",
+      "evidence": [
+        "https://el.wiktionary.org/wiki/νέγρα",
+        "kaikki/el-extract.jsonl.gz (pinned in docs/new-language-sources-el-la.json)"
+      ]
+    },
+    {
+      "language": "el",
+      "word": "αράπης",
+      "reason": "racial slur for a Black person (Greek Wiktionary: μειωτικό; English Wiktionary: offensive, slur)",
+      "checked_on": "2026-11-28",
+      "evidence": [
+        "https://el.wiktionary.org/wiki/αράπης",
+        "kaikki/el-extract.jsonl.gz (pinned in docs/new-language-sources-el-la.json)"
+      ]
+    },
+    {
+      "language": "el",
+      "word": "αράπισσα",
+      "reason": "feminine of αράπης, offensive (English Wiktionary)",
+      "checked_on": "2026-11-28",
+      "evidence": [
+        "https://el.wiktionary.org/wiki/αράπισσα",
+        "kaikki/el-extract.jsonl.gz (pinned in docs/new-language-sources-el-la.json)"
+      ]
+    },
+    {
+      "language": "el",
+      "word": "γύφτος",
+      "reason": "offensive term for a Roma person (Greek Wiktionary: μειωτικό); the neutral word is τσιγγάνος",
+      "checked_on": "2026-11-28",
+      "evidence": [
+        "https://el.wiktionary.org/wiki/γύφτος",
+        "kaikki/el-extract.jsonl.gz (pinned in docs/new-language-sources-el-la.json)"
+      ]
+    }
+  ],
+  "allow": [],
+  "never_target_policy": "Target words that no other word may translate into, even a word that is itself a slur. Only the same word (identical fold, a quotation or loan such as de 'Nigger') may reach it; a euphemism such as 'n-word' is not listed and stays available.",
+  "never_target": [
+    {
+      "language": "en",
+      "word": "nigger",
+      "reason": "the English racial slur; it negra, cs negr, nl nikker, pl czarnuch, ru ниггер and others reached it",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        "owner decision 1 Dec 2026 (relayed by the AMK coordinator): \"Yes, block then publish\"",
+        "docs/dictionary-evaluation.md#v6-common-meanings-first-greek-and-latin-language-packs-v6-candidate-30-november-2026"
+      ]
+    },
+    {
+      "language": "en",
+      "word": "nigga",
+      "reason": "variant of the same slur",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        "owner decision 1 Dec 2026 (relayed by the AMK coordinator): \"Yes, block then publish\"",
+        "docs/dictionary-evaluation.md#v6-common-meanings-first-greek-and-latin-language-packs-v6-candidate-30-november-2026"
+      ]
+    },
+    {
+      "language": "en",
+      "word": "niggerboy",
+      "reason": "compound of the same slur",
+      "checked_on": "2026-12-01",
+      "evidence": [
+        "owner decision 1 Dec 2026 (relayed by the AMK coordinator): \"Yes, block then publish\"",
+        "docs/dictionary-evaluation.md#v6-common-meanings-first-greek-and-latin-language-packs-v6-candidate-30-november-2026"
+      ]
+    }
+  ]
+}

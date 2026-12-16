@@ -1,0 +1,37 @@
+{
+  "description": "Sources of the Arabic (ar) pack candidate (scripts/build-arabic-pack.py), checked by SHA-256 before use.",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "ar",
+      "file": "kaikki/en-ar.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Arabic/kaikki.org-dictionary-Arabic.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 72370936,
+      "sha256": "b833fc5017d51a7ef1edf428272067b112281d9a79150d1f2ac7646b178065a3",
+      "downloaded": "2026-12-12T23:16:00Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "ar",
+      "file": "frequency/frequency-ar-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ar/ar_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 42423886,
+      "sha256": "ebb36aeae78e609adc552b32ec91ff2490e1170f8b244d22eef9952d2096d610",
+      "downloaded": "2026-12-12T23:16:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "last_modified": "Fri, 30 Oct 2026 23:09:26 GMT",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "note": "the same pinned file as docs/new-language-sources.json (English entries and their translation tables)"
+    }
+  ]
+}

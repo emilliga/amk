@@ -1,0 +1,288 @@
+# word	reading	search	rank: rows of the language-packs-v6 ja pack (Wiktionary via Kaikki, CC BY-SA 4.0) for JapaneseInputTest.
+# @	character	count: DictionaryStore.PRODUCTIVITY_SQL over the whole pack, for the characters above.
+日本	nihon	nihon	502
+二本	nihon	nihon	20002
+２本	nihon	nihon	20002
+日本語	nihongo	nihongo	503
+京	kyou	kyou	501
+兇	kyou	kyou	501
+凶	kyou	kyou	501
+卿	kyou	kyou	501
+境	kyou	kyou	501
+経	kyou	kyou	501
+興	kyou	kyou	501
+今日	kyou	kyou	502
+匈	kyou	kyou	20001
+孝	kyou	kyou	20001
+強	kyou	kyou	20001
+教	kyou	kyou	20001
+嘴	hashi	hashi	501
+橋	hashi	hashi	501
+端	hashi	hashi	501
+箸	hashi	hashi	501
+觜	hashi	hashi	501
+梯	hashi	hashi	20001
+階	hashi	hashi	20001
+愛し	hashi	hashi	20002
+波斯	hashi	hashi	20002
+東京	toukyou	toukyou	502
+東亰	toukyou	toukyou	502
+学校	gakkou	gakkou	502
+學校	gakkou	gakkou	502
+楽校	gakkou	gakkou	20002
+新聞	shinbun	shinbun	502
+抹茶	matcha	matcha	502
+末茶	matcha	matcha	502
+まっ茶	matcha	matcha	503
+電車	densha	densha	502
+伝写	densha	densha	20002
+殿舎	densha	densha	20002
+田舎	densha	densha	20002
+天気	tenki	tenki	502
+転機	tenki	tenki	502
+天機	tenki	tenki	20002
+転帰	tenki	tenki	20002
+転記	tenki	tenki	20002
+いい	ii	ii	502
+一	ii	ii	20001
+謂	ii	ii	20001
+飯	ii	ii	20001
+Ｅ	ii	ii	20001
+ｅ	ii	ii	20001
+イイ	ii	ii	20002
+依々	ii	ii	20002
+依依	ii	ii	20002
+唯々	ii	ii	20002
+唯唯	ii	ii	20002
+委蛇	ii	ii	20002
+です	desu	desu	502
+デス	desu	desu	20002
+出州	desu	desu	20002
+出洲	desu	desu	20002
+私	watashi	watashi	501
+渡し	watashi	watashi	502
+原因	gen'in	genin	502
+減員	gen'in	genin	502
+下人	genin	genin	20002
+下忍	genin	genin	20002
+現員	gen'in	genin	20002
+観音	kannon	kannon	502
+觀音	kannon	kannon	502
+今日は	konnichiha	konnichiha	503
+今日わ	konnichiha	konnichiha	503
+お茶	ocha	ocha	502
+御茶	ocha	ocha	502
+ちゃんと	chanto	chanto	504
+チャント	chanto	chanto	20004
+学制	gakusei	gakusei	502
+学生	gakusei	gakusei	502
+學生	gakusei	gakusei	502
+楽聖	gakusei	gakusei	20002
+匹	ki	ki	501
+期	ki	ki	501
+木	ki	ki	501
+樹	ki	ki	501
+機	ki	ki	501
+気	ki	ki	501
+氣	ki	ki	501
+牙	ki	ki	501
+疋	ki	ki	501
+記	ki	ki	501
+鬼	ki	ki	501
+き	ki	ki	20001
+宵	yoi	yoi	501
+佳い	yoi	yoi	502
+吉い	yoi	yoi	502
+善い	yoi	yoi	502
+好い	yoi	yoi	502
+宜い	yoi	yoi	502
+良い	yoi	yoi	502
+酔い	yoi	yoi	502
+余意	yoi	yoi	20002
+日本	nippon	nippon	502
+日本人	nihonjin	nihonjin	503
+ニッポン人	nihonjin	nihonjin	505
+京都	kyouto	kyouto	502
+教徒	kyouto	kyouto	502
+兇徒	kyouto	kyouto	20002
+凶徒	kyouto	kyouto	20002
+続く	tsuzuku	tsuzuku	502
+鼻血	hanaji	hanaji	502
+は	ha	ha	501
+刃	ha	ha	501
+歯	ha	ha	501
+派	ha	ha	501
+羽	ha	ha	501
+葉	ha	ha	501
+齒	ha	ha	501
+ハ	ha	ha	20001
+波	ha	ha	20001
+破	ha	ha	20001
+翳	ha	ha	20001
+覇	ha	ha	20001
+居	kyo	kyo	20001
+挙	kyo	kyo	20001
+炬	kyo	kyo	20001
+虚	kyo	kyo	20001
+距	kyo	kyo	20001
+日本画	nihonga	nihonga	503
+日本初	nihonhatsu	nihonhatsu	503
+日本一	nihon'ichi	nihonichi	503
+日本中	nihonjuu	nihonjuu	503
+日本海	nihonkai	nihonkai	503
+日本製	nihonsei	nihonsei	503
+日本史	nihonshi	nihonshi	503
+日本紙	nihonshi	nihonshi	503
+日本式	nihonshiki	nihonshiki	503
+@	々	931
+@	い	7993
+@	お	2176
+@	き	6041
+@	く	3861
+@	し	6213
+@	す	4014
+@	ち	2845
+@	っ	3488
+@	で	964
+@	と	2930
+@	は	1307
+@	ま	2136
+@	ゃ	670
+@	わ	1748
+@	ん	2746
+@	イ	11987
+@	ス	12393
+@	チ	4612
+@	ッ	8765
+@	デ	3956
+@	ト	8931
+@	ニ	3066
+@	ハ	2421
+@	ポ	1813
+@	ャ	2669
+@	ン	17983
+@	一	2801
+@	下	1420
+@	中	1679
+@	二	1042
+@	京	384
+@	亰	1
+@	人	3144
+@	今	274
+@	伝	505
+@	余	247
+@	佳	43
+@	依	96
+@	兇	21
+@	写	272
+@	凶	56
+@	出	2131
+@	刃	67
+@	初	364
+@	制	667
+@	匈	2
+@	匹	27
+@	卿	12
+@	原	638
+@	史	214
+@	吉	70
+@	員	412
+@	唯	51
+@	善	187
+@	嘴	44
+@	因	161
+@	境	300
+@	天	1114
+@	好	399
+@	委	141
+@	孝	24
+@	学	2417
+@	學	15
+@	宜	49
+@	宵	30
+@	居	342
+@	州	240
+@	帰	264
+@	式	638
+@	強	446
+@	徒	153
+@	御	1409
+@	忍	110
+@	意	716
+@	愛	483
+@	抹	18
+@	挙	184
+@	教	701
+@	斯	66
+@	新	769
+@	日	2404
+@	期	672
+@	木	1037
+@	末	256
+@	本	1959
+@	東	579
+@	校	308
+@	梯	25
+@	楽	459
+@	樹	170
+@	橋	145
+@	機	1181
+@	歯	400
+@	殿	146
+@	気	2043
+@	氣	12
+@	波	449
+@	洲	37
+@	派	274
+@	海	991
+@	減	228
+@	渡	268
+@	炬	15
+@	牙	50
+@	現	480
+@	生	2078
+@	田	392
+@	画	547
+@	疋	1
+@	破	297
+@	私	210
+@	端	343
+@	箸	84
+@	紙	552
+@	経	842
+@	続	341
+@	羽	281
+@	翳	20
+@	聖	205
+@	聞	412
+@	興	165
+@	舎	140
+@	良	496
+@	茶	474
+@	葉	658
+@	虚	119
+@	蛇	125
+@	血	596
+@	製	349
+@	覇	22
+@	観	384
+@	觀	13
+@	觜	1
+@	記	635
+@	語	1093
+@	謂	14
+@	距	107
+@	車	745
+@	転	597
+@	都	377
+@	酔	111
+@	階	198
+@	電	1219
+@	音	904
+@	飯	254
+@	鬼	199
+@	鼻	333
+@	齒	1
+@	２	296
+@	Ｅ	193
+@	ｅ	52

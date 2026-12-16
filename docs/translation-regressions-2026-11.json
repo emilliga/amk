@@ -1,0 +1,1525 @@
+{
+ "words_per_language": 500,
+ "reference": "union of held-out and consensus",
+ "directions": {
+  "en>es": {
+   "regressed": 10,
+   "improved": 70,
+   "worst": [
+    {
+     "word": "wanted",
+     "before": "buscado",
+     "after": "querido",
+     "via_english": false
+    },
+    {
+     "word": "found",
+     "before": "fundar",
+     "after": "encontrado",
+     "via_english": false
+    },
+    {
+     "word": "hold",
+     "before": "bodega",
+     "after": "espera",
+     "via_english": false
+    },
+    {
+     "word": "bit",
+     "before": "bocado",
+     "after": "poco",
+     "via_english": false
+    },
+    {
+     "word": "myself",
+     "before": "me",
+     "after": "yo mismo",
+     "via_english": false
+    },
+    {
+     "word": "saying",
+     "before": "dicho",
+     "after": "diciendo",
+     "via_english": false
+    },
+    {
+     "word": "phone",
+     "before": "fono",
+     "after": "teléfono",
+     "via_english": false
+    },
+    {
+     "word": "few",
+     "before": "poco",
+     "after": "pocas",
+     "via_english": false
+    },
+    {
+     "word": "worry",
+     "before": "preocupación",
+     "after": "preocuparse",
+     "via_english": false
+    },
+    {
+     "word": "set",
+     "before": "conjunto",
+     "after": "set",
+     "via_english": false
+    }
+   ]
+  },
+  "en>de": {
+   "regressed": 7,
+   "improved": 58,
+   "worst": [
+    {
+     "word": "sir",
+     "before": "Herr",
+     "after": "Sir",
+     "via_english": false
+    },
+    {
+     "word": "ok",
+     "before": "gut",
+     "after": "meinetwegen",
+     "via_english": false
+    },
+    {
+     "word": "might",
+     "before": "Macht",
+     "after": "könnte",
+     "via_english": false
+    },
+    {
+     "word": "matter",
+     "before": "Materie",
+     "after": "Frage",
+     "via_english": false
+    },
+    {
+     "word": "saying",
+     "before": "Sprichwort",
+     "after": "Sagen",
+     "via_english": false
+    },
+    {
+     "word": "women",
+     "before": "Frauen",
+     "after": "Damenwelt",
+     "via_english": false
+    },
+    {
+     "word": "able",
+     "before": "fähig",
+     "after": "in der Lage",
+     "via_english": false
+    }
+   ]
+  },
+  "en>fr": {
+   "regressed": 11,
+   "improved": 61,
+   "worst": [
+    {
+     "word": "these",
+     "before": "celles-ci",
+     "after": "ces",
+     "via_english": false
+    },
+    {
+     "word": "lot",
+     "before": "lot",
+     "after": "beaucoup",
+     "via_english": false
+    },
+    {
+     "word": "wanted",
+     "before": "recherché",
+     "after": "voulu",
+     "via_english": false
+    },
+    {
+     "word": "found",
+     "before": "fonder",
+     "after": "trouvé",
+     "via_english": false
+    },
+    {
+     "word": "used",
+     "before": "occasion",
+     "after": "utilisé",
+     "via_english": false
+    },
+    {
+     "word": "bit",
+     "before": "mors",
+     "after": "peu",
+     "via_english": false
+    },
+    {
+     "word": "matter",
+     "before": "matière",
+     "after": "question",
+     "via_english": false
+    },
+    {
+     "word": "few",
+     "before": "peu",
+     "after": "quelques",
+     "via_english": false
+    },
+    {
+     "word": "until",
+     "before": "jusque",
+     "after": "avant",
+     "via_english": false
+    },
+    {
+     "word": "its",
+     "before": "son",
+     "after": "ses",
+     "via_english": false
+    }
+   ]
+  },
+  "en>it": {
+   "regressed": 9,
+   "improved": 75,
+   "worst": [
+    {
+     "word": "it",
+     "before": "la",
+     "after": "lo",
+     "via_english": false
+    },
+    {
+     "word": "are",
+     "before": "ara",
+     "after": "sono",
+     "via_english": false
+    },
+    {
+     "word": "from",
+     "before": "di",
+     "after": "da",
+     "via_english": false
+    },
+    {
+     "word": "lot",
+     "before": "destino",
+     "after": "molto",
+     "via_english": false
+    },
+    {
+     "word": "saw",
+     "before": "sega",
+     "after": "visto",
+     "via_english": false
+    },
+    {
+     "word": "since",
+     "before": "da",
+     "after": "da quando",
+     "via_english": false
+    },
+    {
+     "word": "alone",
+     "before": "solo",
+     "after": "da solo",
+     "via_english": false
+    },
+    {
+     "word": "myself",
+     "before": "mi",
+     "after": "me stesso",
+     "via_english": false
+    },
+    {
+     "word": "set",
+     "before": "insieme",
+     "after": "set",
+     "via_english": false
+    }
+   ]
+  },
+  "en>hu": {
+   "regressed": 41,
+   "improved": 52,
+   "worst": [
+    {
+     "word": "to",
+     "before": "-ni",
+     "after": "hogy",
+     "via_english": false
+    },
+    {
+     "word": "it",
+     "before": "fogó",
+     "after": "ez",
+     "via_english": false
+    },
+    {
+     "word": "in",
+     "before": "-ban",
+     "after": "be",
+     "via_english": false
+    },
+    {
+     "word": "can",
+     "before": "kanna",
+     "after": "tud",
+     "via_english": false
+    },
+    {
+     "word": "so",
+     "before": "úgy",
+     "after": "szóval",
+     "via_english": false
+    },
+    {
+     "word": "right",
+     "before": "jog",
+     "after": "igaz",
+     "via_english": false
+    },
+    {
+     "word": "will",
+     "before": "szándék",
+     "after": "fog",
+     "via_english": false
+    },
+    {
+     "word": "look",
+     "before": "pillantás",
+     "after": "nézze",
+     "via_english": false
+    },
+    {
+     "word": "say",
+     "before": "beleszólás",
+     "after": "mond",
+     "via_english": false
+    },
+    {
+     "word": "need",
+     "before": "szükség",
+     "after": "kell",
+     "via_english": false
+    }
+   ]
+  },
+  "en>pt": {
+   "regressed": 12,
+   "improved": 73,
+   "worst": [
+    {
+     "word": "down",
+     "before": "penugem",
+     "after": "baixo",
+     "via_english": false
+    },
+    {
+     "word": "mean",
+     "before": "meio",
+     "after": "dizer",
+     "via_english": false
+    },
+    {
+     "word": "sure",
+     "before": "certo",
+     "after": "claro",
+     "via_english": false
+    },
+    {
+     "word": "ever",
+     "before": "de sempre",
+     "after": "alguma vez",
+     "via_english": false
+    },
+    {
+     "word": "through",
+     "before": "por",
+     "after": "através",
+     "via_english": false
+    },
+    {
+     "word": "found",
+     "before": "fundar",
+     "after": "encontrado",
+     "via_english": false
+    },
+    {
+     "word": "together",
+     "before": "junto",
+     "after": "juntos",
+     "via_english": false
+    },
+    {
+     "word": "days",
+     "before": "vida",
+     "after": "dias",
+     "via_english": false
+    },
+    {
+     "word": "myself",
+     "before": "me",
+     "after": "mim mesmo",
+     "via_english": false
+    },
+    {
+     "word": "worry",
+     "before": "preocupação",
+     "after": "preocupar",
+     "via_english": false
+    }
+   ]
+  },
+  "en>tr": {
+   "regressed": 14,
+   "improved": 86,
+   "worst": [
+    {
+     "word": "oh",
+     "before": "aman",
+     "after": "oh",
+     "via_english": false
+    },
+    {
+     "word": "them",
+     "before": "onlar",
+     "after": "onları",
+     "via_english": false
+    },
+    {
+     "word": "need",
+     "before": "ihtiyaç",
+     "after": "gerek",
+     "via_english": false
+    },
+    {
+     "word": "over",
+     "before": "tamam",
+     "after": "bitti",
+     "via_english": false
+    },
+    {
+     "word": "thank",
+     "before": "teşekkür etmek",
+     "after": "şükür",
+     "via_english": false
+    },
+    {
+     "word": "next",
+     "before": "ertesi",
+     "after": "gelecek",
+     "via_english": false
+    },
+    {
+     "word": "phone",
+     "before": "aramak",
+     "after": "telefon",
+     "via_english": false
+    },
+    {
+     "word": "few",
+     "before": "az",
+     "after": "birkaç",
+     "via_english": false
+    },
+    {
+     "word": "case",
+     "before": "durum",
+     "after": "dava",
+     "via_english": false
+    },
+    {
+     "word": "stuff",
+     "before": "şey",
+     "after": "şeyler",
+     "via_english": false
+    }
+   ]
+  },
+  "es>en": {
+   "regressed": 9,
+   "improved": 93,
+   "worst": [
+    {
+     "word": "se",
+     "before": "yourself",
+     "after": "they",
+     "via_english": false
+    },
+    {
+     "word": "mira",
+     "before": "sight",
+     "after": "look",
+     "via_english": false
+    },
+    {
+     "word": "mal",
+     "before": "disease",
+     "after": "wrong",
+     "via_english": false
+    },
+    {
+     "word": "cierto",
+     "before": "sure",
+     "after": "true",
+     "via_english": false
+    },
+    {
+     "word": "dicho",
+     "before": "saying",
+     "after": "said",
+     "via_english": false
+    },
+    {
+     "word": "ustedes",
+     "before": "you",
+     "after": "you guys",
+     "via_english": false
+    },
+    {
+     "word": "llegar",
+     "before": "arrive",
+     "after": "reach",
+     "via_english": false
+    },
+    {
+     "word": "mas",
+     "before": "but",
+     "after": "else",
+     "via_english": false
+    },
+    {
+     "word": "habla",
+     "before": "speech",
+     "after": "speaking",
+     "via_english": false
+    }
+   ]
+  },
+  "es>de": {
+   "regressed": 3,
+   "improved": 108,
+   "worst": [
+    {
+     "word": "esa",
+     "before": "jener",
+     "after": "diese",
+     "via_english": false
+    },
+    {
+     "word": "demasiado",
+     "before": "zu viel",
+     "after": "zu",
+     "via_english": false
+    },
+    {
+     "word": "suficiente",
+     "before": "genügend",
+     "after": "genug",
+     "via_english": false
+    }
+   ]
+  },
+  "es>fr": {
+   "regressed": 1,
+   "improved": 96,
+   "worst": [
+    {
+     "word": "dicho",
+     "before": "dicton",
+     "after": "dit",
+     "via_english": false
+    }
+   ]
+  },
+  "es>it": {
+   "regressed": 0,
+   "improved": 81,
+   "worst": []
+  },
+  "es>hu": {
+   "regressed": 0,
+   "improved": 5,
+   "worst": []
+  },
+  "es>pt": {
+   "regressed": 1,
+   "improved": 83,
+   "worst": [
+    {
+     "word": "sobre",
+     "before": "envelope",
+     "after": "sobre",
+     "via_english": false
+    }
+   ]
+  },
+  "es>tr": {
+   "regressed": 1,
+   "improved": 59,
+   "worst": [
+    {
+     "word": "idea",
+     "before": "düşünce",
+     "after": "fikir",
+     "via_english": false
+    }
+   ]
+  },
+  "de>en": {
+   "regressed": 6,
+   "improved": 62,
+   "worst": [
+    {
+     "word": "den",
+     "before": "whom",
+     "after": "the",
+     "via_english": false
+    },
+    {
+     "word": "dem",
+     "before": "whom",
+     "after": "to",
+     "via_english": false
+    },
+    {
+     "word": "leid",
+     "before": "grief",
+     "after": "unpleasant",
+     "via_english": false
+    },
+    {
+     "word": "davon",
+     "before": "thereof",
+     "after": "about it",
+     "via_english": false
+    },
+    {
+     "word": "rein",
+     "before": "pure",
+     "after": "in",
+     "via_english": false
+    },
+    {
+     "word": "daran",
+     "before": "thereon",
+     "after": "on it",
+     "via_english": false
+    }
+   ]
+  },
+  "de>es": {
+   "regressed": 3,
+   "improved": 117,
+   "worst": [
+    {
+     "word": "gerade",
+     "before": "recta",
+     "after": "justo",
+     "via_english": false
+    },
+    {
+     "word": "rein",
+     "before": "puro",
+     "after": "adentro",
+     "via_english": false
+    },
+    {
+     "word": "kurz",
+     "before": "breve",
+     "after": "poco",
+     "via_english": false
+    }
+   ]
+  },
+  "de>fr": {
+   "regressed": 1,
+   "improved": 113,
+   "worst": [
+    {
+     "word": "deshalb",
+     "before": "donc",
+     "after": "voilà pourquoi",
+     "via_english": false
+    }
+   ]
+  },
+  "de>it": {
+   "regressed": 8,
+   "improved": 90,
+   "worst": [
+    {
+     "word": "los",
+     "before": "destino",
+     "after": "avanti",
+     "via_english": false
+    },
+    {
+     "word": "wieder",
+     "before": "ancora",
+     "after": "di nuovo",
+     "via_english": false
+    },
+    {
+     "word": "über",
+     "before": "sopra",
+     "after": "su",
+     "via_english": false
+    },
+    {
+     "word": "leid",
+     "before": "dolore",
+     "after": "noioso",
+     "via_english": false
+    },
+    {
+     "word": "wegen",
+     "before": "a causa di",
+     "after": "per",
+     "via_english": false
+    },
+    {
+     "word": "rein",
+     "before": "puro",
+     "after": "dentro",
+     "via_english": false
+    },
+    {
+     "word": "allein",
+     "before": "solo",
+     "after": "da solo",
+     "via_english": false
+    },
+    {
+     "word": "dank",
+     "before": "ringraziamento",
+     "after": "grazie a",
+     "via_english": false
+    }
+   ]
+  },
+  "de>hu": {
+   "regressed": 2,
+   "improved": 33,
+   "worst": [
+    {
+     "word": "einfach",
+     "before": "könnyű",
+     "after": "egyszerű",
+     "via_english": false
+    },
+    {
+     "word": "zwei",
+     "before": "kettő",
+     "after": "két",
+     "via_english": false
+    }
+   ]
+  },
+  "de>pt": {
+   "regressed": 10,
+   "improved": 86,
+   "worst": [
+    {
+     "word": "ihr",
+     "before": "seu",
+     "after": "vocês",
+     "via_english": false
+    },
+    {
+     "word": "vor",
+     "before": "antes de",
+     "after": "há",
+     "via_english": false
+    },
+    {
+     "word": "los",
+     "before": "destino",
+     "after": "acontecendo",
+     "via_english": false
+    },
+    {
+     "word": "ab",
+     "before": "desde",
+     "after": "a partir de",
+     "via_english": false
+    },
+    {
+     "word": "durch",
+     "before": "por",
+     "after": "através",
+     "via_english": false
+    },
+    {
+     "word": "paar",
+     "before": "casal",
+     "after": "poucos",
+     "via_english": false
+    },
+    {
+     "word": "wegen",
+     "before": "por causa de",
+     "after": "por",
+     "via_english": false
+    },
+    {
+     "word": "weit",
+     "before": "largo",
+     "after": "longe",
+     "via_english": false
+    },
+    {
+     "word": "woher",
+     "before": "donde",
+     "after": "de onde",
+     "via_english": false
+    },
+    {
+     "word": "etwa",
+     "before": "aproximadamente",
+     "after": "cerca",
+     "via_english": false
+    }
+   ]
+  },
+  "de>tr": {
+   "regressed": 8,
+   "improved": 90,
+   "worst": [
+    {
+     "word": "sie",
+     "before": "o",
+     "after": "onu",
+     "via_english": false
+    },
+    {
+     "word": "selbst",
+     "before": "kendi",
+     "after": "kendim",
+     "via_english": false
+    },
+    {
+     "word": "natürlich",
+     "before": "tabii",
+     "after": "elbette",
+     "via_english": false
+    },
+    {
+     "word": "recht",
+     "before": "hak",
+     "after": "haklı",
+     "via_english": false
+    },
+    {
+     "word": "scheiße",
+     "before": "bok",
+     "after": "siktir",
+     "via_english": false
+    },
+    {
+     "word": "junge",
+     "before": "oğlan",
+     "after": "çocuk",
+     "via_english": false
+    },
+    {
+     "word": "wahr",
+     "before": "gerçek",
+     "after": "doğru",
+     "via_english": false
+    },
+    {
+     "word": "fall",
+     "before": "hâl",
+     "after": "dava",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>en": {
+   "regressed": 3,
+   "improved": 80,
+   "worst": [
+    {
+     "word": "entendu",
+     "before": "OK",
+     "after": "heard",
+     "via_english": false
+    },
+    {
+     "word": "parlé",
+     "before": "colloquial",
+     "after": "spoken",
+     "via_english": false
+    },
+    {
+     "word": "voici",
+     "before": "here you are",
+     "after": "this is",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>es": {
+   "regressed": 1,
+   "improved": 118,
+   "worst": [
+    {
+     "word": "une",
+     "before": "portada",
+     "after": "una",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>de": {
+   "regressed": 1,
+   "improved": 119,
+   "worst": [
+    {
+     "word": "sa",
+     "before": "ihr",
+     "after": "sein",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>it": {
+   "regressed": 2,
+   "improved": 103,
+   "worst": [
+    {
+     "word": "donc",
+     "before": "dunque",
+     "after": "quindi",
+     "via_english": false
+    },
+    {
+     "word": "envie",
+     "before": "invidia",
+     "after": "voglia",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>hu": {
+   "regressed": 0,
+   "improved": 69,
+   "worst": []
+  },
+  "fr>pt": {
+   "regressed": 2,
+   "improved": 101,
+   "worst": [
+    {
+     "word": "bonne",
+     "before": "empregada",
+     "after": "boa",
+     "via_english": false
+    },
+    {
+     "word": "putain",
+     "before": "puta",
+     "after": "caralho",
+     "via_english": false
+    }
+   ]
+  },
+  "fr>tr": {
+   "regressed": 4,
+   "improved": 86,
+   "worst": [
+    {
+     "word": "pas",
+     "before": "adım",
+     "after": "değil",
+     "via_english": false
+    },
+    {
+     "word": "rien",
+     "before": "hiç",
+     "after": "hiçbir şey",
+     "via_english": false
+    },
+    {
+     "word": "aider",
+     "before": "yardım etmek",
+     "after": "yardım",
+     "via_english": false
+    },
+    {
+     "word": "exactement",
+     "before": "tam",
+     "after": "aynen",
+     "via_english": false
+    }
+   ]
+  },
+  "it>en": {
+   "regressed": 7,
+   "improved": 94,
+   "worst": [
+    {
+     "word": "in",
+     "before": "into",
+     "after": "in",
+     "via_english": false
+    },
+    {
+     "word": "era",
+     "before": "era",
+     "after": "was",
+     "via_english": false
+    },
+    {
+     "word": "detto",
+     "before": "saying",
+     "after": "said",
+     "via_english": false
+    },
+    {
+     "word": "quindi",
+     "before": "then",
+     "after": "so",
+     "via_english": false
+    },
+    {
+     "word": "visto",
+     "before": "visa",
+     "after": "saw",
+     "via_english": false
+    },
+    {
+     "word": "ah",
+     "before": "ha",
+     "after": "ah",
+     "via_english": false
+    },
+    {
+     "word": "sacco",
+     "before": "sack",
+     "after": "lot",
+     "via_english": false
+    }
+   ]
+  },
+  "it>es": {
+   "regressed": 1,
+   "improved": 80,
+   "worst": [
+    {
+     "word": "via",
+     "before": "calle",
+     "after": "fuera",
+     "via_english": false
+    }
+   ]
+  },
+  "it>de": {
+   "regressed": 3,
+   "improved": 77,
+   "worst": [
+    {
+     "word": "nuovo",
+     "before": "neu",
+     "after": "Neue",
+     "via_english": false
+    },
+    {
+     "word": "appena",
+     "before": "kaum",
+     "after": "gerade",
+     "via_english": false
+    },
+    {
+     "word": "andato",
+     "before": "vergangen",
+     "after": "gegangen",
+     "via_english": false
+    }
+   ]
+  },
+  "it>fr": {
+   "regressed": 1,
+   "improved": 104,
+   "worst": [
+    {
+     "word": "si",
+     "before": "si",
+     "after": "se",
+     "via_english": false
+    }
+   ]
+  },
+  "it>hu": {
+   "regressed": 0,
+   "improved": 17,
+   "worst": []
+  },
+  "it>pt": {
+   "regressed": 1,
+   "improved": 57,
+   "worst": [
+    {
+     "word": "volta",
+     "before": "abóbada",
+     "after": "vez",
+     "via_english": false
+    }
+   ]
+  },
+  "it>tr": {
+   "regressed": 1,
+   "improved": 47,
+   "worst": [
+    {
+     "word": "modo",
+     "before": "kip",
+     "after": "yol",
+     "via_english": false
+    }
+   ]
+  },
+  "hu>en": {
+   "regressed": 23,
+   "improved": 48,
+   "worst": [
+    {
+     "word": "hogy",
+     "before": "that",
+     "after": "to",
+     "via_english": false
+    },
+    {
+     "word": "van",
+     "before": "there is",
+     "after": "have",
+     "via_english": false
+    },
+    {
+     "word": "te",
+     "before": "thou",
+     "after": "you",
+     "via_english": false
+    },
+    {
+     "word": "majd",
+     "before": "then",
+     "after": "later",
+     "via_english": false
+    },
+    {
+     "word": "talán",
+     "before": "perhaps",
+     "after": "maybe",
+     "via_english": false
+    },
+    {
+     "word": "köszönöm",
+     "before": "thanks",
+     "after": "thank you",
+     "via_english": false
+    },
+    {
+     "word": "hát",
+     "before": "back",
+     "after": "well",
+     "via_english": false
+    },
+    {
+     "word": "milyen",
+     "before": "what",
+     "after": "how",
+     "via_english": false
+    },
+    {
+     "word": "persze",
+     "before": "of course",
+     "after": "sure",
+     "via_english": false
+    },
+    {
+     "word": "baj",
+     "before": "trouble",
+     "after": "problem",
+     "via_english": false
+    }
+   ]
+  },
+  "hu>es": {
+   "regressed": 0,
+   "improved": 4,
+   "worst": []
+  },
+  "hu>de": {
+   "regressed": 1,
+   "improved": 23,
+   "worst": [
+    {
+     "word": "áll",
+     "before": "Kinn",
+     "after": "steht",
+     "via_english": false
+    }
+   ]
+  },
+  "hu>fr": {
+   "regressed": 1,
+   "improved": 40,
+   "worst": [
+    {
+     "word": "haza",
+     "before": "patrie",
+     "after": "maison",
+     "via_english": false
+    }
+   ]
+  },
+  "hu>it": {
+   "regressed": 0,
+   "improved": 8,
+   "worst": []
+  },
+  "hu>pt": {
+   "regressed": 0,
+   "improved": 7,
+   "worst": []
+  },
+  "hu>tr": {
+   "regressed": 0,
+   "improved": 24,
+   "worst": []
+  },
+  "pt>en": {
+   "regressed": 6,
+   "improved": 88,
+   "worst": [
+    {
+     "word": "assim",
+     "before": "thus",
+     "after": "like this",
+     "via_english": false
+    },
+    {
+     "word": "boa",
+     "before": "boa",
+     "after": "good",
+     "via_english": false
+    },
+    {
+     "word": "chegar",
+     "before": "arrive",
+     "after": "get",
+     "via_english": false
+    },
+    {
+     "word": "cuidado",
+     "before": "care",
+     "after": "watch out",
+     "via_english": false
+    },
+    {
+     "word": "maior",
+     "before": "major",
+     "after": "greater",
+     "via_english": false
+    },
+    {
+     "word": "buscar",
+     "before": "search",
+     "after": "get",
+     "via_english": false
+    }
+   ]
+  },
+  "pt>es": {
+   "regressed": 1,
+   "improved": 81,
+   "worst": [
+    {
+     "word": "nova",
+     "before": "nova",
+     "after": "nueva",
+     "via_english": false
+    }
+   ]
+  },
+  "pt>de": {
+   "regressed": 5,
+   "improved": 89,
+   "worst": [
+    {
+     "word": "certo",
+     "before": "sicher",
+     "after": "richtig",
+     "via_english": false
+    },
+    {
+     "word": "nem",
+     "before": "noch",
+     "after": "auch nicht",
+     "via_english": false
+    },
+    {
+     "word": "embora",
+     "before": "obwohl",
+     "after": "weg",
+     "via_english": false
+    },
+    {
+     "word": "senhora",
+     "before": "Frau",
+     "after": "Dame",
+     "via_english": false
+    },
+    {
+     "word": "longe",
+     "before": "fern",
+     "after": "weit",
+     "via_english": false
+    }
+   ]
+  },
+  "pt>fr": {
+   "regressed": 4,
+   "improved": 97,
+   "worst": [
+    {
+     "word": "até",
+     "before": "jusque",
+     "after": "même",
+     "via_english": false
+    },
+    {
+     "word": "nossa",
+     "before": "mon Dieu",
+     "after": "notre",
+     "via_english": false
+    },
+    {
+     "word": "altura",
+     "before": "taille",
+     "after": "moment",
+     "via_english": false
+    },
+    {
+     "word": "maior",
+     "before": "majeur",
+     "after": "plus grand",
+     "via_english": false
+    }
+   ]
+  },
+  "pt>it": {
+   "regressed": 2,
+   "improved": 83,
+   "worst": [
+    {
+     "word": "era",
+     "before": "epoca",
+     "after": "era",
+     "via_english": false
+    },
+    {
+     "word": "atrás",
+     "before": "indietro",
+     "after": "dietro",
+     "via_english": false
+    }
+   ]
+  },
+  "pt>hu": {
+   "regressed": 0,
+   "improved": 15,
+   "worst": []
+  },
+  "pt>tr": {
+   "regressed": 1,
+   "improved": 32,
+   "worst": [
+    {
+     "word": "número",
+     "before": "sayı",
+     "after": "numara",
+     "via_english": false
+    }
+   ]
+  },
+  "tr>en": {
+   "regressed": 9,
+   "improved": 96,
+   "worst": [
+    {
+     "word": "artık",
+     "before": "surplus",
+     "after": "now",
+     "via_english": false
+    },
+    {
+     "word": "demek",
+     "before": "say",
+     "after": "mean",
+     "via_english": false
+    },
+    {
+     "word": "selam",
+     "before": "greeting",
+     "after": "hi",
+     "via_english": false
+    },
+    {
+     "word": "kimse",
+     "before": "somebody",
+     "after": "nobody",
+     "via_english": false
+    },
+    {
+     "word": "olmak",
+     "before": "happen",
+     "after": "be",
+     "via_english": false
+    },
+    {
+     "word": "ilgili",
+     "before": "relevant",
+     "after": "about",
+     "via_english": false
+    },
+    {
+     "word": "sağ",
+     "before": "right",
+     "after": "sağ",
+     "via_english": false
+    },
+    {
+     "word": "merak",
+     "before": "curiosity",
+     "after": "worry",
+     "via_english": false
+    },
+    {
+     "word": "ancak",
+     "before": "but",
+     "after": "however",
+     "via_english": false
+    }
+   ]
+  },
+  "tr>es": {
+   "regressed": 0,
+   "improved": 53,
+   "worst": []
+  },
+  "tr>de": {
+   "regressed": 7,
+   "improved": 111,
+   "worst": [
+    {
+     "word": "şu",
+     "before": "jener",
+     "after": "diese",
+     "via_english": false
+    },
+    {
+     "word": "siz",
+     "before": "Sie",
+     "after": "ihr",
+     "via_english": false
+    },
+    {
+     "word": "eski",
+     "before": "alt",
+     "after": "Alte",
+     "via_english": false
+    },
+    {
+     "word": "hoş",
+     "before": "angenehm",
+     "after": "nett",
+     "via_english": false
+    },
+    {
+     "word": "merak",
+     "before": "Neugier",
+     "after": "Sorge",
+     "via_english": false
+    },
+    {
+     "word": "farklı",
+     "before": "verschieden",
+     "after": "anders",
+     "via_english": false
+    },
+    {
+     "word": "süre",
+     "before": "Dauer",
+     "after": "Weile",
+     "via_english": false
+    }
+   ]
+  },
+  "tr>fr": {
+   "regressed": 4,
+   "improved": 104,
+   "worst": [
+    {
+     "word": "kimse",
+     "before": "quelqu'un",
+     "after": "personne",
+     "via_english": false
+    },
+    {
+     "word": "hala",
+     "before": "tante",
+     "after": "encore",
+     "via_english": false
+    },
+    {
+     "word": "çabuk",
+     "before": "rapide",
+     "after": "vite",
+     "via_english": false
+    },
+    {
+     "word": "boyunca",
+     "before": "le long de",
+     "after": "pendant",
+     "via_english": false
+    }
+   ]
+  },
+  "tr>it": {
+   "regressed": 1,
+   "improved": 56,
+   "worst": [
+    {
+     "word": "insan",
+     "before": "uomo",
+     "after": "persona",
+     "via_english": false
+    }
+   ]
+  },
+  "tr>hu": {
+   "regressed": 0,
+   "improved": 33,
+   "worst": []
+  },
+  "tr>pt": {
+   "regressed": 1,
+   "improved": 27,
+   "worst": [
+    {
+     "word": "insan",
+     "before": "homem",
+     "after": "humano",
+     "via_english": false
+    }
+   ]
+  }
+ }
+}

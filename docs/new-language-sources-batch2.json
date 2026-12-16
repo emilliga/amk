@@ -1,0 +1,146 @@
+{
+  "description": "Sources of the second batch of new-language packs (scripts/build-wiktionary-pack.py --code id|ko|uk|bn|ur|qu|gn), checked by SHA-256 before use. Owner, 15 Dec 2026: \"let's add the suggested languages\", then \"Yes, download them\". Quechua and Guaraní have no frequency list; Guaraní is Paraguayan Guaraní (gug) with Mbya Guaraní (gun).",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "id",
+      "file": "kaikki/en-id.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Indonesian/kaikki.org-dictionary-Indonesian.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 10749713,
+      "sha256": "b4dbd2267b7f60e7d28ae6acc4d470bc055ca27e039646f9ec278759fe386443",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "ko",
+      "file": "kaikki/en-ko.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Korean/kaikki.org-dictionary-Korean.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 21576381,
+      "sha256": "2bf0aeac466458f2621e0ecfdd72b7b5b00a90c0e775443d55d369d6dab5ea83",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "uk",
+      "file": "kaikki/en-uk.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Ukrainian/kaikki.org-dictionary-Ukrainian.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 36040429,
+      "sha256": "2b8074025c192314a3906b6bb33587ff1c97f06b398f422308001561124b9586",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "bn",
+      "file": "kaikki/en-bn.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Bengali/kaikki.org-dictionary-Bengali.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 5248158,
+      "sha256": "a8500d351ae2ccc8501e5cdfeb7c20a98759ef317f4a72aaf58d15f22f26f1e9",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "ur",
+      "file": "kaikki/en-ur.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Urdu/kaikki.org-dictionary-Urdu.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 5252385,
+      "sha256": "a4cb8cf507a61dee879695deb795d123066a6523d44fc40d6b98a029a3bc0e1e",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "qu",
+      "file": "kaikki/en-qu.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Quechua/kaikki.org-dictionary-Quechua.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 1970390,
+      "sha256": "55527698c0f29fe2b5a152e7389fd5667b78bdd0d8dd993bca0ca2fae22329c9",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "gug",
+      "file": "kaikki/en-gug.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Paraguayan%20Guarani/kaikki.org-dictionary-ParaguayanGuarani.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 271770,
+      "sha256": "106060586b002babdeeb832efaa81af164abfe7002877480ec5c09c0567c913c",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "gun",
+      "file": "kaikki/en-gun.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Mbya%20Guarani/kaikki.org-dictionary-MbyaGuarani.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 51519,
+      "sha256": "3ab4e7714a3ec31d3e79440fec9d3c5e5b37376a3485111fabd723bec0ab4f8f",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "id",
+      "file": "frequency/frequency-id-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/id/id_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 4145091,
+      "sha256": "bd17bf66be3be86d4f07c5466582e6c99f43b91d365e771b98a3bad19f405e81",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "ko",
+      "file": "frequency/frequency-ko-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 10946004,
+      "sha256": "a6495622eb095d1d4cf6e934199a5cb674fbba7d8179525e273e9fcd0d4ac325",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "uk",
+      "file": "frequency/frequency-uk-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/uk/uk_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 5560013,
+      "sha256": "bfa15b3512a41771ac8ecf47f5ef8314badb76f867fb9a6afbb409265b41709f",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "bn",
+      "file": "frequency/frequency-bn-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/bn/bn_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 2352582,
+      "sha256": "480c727b961d0dcf3ee175279ee2f49f9a4840b37b52a97f0e2667c5970350ab",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "ur",
+      "file": "frequency/frequency-ur-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ur/ur_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 120771,
+      "sha256": "b148f7f3e2b937e01fc4968ef00c4cc5f53b400ac714d362f41dee09fd083154",
+      "downloaded": "2026-12-15T12:12:30Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "note": "the same file as in new-language-sources-nordic.json"
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+ "hi": {
+  "before": {
+   "top5000_own": 0.4838,
+   "top5000_effective": 0.712,
+   "all_own": 0.1516,
+   "all_effective": 0.2322,
+   "words": 116770
+  },
+  "after": {
+   "top5000_own": 0.4896,
+   "top5000_effective": 0.7172,
+   "all_own": 0.1606,
+   "all_effective": 0.2415,
+   "words": 116770
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "छुरा",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Prakrit 𑀙𑀼𑀭 (chura, “knife”) + Middle Indo-Aryan -𑀓- (-ka-), from Sanskrit क्षु॒र (kṣurá).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "सोमवार",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Learned borrowing from Sanskrit सोमवार (somavāra, “moon-day”). Cognate with Marathi सोमवार (somvār).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "कभी",
+    "edition": "en",
+    "name_kind": "",
+    "text": "कब (kab) + ही (hī).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ढीठपन",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From ढीठ (ḍhīṭh) + -पन (-pan).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "बेड़ा ग़र्क़ होना",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Literally, “for one's fleet to sink”. Compare Punjabi ਬੇੜਾ ਗ਼ਰਕ ਹੋਣਾ (beṛā ġarak hoṇā).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "अलेक्ज़ेंड्रिया",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Borrowed from English Alexandria.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "आण्विक ऊर्जा",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From आण्विक (āṇvik, “molecular”) + ऊर्जा (ūrjā, “energy”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "विद्या",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Learned borrowing from Sanskrit विद्या (vidyā).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "परमाणु भट्ठी",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From परमाणु (parmāṇu, “atom”) + भट्ठी (bhaṭṭhī, “furnace, oven, reactor”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "इत्तिहाद",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Borrowed from Classical Persian اِتِّحَاد (ittihād), borrowed from Arabic اِتِّحَاد (ittiḥād), from اِتَّحَدَ (ittaḥada).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "जोड़ी",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Prakrit 𑀚𑁄𑀟 (joḍa) + Middle Indo-Aryan -𑀇𑀓𑀸- (-ikā-); see there for more. Cognate with Marathi जोडी (joḍī).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "प्रतिबिंबित होना",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From प्रतिबिंबित (pratibimbit, “reflected”) + होना (honā, “to be, to happen”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "अहाता",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Borrowed from Classical Persian اِحَاطَه (ihāta), borrowed from Arabic إِحَاطَة (ʔiḥāṭa), from أَحَاطَ (ʔaḥāṭa).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "साठे पर पाठा",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Literally, “a sixty-year-old learner”.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "फ़ुकुओका",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Japanese 福(ふく)岡(おか) (Fukuoka).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "कैंब्रिज",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from English Cambridge.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "अपर्णा",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Borrowed from Sanskrit अपर्णा (aparṇā).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "आयरलैंड",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "Borrowed from English Ireland.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "नूह",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Borrowed from Classical Persian نُوح (nūh), from Arabic نُوح (nūḥ), from Classical Syriac ܢܘܿܚ (nōḥ), from Biblical Hebrew נֹחַ (nōaẖ)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "नासिक",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Borrowed from Marathi नाशिक (nāśik), from Sanskrit नासिका (nāsikā, “nose”), a reference to Lakshmana cutting Shurpanakha's nose in the Ramayana.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "1ead04891b69c43dc25be861c475260f86cdf7e8d15a13eb34ecf59a3aabf43c",
+   "heading_senses": 277,
+   "heading_direct_rows": 33,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 987,
+    "resolved": 987,
+    "left": 0
+   },
+   "v6_rows": 18164,
+   "v6_rows_placed": 16603,
+   "word_rows_added": {
+    "en": 1049
+   },
+   "word_rows_dropped": {
+    "placeholder": 60,
+    "already_has_origin": 17898,
+    "duplicate": 31,
+    "not_in_vocabulary": 8
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 1881
+   },
+   "name_kinds": {
+    "given": 878,
+    "dropped_other": 861,
+    "place": 330,
+    "country": 159,
+    "dropped_surname": 116,
+    "city": 514,
+    "dropped_limit_or_placeholder": 1,
+    "dropped_offensive": 1
+   },
+   "database_bytes": 69222400,
+   "compressed_bytes": 19491408,
+   "v6_compressed_bytes": 18974310,
+   "growth": 0.0273,
+   "counts": {
+    "vocabulary": 116770,
+    "terms": 61520,
+    "readings": 50946,
+    "direct_translations": 83588,
+    "inflections": 30815,
+    "etymologies": 19213,
+    "origin_editions": 19213,
+    "name_origins": 1879
+   }
+  }
+ },
+ "sa": {
+  "before": {
+   "top5000_own": 0.1048,
+   "top5000_effective": 0.2736,
+   "all_own": 0.0723,
+   "all_effective": 0.1427,
+   "words": 103593
+  },
+  "after": {
+   "top5000_own": 0.108,
+   "top5000_effective": 0.2776,
+   "all_own": 0.0744,
+   "all_effective": 0.1458,
+   "words": 103593
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "प्रत्यभिज्ञान",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From प्रति- (prati-) + अभिज्ञान (abhijñāna).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "गोकर्ण",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From गो (go, “cow”) + कर्ण (karṇa, “ear”). There are multiple explanations for the etymology of this name:\n* One theory suggests it refers to the cow's ear-like shape of the peninsular landmass on which Gokarna is located, bound by the Gangavalli and the Aghanashini rivers to the north and south respectively and the Arabian Sea to the west.\n* Another legend states that Shiva appeared in Gokarna ou",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "रक्षिका",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From the root रक्ष् (rakṣ, “to guard, watch, take care of, protect, save, preserve”) + -इका (-ikā).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "आगत",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Proto-Indo-Iranian *HáHgatas (“came, arrived”), from *HaH- + *gatás. Cognate with Khotanese [script needed] (āta), Parthian [script needed] (āγad, “come”), Bashkardi [script needed] (yaht). By surface analysis, आ (ā) + गम् (gam, root) + -त (-ta).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "उत्स",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Proto-Indo-European *úd-so-s, derivative of *wédos (“water”), from *wed- (“water; to be wet”). Cognate with Old Armenian գետ (get, “river”). Also related to उदन् (udan) and उदक (udaka) which see for more cognates.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "हरण",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From हृ (hṛ) + -अन (-ana).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "कम्",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Denominative based on काम॑ (kā́ma, “wish”), from Proto-Indo-Iranian *káHmas, from Proto-Indo-European *kóh₂-mo-s, from *keh₂- (“to desire, wish”), whence also का (kā) and कन् (kan, “to be satisfied”). Compare also चक् (cak, “to be satisfied”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "मन्दर",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From मन्द (manda).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "आरोग्य",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Vṛddhi derivative of अरोग (aroga) with a -य (-ya) extension.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "सार्थ",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From स- (sa-, “with-”) + अर्थ (ártha, “purpose, affair”).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "तविषीयु",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From त॒वि॒षी॒यति॑ (taviṣīyáti, denominative from तवि॑षी (táviṣī, “strength, power”)) + -उ (-ú).",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "अश्व",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Inherited from Proto-Indo-Aryan *Háśwas, from Proto-Indo-Iranian *Háćwas, from Proto-Indo-European *h₁éḱwos, from *HéHḱus. Cognate with Avestan 𐬀𐬯𐬞𐬀 (aspa), Old Persian 𐎠𐎿 (a-s /⁠asa⁠/), Lithuanian ašva, Ancient Greek ἵππος (híppos) Latin equus, Old English eoh.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "एक",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From Proto-Indo-Aryan *Háykas, from Proto-Indo-Iranian *Háykas, from Proto-Indo-European *(H)óykos (“one, single”). False cognate of Malay and Indonesian esa and so all its Austronesian cognates.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "वाक्य",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Vṛddhi derivative of वच् (vac) with a -य (-ya) extension.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "प्रतिमा",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From प्रति (prati, “towards, facing”) + मा (mā, “measure”). Compare प्रतिमिमीते (pratimimīte, “to imitate, make a copy”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "असिक्नी",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "Feminine of असित (ásita, “dark-coloured, black”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "जम्बुद्वीप",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "From जम्बु (jambu, “jambu tree”) + द्वीप (dvīpa, “island”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "आर्यवर्मन्",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From आर्य (ārya, “noble”) + वर्मन् (varman, “armor, protection”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "रघुनाथ",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "Tatpuruṣa compound of रघु (raghu, “the Raghu dynasty”) + नाथ (nātha, “lord”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "प्रयज्ञ",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "Compound of प्र- (pra-, “fore-”) + यज्ञ (yajñá, “offering”).",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "94069c5c8c91275edc90964a837c1a1565184df051ee16e0b5f9136ec54aba0e",
+   "heading_senses": 33,
+   "heading_direct_rows": 4,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 905,
+    "resolved": 905,
+    "left": 0
+   },
+   "v6_rows": 7865,
+   "v6_rows_placed": 7492,
+   "word_rows_added": {
+    "en": 220
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 6,
+    "already_has_origin": 8948,
+    "duplicate": 31,
+    "placeholder": 92
+   },
+   "word_texts_capped": 0,
+   "name_rows_added": {
+    "en": 98
+   },
+   "name_kinds": {
+    "place": 38,
+    "dropped_other": 657,
+    "given": 37,
+    "country": 10,
+    "city": 13,
+    "dropped_limit_or_placeholder": 2,
+    "dropped_surname": 2
+   },
+   "database_bytes": 38367232,
+   "compressed_bytes": 8356785,
+   "v6_compressed_bytes": 8243144,
+   "growth": 0.0138,
+   "counts": {
+    "vocabulary": 103593,
+    "terms": 5707,
+    "readings": 14406,
+    "direct_translations": 26356,
+    "inflections": 27209,
+    "etymologies": 8085,
+    "origin_editions": 8085,
+    "name_origins": 98
+   }
+  }
+ },
+ "ja": {
+  "before": {
+   "top5000_own": 0.3462,
+   "top5000_effective": 0.3632,
+   "all_own": 0.0986,
+   "all_effective": 0.1019,
+   "words": 329713
+  },
+  "after": {
+   "top5000_own": 0.3712,
+   "top5000_effective": 0.3878,
+   "all_own": 0.1175,
+   "all_effective": 0.1207,
+   "words": 329713
+  },
+  "spot_checks": [
+   {
+    "kind": "word",
+    "headword": "ダウンタウン",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "英語 downtown からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "カラー",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "[Alt:\n ]\n フリー百科事典ウィキペディアに 「オランダカイウ属」の記事があります。\n英語 calla からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ノーヒットノーラン",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "和製英語。『ノー』（否定語）と『ヒット』（安打）と『ラン』（得点）より。",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "公衆電話",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "公衆(一般の人々) が利用できる電話。",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "まんこ",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "体の中心を意味する真処（まこ）から。（大言海）\n\n「産む子」の転（呉智英「読書家の新技術」1987年 朝日文庫 朝日新聞社）\n\nメノコ（女子）の転（「日本国語大辞典」 小学館の「おまんこ」の欄）\n\n徳川家康の側室・お万の方（長勝院）の女性器が素晴らしかったという話から。（歴史読本 1998年6月号 289ページ）\n\n古代の和語で「性器」を意味する美斗（みと）から。まんこ、めこともこれよりの派生であるとの説。\n\n中国語の「門口」発音は「メンコゥ」（正式な日本語訳は「出入口」）\n\n北条政子から。 室町時代当時の関東では北条政子を「ほうじょうまんこ」とも読んだことから（政所：まんどころ、のように政はまんとも読んだ）。\n\n正室を意味する北政所（きたのまんどころ）から。北政所をはじめは北政所様：「きたのまんどころさま」と呼んでいた事を、後世は略し政所様とも呼んだことから。\n\nまんじゅうを意味するおま",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "アバンチュール",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "フランス語 aventure からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ポートフォリオ",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From English portfolio.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "イラスト",
+    "edition": "en",
+    "name_kind": "",
+    "text": "Clipping of イラストレーション.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "トランポリン",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "英語 trampoline からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ラグーン",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "英語 lagoon からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "アウト",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From English out.",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ベラドンナ",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "イタリア語 belladonna からの借用語 < 中世ラテン語 blādōna < ガリア語 *blātōnā, blātunā < ケルト祖語 *blātus < 印欧祖語 *bʰléh₃tus < *bʰleh₃-",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "コンパートメント",
+    "edition": "ja",
+    "name_kind": "",
+    "text": "英語 compartment からの借用語",
+    "in_source": true
+   },
+   {
+    "kind": "word",
+    "headword": "ぬれぬれ",
+    "edition": "en",
+    "name_kind": "",
+    "text": "From 濡(ぬ)れる (nureru).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "キルデア",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "From English Kildare.",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "日進",
+    "edition": "en",
+    "name_kind": "city",
+    "text": "日 (“day”) + 進 (“to advance; to progress”)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "恒",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From the Classical Japanese adjective 久(ひさ)し (hisashi, “a long time”), modern 久(ひさ)しい (hisashii).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "カザフスタン共和国",
+    "edition": "en",
+    "name_kind": "country",
+    "text": "Compound of カザフスタン (Kazafusutan, “Kazakhstan”) + 共(きょう)和(わ)国(こく) (kyōwakoku, “republic”).",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "プエルトリコ自治連邦区",
+    "edition": "en",
+    "name_kind": "place",
+    "text": "プエルトリコ (Pueruto Riko, “Puerto Rico”) + 自治 (jichi, “autonomy”) + 連邦 (renpō, “federation”) + 区 (ku, “area”)",
+    "in_source": true
+   },
+   {
+    "kind": "name",
+    "headword": "クララ",
+    "edition": "en",
+    "name_kind": "given",
+    "text": "From English Clara, German Clara, German Klara, and similar European names.",
+    "in_source": true
+   }
+  ],
+  "patch": {
+   "v6_database_sha256": "6af257aed79bb11ee689964763d92b7f207067f735a47054e0e5a162f4134423",
+   "heading_senses": 665,
+   "heading_direct_rows": 123,
+   "heading_senses_left": 0,
+   "heading_direct_rows_left": 0,
+   "v6_rows_cleaned": {
+    "found": 216,
+    "resolved": 216,
+    "never_target_cleaned": 1,
+    "emptied": 1,
+    "left": 0
+   },
+   "v6_rows": 35437,
+   "v6_rows_placed": 31951,
+   "word_rows_added": {
+    "en": 2510,
+    "ja": 9696
+   },
+   "word_rows_dropped": {
+    "not_in_vocabulary": 3592,
+    "already_has_origin": 34599,
+    "duplicate": 1336,
+    "placeholder": 78,
+    "over_limit": 12
+   },
+   "word_texts_capped": 2,
+   "name_rows_added": {
+    "en": 2270,
+    "ja": 164
+   },
+   "name_kinds": {
+    "dropped_other": 2793,
+    "dropped_offensive": 28,
+    "dropped_surname": 521,
+    "given": 533,
+    "place": 725,
+    "city": 760,
+    "country": 416,
+    "dropped_limit_or_placeholder": 119
+   },
+   "database_bytes": 336510976,
+   "compressed_bytes": 102402721,
+   "v6_compressed_bytes": 100490401,
+   "growth": 0.019,
+   "counts": {
+    "vocabulary": 329796,
+    "terms": 375213,
+    "readings": 644855,
+    "direct_translations": 431291,
+    "inflections": 301667,
+    "etymologies": 47643,
+    "origin_editions": 47643,
+    "name_origins": 2417
+   }
+  }
+ }
+}

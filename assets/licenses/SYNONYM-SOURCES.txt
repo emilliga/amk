@@ -1,0 +1,31 @@
+Synonyms (downloaded on Wi-Fi as the synonyms pack, android-details-v2)
+
+Built from these open sources. Each keeps its own licence; the full licence texts travel inside the pack (table attribution).
+Changes made by AMK: synonyms were selected (single-word entries, synonyms of up to two words, at most 10 per word), merged
+across sources and ranked by shared senses. The combined synonyms pack is distributed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/); the parts under more permissive licences may also be used under those.
+No endorsement by any source's authors or institutions is implied, and their names are not used to promote AMK.
+
+- AMK android-details-v1 synonyms (Wiktionary senses, CC BY-SA 4.0; Princeton WordNet 3.0).
+- Arabic WordNet (AWN v2), via OMW 2.0: CC BY-SA 3.0.
+- Multilingual Central Repository (Catalan), via OMW 2.0: CC BY 3.0.
+- Chinese Open Wordnet, via OMW 2.0: WordNet-style licence (any purpose, notice kept).
+- DanNet, via OMW 2.0: DanNet 1.0 licence (commercial use allowed, notice kept).
+- Greek Wordnet, via OMW 2.0: Apache 2.0.
+- Multilingual Central Repository (Spanish), via OMW 2.0: CC BY 3.0.
+- WOLF (Wordnet Libre du Français), via OMW 2.0: CeCILL-C.
+- Wordnet Bahasa (Indonesian), via OMW 2.0: MIT.
+- IceWordNet, via OMW 2.0: CC BY 3.0.
+- MultiWordNet (Italian), via OMW 2.0: CC BY 3.0.
+- ItalWordNet, via OMW 2.0: ODC-BY.
+- Japanese WordNet (NICT), via OMW 2.0: WordNet-style licence (any purpose, notice kept).
+- Norwegian Wordnet (Bokmål), via OMW 2.0: NWN licence (commercial use allowed, notice kept).
+- Open Dutch WordNet, via OMW 2.0: CC BY-SA 4.0.
+- plWordNet, via OMW 2.0: plWordNet licence (commercial use allowed, notice kept).
+- OpenWN-PT, via OMW 2.0: CC BY-SA 3.0.
+- WordNet-SALDO, via OMW 2.0: CC BY 3.0.
+- Thai WordNet (NICT), via OMW 2.0: WordNet-style licence (any purpose, notice kept).
+- Open English WordNet 2026: CC BY 4.0.
+- OpenThesaurus (openthesaurus.de), export of 15 Dec 2026: CC BY-SA 4.0 (chosen from LGPL 2.1 or CC BY-SA 4.0).
+
+Open Multilingual Wordnet: https://github.com/omwn/omw-data · Open English WordNet: https://en-word.net · OpenThesaurus: https://www.openthesaurus.de

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "policy": "Reviewed edits to the direct per-pair dictionary (pack schema 2). 'suppress' removes a pair in both directions; 'prefer' pins a pair to the given rank. Records are engineering source checks unless 'status' says native_reviewed. Native-speaker review workbooks import back into this file.",
+  "overrides": [
+    {"src_lang": "en", "src_word": "Coptic", "tgt_lang": "es", "tgt_word": "Hola", "action": "suppress", "status": "source_checked", "checked_on": "2026-10-15", "evidence": ["docs/translation-validation.md", "tests/fixtures/hola-source-evidence.json"]},
+    {"src_lang": "es", "src_word": "hola", "tgt_lang": "en", "tgt_word": "hello", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-10-15", "evidence": ["https://dictionary.cambridge.org/us/dictionary/spanish-english/hola"]},
+    {"src_lang": "es", "src_word": "mono", "tgt_lang": "en", "tgt_word": "monkey", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-11-19", "evidence": ["docs/handover.md#harmful-dictionary-translations--19-november-2026"]},
+    {"src_lang": "pt", "src_word": "macaco", "tgt_lang": "en", "tgt_word": "monkey", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-11-19", "evidence": ["docs/handover.md#harmful-dictionary-translations--19-november-2026"]},
+    {"src_lang": "es", "src_word": "gorila", "tgt_lang": "en", "tgt_word": "gorilla", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-11-19", "evidence": ["docs/handover.md#harmful-dictionary-translations--19-november-2026"]},
+    {"src_lang": "es", "src_word": "negro", "tgt_lang": "en", "tgt_word": "black", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-11-19", "evidence": ["docs/handover.md#harmful-dictionary-translations--19-november-2026"]},
+    {"src_lang": "pt", "src_word": "preto", "tgt_lang": "en", "tgt_word": "black", "action": "prefer", "rank": 0, "status": "source_checked", "checked_on": "2026-11-19", "evidence": ["docs/handover.md#harmful-dictionary-translations--19-november-2026"]},
+    {"src_lang": "tr", "src_word": "abd", "action": "suppress_source", "status": "source_checked", "checked_on": "2026-11-28", "reason": "obsolete word for slave; it shares the lookup key of ABD (USA) and answered for it in directions without an ABD row", "evidence": ["https://tr.wiktionary.org/wiki/abd", "kaikki tr-extract.jsonl.gz (docs/direct-sources.json): abd noun, tags [obsolete], gloss 'kul, köle'"]}
+  ]
+}

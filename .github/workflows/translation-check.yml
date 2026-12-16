@@ -1,0 +1,42 @@
+name: Translation import regressions
+on:
+  push:
+    paths: ['scripts/*lexicon*', 'scripts/*translation*', 'scripts/*direct*', 'scripts/lookup_model.py', 'docs/translation-overrides.json', 'docs/direct-*.json', 'assets/conversation-core.json', 'assets/bundled-dictionary.json', 'docs/shared-dictionary-repairs.json', 'scripts/build-ios-bundled-dictionary.py', 'docs/translation-reviews.json', 'tests/**', 'services/phrase-translation/**', '.github/workflows/translation-check.yml']
+  pull_request:
+    paths: ['scripts/*lexicon*', 'scripts/*translation*', 'scripts/*direct*', 'scripts/lookup_model.py', 'docs/translation-overrides.json', 'docs/direct-*.json', 'assets/conversation-core.json', 'assets/bundled-dictionary.json', 'docs/shared-dictionary-repairs.json', 'scripts/build-ios-bundled-dictionary.py', 'docs/translation-reviews.json', 'tests/**', 'services/phrase-translation/**', '.github/workflows/translation-check.yml']
+permissions:
+  contents: read
+jobs:
+  source-regressions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tests/translation_quality_test.py
+      - run: python tests/translation_contamination_test.py
+      - run: python tests/direct_translation_test.py
+      - run: python tests/chinese_frequency_test.py
+      - run: python tests/origin_order_test.py
+      - run: python tests/etymology_enrichment_test.py
+      - run: python tests/lexicon_model_test.py
+      - run: python tests/localization_test.py
+      - run: python tests/devanagari_mirror_test.py
+      - run: python tests/japanese_mirror_test.py
+      - run: python tests/origin_tables_test.py
+      - run: python tests/shared_dictionary_test.py
+      - run: python tests/ios_dictionary_fallback_test.py
+      - run: python scripts/build-ios-bundled-origins.py --check
+      - run: python scripts/generate-emoji-catalog.py --check
+      - run: python tests/v8_languages_test.py
+      - run: python tests/form_lemma_order_test.py
+      - run: python tests/language_packs_v9_test.py
+  gateway:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test services/phrase-translation/server.test.mjs

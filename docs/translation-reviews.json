@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "policy": "Only rejected edges are removed. Part-of-speech mismatches are audit flags, not proof of error. Source-checked is not native-speaker-reviewed.",
+  "rejections": [
+    {
+      "source_language": "en",
+      "source_word": "Coptic",
+      "sense": "language",
+      "target_language": "es",
+      "target_word": "Hola",
+      "reason": "Pinned snapshot incorrectly associates the Spanish greeting with the Coptic language. Spanish hola is a greeting; current Coptic entry gives copto/cóptico.",
+      "status": "source_checked",
+      "checked_on": "2026-10-15",
+      "evidence": [
+        "https://dictionary.cambridge.org/us/dictionary/spanish-english/hola",
+        "https://en.wiktionary.org/wiki/Coptic"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "will",
+      "sense": "indicating future action",
+      "target_language": "de",
+      "target_word": "present tense form is often used",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://kaikki.org/dictionary/English/meaning/w/wi/will.html"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "will",
+      "sense": "indicating future action",
+      "target_language": "es",
+      "target_word": "future tense",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://kaikki.org/dictionary/English/meaning/w/wi/will.html"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adjectives",
+      "target_language": "es",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adjectives",
+      "target_language": "fr",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adjectives",
+      "target_language": "it",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adjectives",
+      "target_language": "pt",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adverbs",
+      "target_language": "es",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adverbs",
+      "target_language": "fr",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    },
+    {
+      "source_language": "en",
+      "source_word": "-fold",
+      "sense": "used to make adverbs",
+      "target_language": "it",
+      "target_word": "see example)",
+      "reason": "A grammatical instruction/example pointer was extracted as a translation word; it is not an insertable equivalent.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://en.wiktionary.org/wiki/-fold"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    }
+  ],
+  "defaults": [
+    {
+      "language": "es",
+      "word": "hola",
+      "source_language": "en",
+      "source_word": "hello",
+      "sense": "greeting",
+      "status": "source_checked",
+      "checked_on": "2026-10-15",
+      "evidence": [
+        "https://dictionary.cambridge.org/us/dictionary/spanish-english/hola",
+        "https://dictionary.cambridge.org/us/dictionary/english-spanish/hello"
+      ]
+    }
+  ],
+  "context_required": [
+    {
+      "source_language": "en",
+      "source_word": "would",
+      "reason": "Auxiliary meaning depends on the surrounding clause. The source extract contains examples, sentence fragments, grammar labels and bound suffixes in translation word fields; none is a safe stand-alone replacement.",
+      "status": "source_checked",
+      "checked_on": "2026-10-20",
+      "evidence": [
+        "https://kaikki.org/dictionary/English/meaning/w/wo/would.html",
+        "https://en.wiktionary.org/wiki/would"
+      ],
+      "reviewer": "AMK engineering source comparison; native-speaker sign-off pending"
+    }
+  ]
+}

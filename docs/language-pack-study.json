@@ -1,0 +1,9 @@
+{
+  "scope": "Desktop prototype: English + Spanish records and senses with a Spanish equivalent, retaining corresponding English terms. Same indexes. Not an installable pack; metadata intentionally not rebuilt.",
+  "full_database_bytes": 912728064,
+  "full_compressed_bytes": 260285106,
+  "prototype_database_bytes": 371048448,
+  "prototype_compressed_bytes": 105815231,
+  "integrity": "ok",
+  "limitation": "No phone latency/memory tests. Selecting other languages requires rebuilding/replacing packs and preserving sense references, licenses, offline first-use and migration handling. Prototype is excluded from Git and distribution."
+}

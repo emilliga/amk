@@ -1,0 +1,15 @@
+{
+  "policy": "Explicit source-checked repairs only. Preserve source sense IDs; no automatic English-gloss joins. Not native-speaker approved.",
+  "repairs": [
+    {
+      "language": "hu",
+      "word": "általánosan",
+      "sense_id": "10b2bf1820cedc73682f189e",
+      "sense_label": "popularly or widely",
+      "status": "source_checked",
+      "checked_on": "2026-10-26",
+      "evidence": ["https://kaikki.org/dictionary/Hungarian/words/%C3%A1ltali--%C3%A1mokfut%C3%B3k.html", "https://en.wiktionary.org/wiki/generally"],
+      "reason": "Hungarian native entry explains generally, but the pinned English multilingual sense omits the Hungarian term. Add the broad/widely sense, not the usual-frequency sense. Existing equivalents in the other seven packs retain their original sense ID."
+    }
+  ]
+}

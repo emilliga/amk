@@ -1,0 +1,97 @@
+plugins { id 'com.android.application' version '8.11.1' }
+
+def prepareAmkAssets = tasks.register('prepareAmkAssets', Sync) {
+    from 'assets'
+    exclude 'lexicon-*'
+    // iOS-only split of emoji-catalog.json, which Android keeps reading.
+    exclude 'emoji-grid.json', 'emoji-search.txt'
+    into layout.buildDirectory.dir('amk-assets')
+}
+
+android {
+    namespace 'com.emili.adaptivekeyboard'
+    compileSdk 36
+    // Native debug symbols (owner, 8 Dec 2026): the NDK extracts the symbol table of ML Kit's libtranslate_jni.so for Play.
+    ndkVersion "27.3.13750724"
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'com.emili.adaptivekeyboard'
+        minSdk 26
+        targetSdk 36
+        versionCode 64
+        versionName '1.0.0-rc59'
+        // AMK Plus cloud translation: the gateway's Cloud Run host and the Google Cloud project number that Play
+        // Integrity is linked to. Empty or 0 keeps cloud translation off (on-device ML Kit only).
+        def phraseHost = System.getenv('AMK_PHRASE_TRANSLATION_HOST') ?: ''
+        if (!(phraseHost ==~ /^$|^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+run\.app$/)) throw new GradleException('AMK_PHRASE_TRANSLATION_HOST must be a Cloud Run hostname')
+        buildConfigField 'String', 'AMK_PHRASE_HOST', '"' + phraseHost + '"'
+        buildConfigField 'long', 'AMK_CLOUD_PROJECT_NUMBER', (System.getenv('AMK_CLOUD_PROJECT_NUMBER') ?: '0') + 'L'
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        localTest {
+            storeFile file(System.getenv('AMK_TEST_KEYSTORE') ?: 'build/alpha.keystore')
+            storePassword 'android'
+            keyAlias 'alpha'
+            keyPassword 'android'
+        }
+    }
+    flavorDimensions 'distribution'
+    productFlavors {
+        preview { dimension 'distribution'; applicationIdSuffix '.preview' }
+        store { dimension 'distribution' }
+        // Owner, 15 Dec 2026: "let's publish in galaxy store". Same app id as Play; no Google Play services libraries.
+        galaxy { dimension 'distribution' }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.localTest; debuggable false; minifyEnabled false }
+        release {
+            debuggable false
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Owner, 4 Dec 2026: native debug symbols for Play Console crash reports. The only native code is ML Kit's
+            // libtranslate_jni.so, shipped stripped, so its symbol table is all there is; extraction needs the NDK.
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+        }
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src','android/mlkit']
+            res.srcDirs = ['res']
+            assets.srcDirs = [prepareAmkAssets]
+        }
+        preview { manifest.srcFile 'android/preview/AndroidManifest.xml'; java.srcDirs += ['android/preview/java'] }
+        // Play Billing and Play Integrity exist only in the Play Store flavor; preview builds compile a stub.
+        store { java.srcDirs += ['android/store/java'] }
+        galaxy { java.srcDirs += ['android/galaxy/java'] }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    packaging { resources.excludes += ['META-INF/DEPENDENCIES','META-INF/NOTICE*','META-INF/LICENSE*'] }
+}
+
+tasks.configureEach {
+    if ((name.startsWith('merge') && name.endsWith('Assets')) || name.contains('Lint') || name.startsWith('lint')) dependsOn prepareAmkAssets
+}
+
+dependencies {
+    implementation 'com.google.mlkit:translate:17.0.3'
+    // After changing these, refresh gradle.lockfile: gradlew dependencies --write-locks
+    storeImplementation 'com.android.billingclient:billing:9.1.0'
+    storeImplementation 'com.google.android.play:integrity:1.4.0'
+    // Owner, 3 Dec 2026: the Update AMK button (Play In-App Updates), store build only.
+    storeImplementation 'com.google.android.play:app-update:2.1.0'
+    // Owner, 8 Dec 2026: Rate AMK (Play In-App Review), store build only.
+    storeImplementation 'com.google.android.play:review:2.0.2'
+}
+
+// kotlin-stdlib 1.8+ already contains the -jdk7/-jdk8 classes. The store libraries also pull the 1.6.21 -jdk7/-jdk8
+// jars, which duplicate them and fail packaging, so drop those two from the store configurations.
+configurations.configureEach {
+    if (name.startsWith('store')) {
+        exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk7'
+        exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk8'
+    }
+}
+
+dependencyLocking { lockAllConfigurations() }

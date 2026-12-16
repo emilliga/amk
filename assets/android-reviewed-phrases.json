@@ -1,0 +1,56 @@
+{
+  "phrases": [
+    {
+      "source": "es",
+      "input": "me encantas",
+      "definition": "Expressing strong affection",
+      "terms": {
+        "es": [
+          "me encantas"
+        ],
+        "en": [
+          "you enchant me",
+          "I adore you"
+        ]
+      }
+    },
+    {
+      "source": "hu",
+      "input": "kérek",
+      "definition": "First-person singular of kér: I ask for; used to make a polite request.",
+      "terms": {
+        "hu": [
+          "kérek"
+        ],
+        "en": [
+          "I'd like",
+          "I ask for"
+        ],
+        "es": [
+          "quisiera",
+          "pido"
+        ],
+        "de": [
+          "ich hätte gern",
+          "ich bitte um"
+        ],
+        "fr": [
+          "je voudrais",
+          "je demande"
+        ],
+        "it": [
+          "vorrei",
+          "chiedo"
+        ],
+        "pt": [
+          "gostaria de",
+          "peço"
+        ],
+        "tr": [
+          "istiyorum",
+          "rica ediyorum"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "description": "Sources of the Yucatec Maya and K'iche' pack candidates (scripts/build-wiktionary-pack.py --code yua / quc), checked by SHA-256 before use. Owner, 13 Dec 2026: \"Yucatec Maya\", \"let's also do K'iche\".",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "yua",
+      "file": "kaikki/en-yua.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Yucatec%20Maya/kaikki.org-dictionary-YucatecMaya.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 96852,
+      "sha256": "9b2023f5ef30fd189d8952af1a94dafbb77702773cd16bdb5b5895c46c3ce8ff",
+      "downloaded": "2026-12-14T13:00:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "quc",
+      "file": "kaikki/en-quc.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/K%27iche%27/kaikki.org-dictionary-Kiche.jsonl",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 44134,
+      "sha256": "73beab0ee93c4f4d99b5c56261c8998c70d0a5ce5ee9db8213e73197e5aa7a3f",
+      "downloaded": "2026-12-14T13:00:00Z",
+      "note": "served uncompressed; stored compressed with gzip -n"
+    },
+    {
+      "kind": "dictionary-ocr",
+      "language": "yua",
+      "file": "pioperez/pio-perez-1866-djvu.txt",
+      "url": "https://archive.org/download/diccionariodela00suasgoog/diccionariodela00suasgoog_djvu.txt",
+      "license": "Public domain (Juan Pío Pérez, Mérida 1866–1877; scan: Library of Congress via Google and the Internet Archive)",
+      "bytes": 1535884,
+      "sha256": "046703b0f4f4bd0af1aa9c0490500bc9e9fb655bebc61e5d5a1f698c8fcb6b97",
+      "downloaded": "2026-12-14T13:00:00Z",
+      "note": "Diccionario de la lengua maya, OCR text parsed by scripts/pio_perez.py"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "note": "the same file as in new-language-sources-nordic.json"
+    }
+  ]
+}

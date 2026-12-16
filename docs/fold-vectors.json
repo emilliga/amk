@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "fold_version": 3,
+  "doc": "docs/fold-rules.md",
+  "vectors": [
+    {
+      "input": "Straße",
+      "folded": "strasse",
+      "since": "v1"
+    },
+    {
+      "input": "Año",
+      "folded": "ano",
+      "since": "v1"
+    },
+    {
+      "input": "ÇOCUK",
+      "folded": "cocuk",
+      "since": "v1"
+    },
+    {
+      "input": "ılık",
+      "folded": "ilik",
+      "since": "v1"
+    },
+    {
+      "input": "İstanbul",
+      "folded": "istanbul",
+      "since": "v1"
+    },
+    {
+      "input": "Ēlā",
+      "folded": "ela",
+      "since": "v1"
+    },
+    {
+      "input": "l’été",
+      "folded": "l'ete",
+      "since": "v1"
+    },
+    {
+      "input": "ёлка",
+      "folded": "ёлка",
+      "since": "v1"
+    },
+    {
+      "input": "Йод",
+      "folded": "йод",
+      "since": "v1"
+    },
+    {
+      "input": "हिंदी",
+      "folded": "हिंदी",
+      "since": "v1"
+    },
+    {
+      "input": "Ślub",
+      "folded": "slub",
+      "since": "v1"
+    },
+    {
+      "input": "Ångström",
+      "folded": "angstrom",
+      "since": "v1"
+    },
+    {
+      "input": "Œuvre",
+      "folded": "œuvre",
+      "since": "v1"
+    },
+    {
+      "input": "Άνθρωπος",
+      "folded": "ανθρωποσ",
+      "since": "v2"
+    },
+    {
+      "input": "ΆΝΘΡΩΠΟΣ",
+      "folded": "ανθρωποσ",
+      "since": "v2"
+    },
+    {
+      "input": "οδός",
+      "folded": "οδοσ",
+      "since": "v2"
+    },
+    {
+      "input": "ΟΔΟΣ",
+      "folded": "οδοσ",
+      "since": "v2"
+    },
+    {
+      "input": "Ελλάδα",
+      "folded": "ελλαδα",
+      "since": "v2"
+    },
+    {
+      "input": "προϊόν",
+      "folded": "προιον",
+      "since": "v2"
+    },
+    {
+      "input": "ΐ",
+      "folded": "ι",
+      "since": "v2"
+    },
+    {
+      "input": "ᾅδης",
+      "folded": "αδησ",
+      "since": "v2"
+    },
+    {
+      "input": "ὥρα",
+      "folded": "ωρα",
+      "since": "v2"
+    },
+    {
+      "input": "λόγος",
+      "folded": "λογοσ",
+      "since": "v2"
+    },
+    {
+      "input": "σοφός",
+      "folded": "σοφοσ",
+      "since": "v2"
+    },
+    {
+      "input": "φως",
+      "folded": "φωσ",
+      "since": "v2"
+    },
+    {
+      "input": "μῆνις",
+      "folded": "μηνισ",
+      "since": "v2"
+    },
+    {
+      "input": "π",
+      "folded": "π",
+      "since": "v2"
+    },
+    {
+      "input": "iūstitia",
+      "folded": "iustitia",
+      "since": "latin"
+    },
+    {
+      "input": "Rōma",
+      "folded": "roma",
+      "since": "latin"
+    },
+    {
+      "input": "justitia",
+      "folded": "justitia",
+      "since": "latin"
+    },
+    {
+      "input": "vīvus",
+      "folded": "vivus",
+      "since": "latin"
+    },
+    {
+      "input": "كِتَابٌ",
+      "folded": "كتاب",
+      "since": "v3"
+    },
+    {
+      "input": "أحمد",
+      "folded": "احمد",
+      "since": "v3"
+    },
+    {
+      "input": "إسلام",
+      "folded": "اسلام",
+      "since": "v3"
+    },
+    {
+      "input": "آمن",
+      "folded": "امن",
+      "since": "v3"
+    },
+    {
+      "input": "مسؤول",
+      "folded": "مسوول",
+      "since": "v3"
+    },
+    {
+      "input": "سائل",
+      "folded": "سايل",
+      "since": "v3"
+    },
+    {
+      "input": "مدرسة",
+      "folded": "مدرسه",
+      "since": "v3"
+    },
+    {
+      "input": "على",
+      "folded": "علي",
+      "since": "v3"
+    },
+    {
+      "input": "كتـــاب",
+      "folded": "كتاب",
+      "since": "v3"
+    },
+    {
+      "input": "ٱلْعَرَبِيَّة",
+      "folded": "العربيه",
+      "since": "v3"
+    },
+    {
+      "input": "شُكْرًا",
+      "folded": "شكرا",
+      "since": "v3"
+    }
+  ],
+  "kana_search": [
+    {
+      "input": "かんじ",
+      "search": "かんじ",
+      "since": "v8"
+    },
+    {
+      "input": "カンジ",
+      "search": "かんじ",
+      "since": "v8"
+    },
+    {
+      "input": "ｶﾝｼﾞ",
+      "search": "かんじ",
+      "since": "v8"
+    },
+    {
+      "input": "コーヒー",
+      "search": "こーひー",
+      "since": "v8"
+    },
+    {
+      "input": "ガッコウ",
+      "search": "がっこう",
+      "since": "v8"
+    },
+    {
+      "input": "ヴァイオリン",
+      "search": "ゔぁいおりん",
+      "since": "v8"
+    },
+    {
+      "input": "ッ",
+      "search": "っ",
+      "since": "v8"
+    },
+    {
+      "input": "ヽ",
+      "search": "ゝ",
+      "since": "v8"
+    },
+    {
+      "input": "ヾ",
+      "search": "ゞ",
+      "since": "v8"
+    },
+    {
+      "input": "ヷ",
+      "search": "ヷ",
+      "since": "v8"
+    },
+    {
+      "input": "きょう",
+      "search": "きょう",
+      "since": "v8"
+    },
+    {
+      "input": "キョウ",
+      "search": "きょう",
+      "since": "v8"
+    }
+  ],
+  "kana_search_doc": "docs/fold-rules.md#kana-reading-search-language-packs-v8"
+}

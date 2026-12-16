@@ -1,0 +1,73 @@
+{
+  "etymology": {
+    "schema": 1,
+    "url": "https://github.com/emilliga/amk-language-packs/releases/download/android-details-v1/etymology.sqlite.gz",
+    "database_bytes": 35987456,
+    "database_sha256": "fa34c65b5c466f55f328f2af65de09505d135a3723eeec74b7b3d7e9f3dccff8",
+    "compressed_bytes": 9562293,
+    "compressed_sha256": "eba3d3df55d090a47f44d734585157b42b6773f05db0416700a834564c8a715c",
+    "counts": {
+      "de": 8560,
+      "en": 21835,
+      "es": 8058,
+      "fr": 8070,
+      "hu": 5655,
+      "it": 7042,
+      "pt": 8139,
+      "tr": 4898
+    },
+    "fallback_url": "https://api.github.com/repos/emilliga/amk-language-packs/releases/assets/732330298"
+  },
+  "meanings": {
+    "schema": 1,
+    "url": "https://github.com/emilliga/amk-language-packs/releases/download/android-details-v1/meanings.sqlite.gz",
+    "database_bytes": 11997184,
+    "database_sha256": "aeabd7bad3b9e7929c51ab4d0bc8830b0c58e02215549aa2fa3a71f3726e56c8",
+    "compressed_bytes": 4925824,
+    "compressed_sha256": "8dca27c549e79dafda9bb0218939ac0e35ce21be9f19c111b522cde323defcad",
+    "counts": {
+      "de": 43210,
+      "en": 44957,
+      "es": 33748,
+      "fr": 36088,
+      "hu": 18694,
+      "it": 29546,
+      "pt": 31228,
+      "tr": 13813
+    },
+    "fallback_url": "https://api.github.com/repos/emilliga/amk-language-packs/releases/assets/732330370"
+  },
+  "synonyms": {
+    "schema": 1,
+    "ranked": true,
+    "url": "https://github.com/emilliga/amk-language-packs/releases/download/android-details-v2/synonyms.sqlite.gz",
+    "database_bytes": 67887104,
+    "database_sha256": "b2e4ee3e98f68c1bd0f7bd1ac03eca711738e5ecb2b82921cdcfdaa0633dcd98",
+    "compressed_bytes": 23715874,
+    "compressed_sha256": "5b6eaf403fa6885da4e3980a224be7d784fd02fdf65952a6c6e48aa98ea82d76",
+    "counts": {
+      "ar": 41706,
+      "ca": 85842,
+      "da": 3832,
+      "de": 462413,
+      "el": 12391,
+      "en": 165401,
+      "es": 166870,
+      "fr": 87200,
+      "hu": 21502,
+      "id": 121105,
+      "is": 44876,
+      "it": 121067,
+      "ja": 464863,
+      "nb": 2895,
+      "nl": 118393,
+      "pl": 46529,
+      "pt": 63028,
+      "sv": 218,
+      "th": 54229,
+      "tr": 11754,
+      "zh-Hans": 125844
+    },
+    "fallback_url": "https://api.github.com/repos/emilliga/amk-language-packs/releases/assets/890399376"
+  }
+}

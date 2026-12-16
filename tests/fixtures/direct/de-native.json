@@ -1,0 +1,1337 @@
+[
+ {
+  "word": "Haus",
+  "lang_code": "de",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "zu einem bestimmten Zweck erbautes Gebäude"
+    ]
+   },
+   {
+    "glosses": [
+     "zum Wohnen dienendes und genutztes Gebäude"
+    ]
+   },
+   {
+    "glosses": [
+     "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines unter [2] beschriebenen Gebäudes, in dem sich eine oder mehrere Personen ständig aufhalten können, leben"
+    ]
+   },
+   {
+    "glosses": [
+     "Gesamtheit der Bewohner in dem unter [2] beschriebenen Gebäude"
+    ],
+    "tags": [
+     "colloquial"
+    ]
+   },
+   {
+    "glosses": [
+     "Gesamtheit der Personen, die sich in einem bestimmten Amt, in einer bestimmten Stellung oder Tätigkeit in einem unter [1] beschriebenen Gebäude aufhalten oder dort einer Beschäftigung nachgehen"
+    ]
+   },
+   {
+    "glosses": [
+     "gesetzgebende Körperschaft der Volksvertretung"
+    ]
+   },
+   {
+    "glosses": [
+     "im selben unter [2] beschriebenen Gebäude/im selben unter [3] beschriebenen Bereich lebende Gemeinschaft aus einem Elternpaar oder einem Elternteil samt mindestens einem Kind"
+    ],
+    "tags": [
+     "literary"
+    ]
+   },
+   {
+    "glosses": [
+     "Hauswesen der unter [7] beschriebenen Gemeinschaft"
+    ]
+   },
+   {
+    "glosses": [
+     "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht"
+    ]
+   },
+   {
+    "glosses": [
+     "Mensch, Person"
+    ],
+    "tags": [
+     "colloquial",
+     "humorous"
+    ]
+   },
+   {
+    "glosses": [
+     "bestimmte Tiere (vor allem Weichtiere wie Gastropoden) umgebende feste, panzerartige, schützende Umhüllung"
+    ],
+    "tags": [
+     "colloquial",
+     "jargon",
+     "outdated"
+    ]
+   },
+   {
+    "glosses": [
+     "Tierkreiszeichen in seiner Zuordnung zu einem Planeten"
+    ],
+    "tags": [
+     "jargon"
+    ],
+    "raw_tags": [
+     "Astrologie"
+    ]
+   },
+   {
+    "glosses": [
+     "einer der zwölf Abschnitte, in die der Tierkreis eingeteilt ist"
+    ],
+    "tags": [
+     "jargon"
+    ],
+    "raw_tags": [
+     "Astrologie"
+    ]
+   },
+   {
+    "glosses": [
+     "mittlerer Teil eines Hammerkopfes"
+    ],
+    "tags": [
+     "jargon"
+    ],
+    "raw_tags": [
+     "Handwerk"
+    ]
+   },
+   {
+    "glosses": [
+     "die drei konzentrischen Kreise, in denen Punkte erzielt werden können, die vom Kreis mit dem Radius von 6′ umschlossene Fläche"
+    ],
+    "tags": [
+     "jargon"
+    ],
+    "raw_tags": [
+     "Curling"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "beyt",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "1",
+    "raw_tags": [
+     "veraltet,",
+     "sonst in religiösen Zusammenhängen"
+    ]
+   },
+   {
+    "sense": "zu einem bestimmten Zweck erbautes Gebäude",
+    "word": "ház",
+    "lang_code": "hu",
+    "lang": "Ungarisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "2",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "2",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "2",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "2",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "zum Wohnen dienendes und genutztes Gebäude",
+    "word": "beyt",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "2",
+    "raw_tags": [
+     "veraltet,",
+     "sonst in religiösen Zusammenhängen"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "home",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "3",
+    "raw_tags": [
+     "besonders Schottland"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "3",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "3",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "3",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "3",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "aus mehreren Räumen bestehender, abgetrennter Bereich innerhalb eines Wohngebäudes",
+    "word": "beyt",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "3",
+    "raw_tags": [
+     "veraltet,",
+     "sonst in religiösen Zusammenhängen"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "4",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "casamento",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "4",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "4",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "4",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Bewohner in einem Wohngebäude",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "5",
+    "raw_tags": [
+     "Großbritannien"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "5",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "5",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "5",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "5",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Gesamtheit der Personen, die sich in einem Bauwerk aus beruflichen Gründen aufhalten",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "5"
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "6"
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "chambre",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "6",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "camera",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "6",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "câmara",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "6",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "cámara",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "6",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gesetzgebende Körperschaft der Volksvertretung",
+    "word": "meclis",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "6"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "family",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "7"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "household",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "7"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "7",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "7",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "7",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "7",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "7"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "menaj",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "7"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "aile",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "7"
+   },
+   {
+    "sense": "gehoben: im selben Wohngebäude oder in dessen Räumlichkeiten lebende Familie",
+    "word": "ehl",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "7",
+    "raw_tags": [
+     "veraltet,",
+     "sonst in religiösen Zusammenhängen"
+    ]
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "household",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "8"
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "8",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "8",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "8",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "menaj",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "8"
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "ev idaresi",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "8"
+   },
+   {
+    "sense": "Hauswesen der unter [7] beschriebenen Gemeinschaft",
+    "word": "hane",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "8"
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "9"
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "9",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "9",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "9",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "9",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "aile",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "9"
+   },
+   {
+    "sense": "eine Reihe von adligen (angesehenen) Persönlichkeiten, Herrschern hervorgebrachtes Geschlecht",
+    "word": "ehl",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "9",
+    "raw_tags": [
+     "veraltet,",
+     "sonst in religiösen Zusammenhängen"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "bod",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "10",
+    "raw_tags": [
+     "Großbritannien"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "cookie",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "10",
+    "raw_tags": [
+     "Nordamerika (Kanada",
+     "USA)"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "critter",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "10"
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "slugger",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "10"
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "type",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "10",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "zig ( zigue ); gars",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "10",
+    "raw_tags": [
+     "auch"
+    ],
+    "tags": [
+     "masculine",
+     "Canada"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "tipo",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "10",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "umgangssprachlich, scherzhaft: Mensch, Person",
+    "word": "adam",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "10"
+   },
+   {
+    "sense": "Zoologie:bestimmte Tiere umgebende feste, panzerartige, schützende Umhüllung",
+    "word": "shell",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "11"
+   },
+   {
+    "sense": "Zoologie:bestimmte Tiere umgebende feste, panzerartige, schützende Umhüllung",
+    "word": "coquille",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "11",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Zoologie:bestimmte Tiere umgebende feste, panzerartige, schützende Umhüllung",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "11",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Zoologie:bestimmte Tiere umgebende feste, panzerartige, schützende Umhüllung",
+    "word": "kabuk",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "11"
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: Tierkreiszeichen in seiner Zuordnung zu einem Planeten",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "12"
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: Tierkreiszeichen in seiner Zuordnung zu einem Planeten",
+    "word": "domicile",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "12",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: Tierkreiszeichen in seiner Zuordnung zu einem Planeten",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "12",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: Tierkreiszeichen in seiner Zuordnung zu einem Planeten",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "12",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: Tierkreiszeichen in seiner Zuordnung zu einem Planeten",
+    "word": "burç",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "12"
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: einer der zwölf Abschnitte, in die der Tierkreis eingeteilt ist",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "13"
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: einer der zwölf Abschnitte, in die der Tierkreis eingeteilt ist",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "13",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: einer der zwölf Abschnitte, in die der Tierkreis eingeteilt ist",
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "13",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Astrologie, fachsprachlich: einer der zwölf Abschnitte, in die der Tierkreis eingeteilt ist",
+    "word": "casa",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "13",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Curling: die drei konzentrischen Kreise, in denen Punkte erzielt werden können",
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "15"
+   },
+   {
+    "sense": "Curling: die drei konzentrischen Kreise, in denen Punkte erzielt werden können",
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "15",
+    "tags": [
+     "feminine"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "laufen",
+  "lang_code": "de",
+  "pos": "verb",
+  "senses": [
+   {
+    "glosses": [
+     "sich auf den Beinen oder Gliedmaßen fortbewegen; regional verschieden hat dieses Verb die Grundbedeutung „schnell gehen“ oder mit „mäßiger Geschwindigkeit gehen“, aber es wird überregional für mäßiges (bzw. langsames) Gehen in dem Ausdruck „das Kind läuft schon“ benutzt und wird in entsprechendem Kontext auch in solchen Regionen als mäßiges Gehen verstanden, wo üblicherweise „gehen“ statt „laufen“ benutzt wird (z.B. „nach Hause laufen“, süddeutsch und österreichisch „nach Hause gehen“)"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein",
+     "von Lebewesen allgemein"
+    ]
+   },
+   {
+    "glosses": [
+     "sich fortbewegen, fließend irgendwohin bewegen"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein",
+     "von Flüssigkeiten"
+    ]
+   },
+   {
+    "glosses": [
+     "funktionstüchtig oder angeschaltet sein"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein",
+     "von technischen Einrichtungen"
+    ]
+   },
+   {
+    "glosses": [
+     "einen Gefangenen freigeben, freilassen"
+    ],
+    "tags": [
+     "colloquial"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein",
+     "jemanden laufen lassen"
+    ]
+   },
+   {
+    "glosses": [
+     "dargeboten oder ausgestrahlt werden"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein",
+     "von Vorführungen, Filmen, Fernsehen"
+    ]
+   },
+   {
+    "glosses": [
+     "sich auf eine bestimmte Art und Weise ereignen, geschehen oder entwickeln"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "in eine bestimmte Richtung verlaufen, sich erstrecken"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "Geltung oder Wirkung haben; über einen bestimmten Zeitraum andauern"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "sich mit einem Sportgerät fortbewegen, das an den Füßen befestigt ist (zum Beispiel Rollschuh, Ski und so weiter)"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "in Zusammenhang mit einem sportlichen Wettkampf laufen (im Sinne von [1])"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "(als Besitzer) in einer Liste, Kartei oder Ähnlichem eingetragen, registriert sein"
+    ],
+    "raw_tags": [
+     "Hilfsverb sein"
+    ]
+   },
+   {
+    "glosses": [
+     "durch Laufen (im Sinne von [1]) einen bestimmten Zustand beziehungsweise ein Befinden herbeiführen"
+    ],
+    "tags": [
+     "auxiliary",
+     "reflexive"
+    ],
+    "raw_tags": [
+     "Hilfsverb haben"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "run",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "courir",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "correre",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "correr",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "correr",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "sich auf den Beinen oder Gliedmaßen fortbewegen",
+    "word": "koşmak",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "walk",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "marcher",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "camminare",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "andar",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "caminhar",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "andar",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von Flüssigkeiten: sich fortbewegen, fließend irgendwohin bewegen",
+    "word": "yürümek",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "von technischen Einrichtungen: funktionstüchtig oder angeschaltet sein",
+    "word": "couler",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "von technischen Einrichtungen: funktionstüchtig oder angeschaltet sein",
+    "word": "funcionar",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "von technischen Einrichtungen: funktionstüchtig oder angeschaltet sein",
+    "word": "marchar",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "jemanden laufen lassen, umgangssprachlich: einen Gefangenen freigeben, freilassen",
+    "word": "marcher",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "jemanden laufen lassen, umgangssprachlich: einen Gefangenen freigeben, freilassen",
+    "word": "tourner",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "jemanden laufen lassen, umgangssprachlich: einen Gefangenen freigeben, freilassen",
+    "word": "soltar",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "jemanden laufen lassen, umgangssprachlich: einen Gefangenen freigeben, freilassen",
+    "word": "dejar en libertad",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "4"
+   },
+   {
+    "sense": "von Vorführungen, Filmen, Fernsehen: dargeboten oder ausgestrahlt werden",
+    "word": "filer",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "5"
+   },
+   {
+    "sense": "von Vorführungen, Filmen, Fernsehen: dargeboten oder ausgestrahlt werden",
+    "word": "passar",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "5"
+   }
+  ]
+ },
+ {
+  "word": "Affe",
+  "lang_code": "de",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten"
+    ]
+   },
+   {
+    "glosses": [
+     "eitler, affektierter Mensch"
+    ],
+    "tags": [
+     "derogatory"
+    ]
+   },
+   {
+    "glosses": [
+     "roher, primitiver, ungeschlachter Mann"
+    ],
+    "tags": [
+     "derogatory"
+    ]
+   },
+   {
+    "glosses": [
+     "ein junges Murmeltier"
+    ],
+    "raw_tags": [
+     "Jägersprache"
+    ]
+   },
+   {
+    "glosses": [
+     "Felltornister"
+    ],
+    "raw_tags": [
+     "Militärjargon"
+    ]
+   },
+   {
+    "glosses": [
+     "ein durch Alkohol verursachter Rauschzustand"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "monkey",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "ape (Menschenaffe)",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "singe",
+    "lang_code": "fr",
+    "lang": "Französisch",
+    "sense_index": "1",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "scimmia",
+    "lang_code": "it",
+    "lang": "Italienisch",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "macaco",
+    "lang_code": "pt",
+    "lang": "Portugiesisch",
+    "sense_index": "1",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "mono",
+    "lang_code": "es",
+    "lang": "Spanisch",
+    "sense_index": "1",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "maymun",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "Zoologie: Säugetier aus der Unterordnung Anthropoidea in der Ordnung der Primaten",
+    "word": "majom",
+    "lang_code": "hu",
+    "lang": "Ungarisch",
+    "sense_index": "1"
+   },
+   {
+    "sense": "abwertend: eitler, affektierter Mensch",
+    "word": "maymun",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "2"
+   },
+   {
+    "sense": "abwertend: roher, primitiver, ungeschlachter Mann",
+    "word": "ape (Menschenaffe), apeman",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "abwertend: roher, primitiver, ungeschlachter Mann",
+    "word": "chimp (Schimpanse)",
+    "lang_code": "en",
+    "lang": "Englisch",
+    "sense_index": "3"
+   },
+   {
+    "sense": "abwertend: roher, primitiver, ungeschlachter Mann",
+    "word": "maymun",
+    "lang_code": "tr",
+    "lang": "Türkisch",
+    "sense_index": "3"
+   }
+  ]
+ }
+]

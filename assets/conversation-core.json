@@ -1,0 +1,789 @@
+{
+  "schema_version": 1,
+  "scope": "Nine source-checked conversational sense defaults. This is not a fully reviewed core vocabulary.",
+  "reviewedPhrases": [
+    {
+      "source": "es",
+      "terms": {
+        "es": "Me encanta la vida contigo",
+        "en": "I love life with you",
+        "de": "Ich liebe das Leben mit dir",
+        "fr": "J’aime la vie avec toi",
+        "it": "Amo la vita con te",
+        "pt": "Adoro a vida contigo",
+        "hu": "Szeretem veled az életet",
+        "tr": "Seninle hayatı seviyorum"
+      }
+    }
+  ],
+  "iosSenses": [
+    {
+      "id": "amk-contigo",
+      "concept": "with you",
+      "definition": "In the company of the person being addressed.",
+      "terms": {
+        "es": ["contigo"],
+        "en": ["with you"],
+        "de": ["mit dir"],
+        "fr": ["avec toi"],
+        "it": ["con te"],
+        "pt": ["contigo"],
+        "hu": ["veled"],
+        "tr": ["seninle"]
+      }
+    }
+  ],
+  "senses": [
+    {
+      "id": "61fc619daa57951100fc8958",
+      "concept": "hello",
+      "title": "Greeting",
+      "example": "Hello!",
+      "pos": "intj",
+      "terms": {
+        "en": [
+          "hello"
+        ],
+        "es": [
+          "hola",
+          "holi",
+          "holis"
+        ],
+        "de": [
+          "hallo",
+          "Tag",
+          "moin",
+          "servus",
+          "guten Tag",
+          "grüezi",
+          "pfiati",
+          "grias di",
+          "grüß Gott",
+          "hoi",
+          "sali",
+          "sälü",
+          "hello"
+        ],
+        "fr": [
+          "bonjour",
+          "salut",
+          "coucou"
+        ],
+        "it": [
+          "ciao",
+          "salve",
+          "saluti",
+          "buongiorno"
+        ],
+        "hu": [
+          "szia",
+          "heló",
+          "szervusz",
+          "üdvözlöm",
+          "szervusztok",
+          "jó napot",
+          "jó napot kívánok",
+          "helló",
+          "sziasztok"
+        ],
+        "pt": [
+          "olá",
+          "oi",
+          "e aí?"
+        ],
+        "tr": [
+          "merhaba",
+          "selam",
+          "esenlikler"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/hello"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/hello"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/hola"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/hallo"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/bonjour"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/ciao"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/szia"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/olá"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/merhaba"
+        ]
+      }
+    },
+    {
+      "id": "c48f4ba251b63a1d1d2328a3",
+      "concept": "goodbye",
+      "title": "Saying goodbye",
+      "example": "Goodbye! See you tomorrow.",
+      "pos": "intj",
+      "terms": {
+        "en": [
+          "goodbye"
+        ],
+        "es": [
+          "adiós",
+          "gudbay",
+          "nos vemos",
+          "hasta luego",
+          "hasta pronto",
+          "hasta siempre",
+          "hasta la vista"
+        ],
+        "de": [
+          "tschüss",
+          "lebe wohl",
+          "auf Wiederhören",
+          "auf Wiedersehen",
+          "auf Wiederschauen",
+          "tschau (ciao)"
+        ],
+        "fr": [
+          "au revoir",
+          "adieu",
+          "bon vent",
+          "salut"
+        ],
+        "it": [
+          "arrivederci",
+          "ciao",
+          "addio",
+          "arrivederla"
+        ],
+        "hu": [
+          "viszlát",
+          "viszontlátásra"
+        ],
+        "pt": [
+          "tchau",
+          "adeus",
+          "até-logo",
+          "passe-bem",
+          "até mais ver"
+        ],
+        "tr": [
+          "görüşürüz",
+          "güle güle",
+          "hoşça kal",
+          "Allah'a ısmarladık",
+          "baybay"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/goodbye"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/goodbye"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/adiós"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/tschüss"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/au_revoir",
+          "https://dictionary.cambridge.org/us/dictionary/french-english/au-revoir"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/arrivederci"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/viszlát"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/tchau"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/görüşürüz"
+        ]
+      }
+    },
+    {
+      "id": "82a308b0d9429fff713b51b5",
+      "concept": "where",
+      "title": "Asking about a location",
+      "example": "Where is the station?",
+      "pos": "adv",
+      "terms": {
+        "en": [
+          "where"
+        ],
+        "es": [
+          "dónde"
+        ],
+        "de": [
+          "wo"
+        ],
+        "fr": [
+          "où"
+        ],
+        "it": [
+          "dove"
+        ],
+        "hu": [
+          "hol"
+        ],
+        "pt": [
+          "onde"
+        ],
+        "tr": [
+          "nerede",
+          "hani"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/where"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/where"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/dónde"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/wo"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/où"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/dove"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/hol"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/onde"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/nerede"
+        ]
+      }
+    },
+    {
+      "id": "a94c9c8eaec9fb0e462925bc",
+      "concept": "quite",
+      "title": "Quite / fairly",
+      "example": "It is quite good.",
+      "pos": "adv",
+      "terms": {
+        "en": [
+          "quite"
+        ],
+        "es": [
+          "bastante"
+        ],
+        "de": [
+          "ziemlich",
+          "halbwegs",
+          "einigermaßen",
+          "recht"
+        ],
+        "fr": [
+          "assez"
+        ],
+        "it": [
+          "piuttosto"
+        ],
+        "hu": [
+          "elég",
+          "eléggé",
+          "aránylag",
+          "viszonylag",
+          "meglehetősen"
+        ],
+        "pt": [
+          "bem",
+          "bastante",
+          "razoavelmente"
+        ],
+        "tr": [
+          "oldukça"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/quite"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/quite"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/bastante"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/ziemlich"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/assez"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/piuttosto"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/elég"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/bem"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/oldukça"
+        ]
+      }
+    },
+    {
+      "id": "febab42d5835135bb1a1774d",
+      "concept": "enough",
+      "title": "Enough / sufficiently",
+      "example": "I have enough.",
+      "pos": "adv",
+      "terms": {
+        "en": [
+          "enough"
+        ],
+        "es": [
+          "bastante",
+          "bastantemente"
+        ],
+        "de": [
+          "genug"
+        ],
+        "fr": [
+          "assez",
+          "suffisamment"
+        ],
+        "it": [
+          "abbastanza",
+          "assai"
+        ],
+        "hu": [
+          "elég",
+          "eleget",
+          "eléggé",
+          "kellően"
+        ],
+        "pt": [
+          "bastante",
+          "suficientemente"
+        ],
+        "tr": [
+          "yeterince",
+          "yeteri kadar",
+          "yeter derecede"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/enough"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/enough"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/bastante"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/genug"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/assez"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/abbastanza",
+          "https://dictionary.cambridge.org/it/dizionario/inglese-italiano/enough"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/elég"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/bastante"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/yeterince"
+        ]
+      }
+    },
+    {
+      "id": "e1ccd5683adc60f9f87885db",
+      "concept": "thank you",
+      "title": "Thanking someone",
+      "example": "Thank you for your help.",
+      "pos": "intj",
+      "terms": {
+        "en": [
+          "thank you"
+        ],
+        "es": [
+          "gracias",
+          "muchas gracias"
+        ],
+        "de": [
+          "danke",
+          "danke sehr",
+          "danke schön",
+          "vielen Dank",
+          "ich sage Dank",
+          "ich danke sehr",
+          "ich danke schön",
+          "habe vielen Dank",
+          "haben Sie vielen Dank",
+          "tank",
+          "merci",
+          "dankche",
+          "danksche",
+          "fergälts Got",
+          "vrattrus Got",
+          "wol vergelzgott"
+        ],
+        "fr": [
+          "merci",
+          "merci bien",
+          "je vous remercie"
+        ],
+        "it": [
+          "grazie"
+        ],
+        "hu": [
+          "köszönöm",
+          "köszönjük"
+        ],
+        "pt": [
+          "obrigada",
+          "obrigado",
+          "valeu"
+        ],
+        "tr": [
+          "teşekkürler",
+          "mersi",
+          "sağ olun",
+          "teşekkür ederim",
+          "sağ ol"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/thank_you"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review. Portuguese obrigado/obrigada depends on the speaker; both remain alternatives.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/thank_you"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/gracias"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/danke"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/merci"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/grazie"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/köszönöm"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/obrigada"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/teşekkürler"
+        ]
+      }
+    },
+    {
+      "id": "7c921be060ab4c04beb4ed63",
+      "concept": "see you later",
+      "title": "See you later",
+      "example": "See you later!",
+      "pos": "phrase",
+      "terms": {
+        "en": [
+          "see you later"
+        ],
+        "es": [
+          "nos vemos",
+          "hasta luego",
+          "nos veremos",
+          "hasta la próxima",
+          "nos vemos pronto",
+          "nos estamos viendo"
+        ],
+        "de": [
+          "tschüss",
+          "bis später",
+          "man sieht sich",
+          "auf Wiedersehen"
+        ],
+        "fr": [
+          "à plus tard",
+          "au revoir",
+          "à bientôt",
+          "à la prochaine",
+          "à tout à l'heure"
+        ],
+        "it": [
+          "a dopo",
+          "si rivede",
+          "a più tardi"
+        ],
+        "hu": [
+          "viszlát"
+        ],
+        "pt": [
+          "até logo",
+          "até mais",
+          "até mais ver",
+          "te vejo mais tarde",
+          "falou"
+        ],
+        "tr": [
+          "görüşürüz",
+          "görüşmek üzere"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/see_you_later"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/see_you_later"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/nos_vemos"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/tschüss"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/à_plus_tard"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/a_dopo"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/viszlát"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/até_logo"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/görüşürüz"
+        ]
+      }
+    },
+    {
+      "id": "8ea5212aeec57ede7b1adf58",
+      "concept": "you're welcome",
+      "title": "Replying to thanks",
+      "example": "You’re welcome!",
+      "pos": "phrase",
+      "terms": {
+        "en": [
+          "you're welcome"
+        ],
+        "es": [
+          "de nada",
+          "con gusto",
+          "no hay de qué",
+          "no hay por qué",
+          "con mucho gusto"
+        ],
+        "de": [
+          "bitte",
+          "keine Ursache",
+          "gern geschehen",
+          "nichts zu danken"
+        ],
+        "fr": [
+          "de rien",
+          "bienvenue",
+          "pas de quoi",
+          "avec plaisir",
+          "je vous en prie",
+          "s'il vous plaît",
+          "à votre service",
+          "il n'y a pas de quoi",
+          "t'inquiète",
+          "je t'en prie",
+          "à ton service"
+        ],
+        "it": [
+          "prego",
+          "di nulla",
+          "di niente",
+          "è un piacere",
+          "non c'è di che"
+        ],
+        "hu": [
+          "szívesen",
+          "nincs mit",
+          "nagyon szívesen"
+        ],
+        "pt": [
+          "de nada",
+          "disponha",
+          "por nada",
+          "não há de quê"
+        ],
+        "tr": [
+          "rica ederim",
+          "seve seve",
+          "önemli değil",
+          "bir şey değil",
+          "ben teşekkür ederim"
+        ]
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/you're_welcome"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/you're_welcome"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/de_nada"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/bitte"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/de_rien"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/prego"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/szívesen"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/de_nada"
+        ],
+        "tr": [
+          "https://en.wiktionary.org/wiki/rica_ederim"
+        ]
+      }
+    },
+    {
+      "id": "f48076b0050164def3ba51f4",
+      "concept": "how much",
+      "title": "Asking the price",
+      "example": "How much is it?",
+      "pos": "det",
+      "terms": {
+        "en": [
+          "how much"
+        ],
+        "es": [
+          "¿cuánto cuesta?"
+        ],
+        "de": [
+          "wieviel kostet das?"
+        ],
+        "fr": [
+          "c'est combien"
+        ],
+        "it": [
+          "quant'è",
+          "quanto costa?"
+        ],
+        "hu": [
+          "mennyibe kerül?",
+          "mennyit kér érte?"
+        ],
+        "pt": [
+          "quanto custa?"
+        ],
+        "tr": []
+      },
+      "status": "source_checked",
+      "native_speaker_approved": false,
+      "evidence": [
+        "https://en.wiktionary.org/wiki/how_much"
+      ],
+      "note": "Preferred everyday sense; alternatives and register still need fluent-speaker review.",
+      "evidence_by_language": {
+        "en": [
+          "https://en.wiktionary.org/wiki/how_much"
+        ],
+        "es": [
+          "https://en.wiktionary.org/wiki/¿cuánto_cuesta?"
+        ],
+        "de": [
+          "https://en.wiktionary.org/wiki/wieviel_kostet_das?"
+        ],
+        "fr": [
+          "https://en.wiktionary.org/wiki/c'est_combien"
+        ],
+        "it": [
+          "https://en.wiktionary.org/wiki/quant'è"
+        ],
+        "hu": [
+          "https://en.wiktionary.org/wiki/mennyibe_kerül?"
+        ],
+        "pt": [
+          "https://en.wiktionary.org/wiki/quanto_custa?"
+        ]
+      }
+    }
+  ],
+  "labels": {
+    "hola": [
+      "es"
+    ],
+    "gracias": [
+      "es"
+    ],
+    "amigo": [
+      "es",
+      "pt"
+    ]
+  },
+  "contextRequired": {
+    "en": [
+      "would"
+    ]
+  }
+}

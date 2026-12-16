@@ -1,0 +1,88 @@
+{
+  "description": "Sources of the Nahuatl pack candidate (scripts/build-wiktionary-pack.py --code nah), checked by SHA-256 before use. Owner, 13 Dec 2026: \"Classical Nahuatl, plus Siméon's 1885 dictionary OCR-parsed (public domain), plus a modern variety\".",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "nci",
+      "file": "kaikki/en-nci.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Classical%20Nahuatl/kaikki.org-dictionary-ClassicalNahuatl.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 905552,
+      "sha256": "9af5261b4040cd5856562ef69750a58f6e3f241b9bbd356ffef0035f21bdd8c4",
+      "downloaded": "2026-12-14T12:30:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "nhn",
+      "file": "kaikki/en-nhn.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Central%20Nahuatl/kaikki.org-dictionary-CentralNahuatl.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 175808,
+      "sha256": "c76ea38d3ba1db6ffa0d8f0dc3c5307c9ce93bf0276c5f15e16512c20fa2910b",
+      "downloaded": "2026-12-14T12:30:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "nhe",
+      "file": "kaikki/en-nhe.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Eastern%20Huasteca%20Nahuatl/kaikki.org-dictionary-EasternHuastecaNahuatl.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 53688,
+      "sha256": "6f75db76b56ef964c0c1823a5a1d59a496f0a468ca49473f1919c6ac39708ef6",
+      "downloaded": "2026-12-14T12:30:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "nch",
+      "file": "kaikki/en-nch.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Central%20Huasteca%20Nahuatl/kaikki.org-dictionary-CentralHuastecaNahuatl.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 66585,
+      "sha256": "0fecb9c1f33fccc78b5d08e97beed15dcea7119ece82b8aad093aa09f61a1f58",
+      "downloaded": "2026-12-14T12:30:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "nhg",
+      "file": "kaikki/en-nhg.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Tetelcingo%20Nahuatl/kaikki.org-dictionary-TetelcingoNahuatl.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 77343,
+      "sha256": "dae17ab3e716e1d2adcee134cb64b4de307d8ecc3909d9c42890fb7c3ffc6cb0",
+      "downloaded": "2026-12-14T12:30:00Z"
+    },
+    {
+      "kind": "wikipedia",
+      "language": "nah",
+      "file": "wikipedia/nahwiki-20261201-pages-articles.xml.bz2",
+      "url": "https://dumps.wikimedia.org/nahwiki/20261201/nahwiki-20261201-pages-articles.xml.bz2",
+      "license": "CC BY-SA 4.0 (Wikipedia)",
+      "bytes": 2915900,
+      "sha256": "ce55a5fb81223d53cc17231dfa4f1dee7b369bf3b9041b9b98429734d4b348a9",
+      "downloaded": "2026-12-14T12:30:00Z",
+      "note": "word ranks only: no subtitle frequency list exists for Nahuatl"
+    },
+    {
+      "kind": "dictionary-ocr",
+      "language": "nah",
+      "file": "simeon/simeon-1885-djvu.txt",
+      "url": "https://archive.org/download/dictionnairedela00sime/dictionnairedela00sime_djvu.txt",
+      "license": "Public domain (Rémi Siméon, Paris 1885; scan: Boston Public Library via the Internet Archive)",
+      "bytes": 3375937,
+      "sha256": "5318e976a5ad82417c17199c86cc925e90554a5a6763653e9a427be882678ebc",
+      "downloaded": "2026-12-14T12:30:00Z",
+      "note": "Dictionnaire de la langue nahuatl ou mexicaine, OCR text parsed by scripts/simeon.py"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "note": "the same file as in new-language-sources-nordic.json"
+    }
+  ]
+}

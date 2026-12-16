@@ -1,0 +1,418 @@
+[
+ {
+  "word": "casa",
+  "lang_code": "es",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Edificación destinada a vivienda."
+    ],
+    "raw_tags": [
+     "Vivienda"
+    ]
+   },
+   {
+    "glosses": [
+     "Domicilio."
+    ],
+    "raw_tags": [
+     "cuando «casa» se refiere al lugar en el que habitualmente habitan uno o más individuos",
+     "no se utiliza artículo ni posesivo",
+     "a menos que este sea necesario",
+     "después de la preposición",
+     "el posesivo es necesario para distinguir que la acción del sujeto se refiere a la casa de este y no a la de quien enuncia la oración: «juanito se enojó y se fue a su casa»"
+    ]
+   },
+   {
+    "glosses": [
+     "Piso, departamento o local que, aunque no constituya una edificación entera, tiene las dependencias mínimas para que lo habite una familia, un grupo de personas o una persona sola."
+    ]
+   },
+   {
+    "glosses": [
+     "Cualquier tipo de alojamiento, sea obra de albañilería, choza o cabaña, que se destina a ese fin."
+    ]
+   },
+   {
+    "glosses": [
+     "Descendencia o linaje que tiene un mismo apellido, y viene del mismo origen."
+    ]
+   },
+   {
+    "glosses": [
+     "Conjunto de hijos y domésticos que componen una familia."
+    ]
+   },
+   {
+    "glosses": [
+     "Establecimiento comercial o cualquiera de sus sucursales."
+    ]
+   },
+   {
+    "glosses": [
+     "Cada una de las 12 divisiones de la esfera celeste tomando como base la línea del horizonte, y que representan un aspecto de un signo zodiacal."
+    ]
+   },
+   {
+    "glosses": [
+     "Estados y rentas de un señor."
+    ]
+   },
+   {
+    "glosses": [
+     "En el juego del ajedrez, en el de las damas y en otros, cada uno de los cuadros en que está dividido el tablero."
+    ]
+   },
+   {
+    "glosses": [
+     "En el juego de tablas reales, cada uno de los semicírculos cortados en la misma madera a los dos lados del tablero, en donde se van colocando las piezas para ocupar las casas según la suerte de los dados."
+    ]
+   },
+   {
+    "glosses": [
+     "espacio dividido por una raya a la cabecera de la mesa, desde el cual juega el que tiene bola en mano."
+    ]
+   },
+   {
+    "glosses": [
+     "Lugar, casería."
+    ]
+   },
+   {
+    "glosses": [
+     "Símbolo de hospitalidad, en heráldica, pintada de frente o de perfil."
+    ]
+   },
+   {
+    "glosses": [
+     "Convento."
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "word": "Haus",
+    "lang_code": "de",
+    "lang": "Alemán",
+    "sense_index": "1",
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "word": "Wohnung",
+    "lang_code": "de",
+    "lang": "Alemán",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "maison",
+    "lang_code": "fr",
+    "lang": "Francés",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "ház",
+    "lang_code": "hu",
+    "lang": "Húngaro",
+    "sense_index": "1"
+   },
+   {
+    "word": "home",
+    "lang_code": "en",
+    "lang": "Inglés",
+    "sense_index": "1"
+   },
+   {
+    "word": "house",
+    "lang_code": "en",
+    "lang": "Inglés",
+    "sense_index": "1"
+   },
+   {
+    "word": "casa",
+    "lang_code": "it",
+    "lang": "Italiano",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "casa",
+    "lang_code": "pt",
+    "lang": "Portugués",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "ev",
+    "lang_code": "tr",
+    "lang": "Turco"
+   }
+  ]
+ },
+ {
+  "word": "mono",
+  "lang_code": "es",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Grupo heterogéneo de mamíferos del orden de los primates que se caracteriza por poseer cola, en oposición a los grandes simios."
+    ]
+   },
+   {
+    "glosses": [
+     "Por extensión, todos los mamíferos del orden de los primates a excepción de los humanos."
+    ]
+   },
+   {
+    "glosses": [
+     "Persona de aspecto físico desagradable o poco agraciado."
+    ],
+    "tags": [
+     "Venezuela",
+     "colloquial",
+     "derogatory",
+     "figurative"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "word": "Affe",
+    "lang_code": "de",
+    "lang": "Alemán",
+    "sense_index": "1,2",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "word": "singe",
+    "lang_code": "fr",
+    "lang": "Francés",
+    "sense_index": "1,2",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "word": "guenon",
+    "lang_code": "fr",
+    "lang": "Francés",
+    "sense_index": "1",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "mignon",
+    "lang_code": "fr",
+    "lang": "Francés",
+    "sense_index": "11"
+   },
+   {
+    "word": "majom",
+    "lang_code": "hu",
+    "lang": "Húngaro",
+    "sense_index": "1,2"
+   },
+   {
+    "word": "monkey",
+    "lang_code": "en",
+    "lang": "Inglés",
+    "sense_index": "1,2"
+   },
+   {
+    "word": "pretty",
+    "lang_code": "en",
+    "lang": "Inglés",
+    "sense_index": "11"
+   },
+   {
+    "word": "scimmia",
+    "lang_code": "it",
+    "lang": "Italiano",
+    "sense_index": "1,2",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "word": "carino",
+    "lang_code": "it",
+    "lang": "Italiano",
+    "sense_index": "11"
+   }
+  ]
+ },
+ {
+  "word": "negro",
+  "lang_code": "es",
+  "pos": "adj",
+  "senses": [
+   {
+    "glosses": [
+     "De color extremadamente oscuro, propio de los cuerpos que no reflejan nada de luz o de la oscuridad más absoluta."
+    ],
+    "tags": [
+     "masculine",
+     "noun"
+    ],
+    "raw_tags": [
+     "Colores"
+    ]
+   },
+   {
+    "glosses": [
+     "Dicho de un ser humano, perteneciente total o parcialmente por su ascendencia a los pueblos que habitaban la mayor parte del continente africano, cuya piel tiene una alta concentración de melanina y un color que va del pardo claro al castaño muy oscuro. Por analogía con su coloración, se aplica también a algunas poblaciones nativas de Australia y del sudeste asiático."
+    ],
+    "tags": [
+     "noun"
+    ]
+   },
+   {
+    "glosses": [
+     "Propio de la población negra de un país o de las culturas africanas."
+    ]
+   },
+   {
+    "glosses": [
+     "Dicho de la piel o de una persona, más oscura que lo habitual entre los caucásicos."
+    ]
+   },
+   {
+    "glosses": [
+     "Que ha perdido su color normal, que es oscuro o ha ennegrecido."
+    ]
+   },
+   {
+    "glosses": [
+     "Dicho de la piel de la persona, que ha ennegrecido, temporalmente, por haber estado expuesta al sol."
+    ]
+   },
+   {
+    "glosses": [
+     "Que no está limpio."
+    ]
+   },
+   {
+    "glosses": [
+     "Que carece de iluminación."
+    ]
+   },
+   {
+    "glosses": [
+     "Relacionado con un gran pesar, tristeza o desgracia."
+    ],
+    "tags": [
+     "literary"
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de un género literario y del cine que explotan las tramas sórdidas y tenebrosas."
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de lo relacionado con la hechicería y supersticiones que invocan el mal o al diablo."
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de lo que se hace al margen de la ley."
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de un tipo de tabaco que se caracteriza por ser picante y fuerte. Se opone a tabaco rubio."
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de lo que se ha vuelto complicado, enredado u oscuro de comprender y resolver."
+    ]
+   },
+   {
+    "glosses": [
+     "Se dice de quien ha bebido en exceso ^([cita requerida])."
+    ]
+   },
+   {
+    "glosses": [
+     "Que ha perdido la compostura y la paciencia."
+    ],
+    "tags": [
+     "Spain"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "word": "schwarz",
+    "lang_code": "de",
+    "lang": "Alemán"
+   },
+   {
+    "word": "noir",
+    "lang_code": "fr",
+    "lang": "Francés"
+   },
+   {
+    "word": "fekete",
+    "lang_code": "hu",
+    "lang": "Húngaro"
+   },
+   {
+    "word": "black",
+    "lang_code": "en",
+    "lang": "Inglés"
+   },
+   {
+    "word": "nero",
+    "lang_code": "it",
+    "lang": "Italiano"
+   },
+   {
+    "word": "preto",
+    "lang_code": "pt",
+    "lang": "Portugués"
+   },
+   {
+    "word": "siyah",
+    "lang_code": "tr",
+    "lang": "Turco"
+   }
+  ]
+ },
+ {
+  "word": "house",
+  "lang_code": "en",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "Casa."
+    ]
+   },
+   {
+    "glosses": [
+     "Sala."
+    ]
+   }
+  ],
+  "translations": []
+ }
+]

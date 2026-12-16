@@ -1,0 +1,70 @@
+# ====== OS / Editor Files ======
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ====== Office / Document backups ======
+~$*.docx
+*.bak
+*.tmp
+
+# ====== VS Code / JetBrains IDEs ======
+.vscode/
+.idea/
+*.code-workspace
+
+# ====== Python / AI development (future-proofing) ======
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pkl
+*.model
+
+# ====== Android / Gradle (for later MVP) ======
+.gradle/
+build/
+local.properties
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+*.log
+
+# ====== Misc ======
+.env
+dist/
+*.swp
+*.swo
+# Local Android build outputs and alpha signing key
+build/
+*.keystore
+*.jks
+*.aab
+*.apks
+*.pem
+*.pwd
+assets/dictionaries.sqlite
+
+# Xcode local state and signing/build products
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.p12
+*.mobileprovision
+*.p8
+*.keychain-db
+*.xcarchive/
+*.xcresult/
+App/*-source.zip
+
+# CocoaPods generated iOS dependencies and workspace
+/ios/Pods/
+/ios/AMK.xcworkspace/
+
+# Device-check evidence stays local (verify-amk-android skill)
+evidence/
+docs/plans/family-safe/audit.json

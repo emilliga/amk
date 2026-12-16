@@ -1,0 +1,35 @@
+{
+  "release": "android-details-v2",
+  "note": "Owner, 16 Dec 2026: open synonym sources for every language that has one (docs/open-etymology-synonym-sources.md). Every file is pinned by SHA-256; commercial use is allowed by each licence.",
+  "base": {
+    "file": "synonyms.sqlite.gz",
+    "url": "https://github.com/emilliga/amk-language-packs/releases/download/android-details-v1/synonyms.sqlite.gz",
+    "sha256": "df3b22b14f66ab582234dff726ab9633ba2703f4057293c4b8875700a270a784",
+    "source": "AMK android-details-v1 synonyms (Wiktionary senses, CC BY-SA 4.0; Princeton WordNet 3.0)"
+  },
+  "wordnets": [
+    {"file": "omw-arb-2.0.tar.xz", "lexicon": "omw-arb", "language": "ar", "sha256": "42003c0ce139219bfd0fff49bbad5a65fed74aeae01f67006c35cddecac791b0", "source": "Arabic WordNet (AWN v2), via OMW 2.0", "license": "CC BY-SA 3.0"},
+    {"file": "omw-ca-2.0.tar.xz", "lexicon": "omw-ca", "language": "ca", "sha256": "9f17523225c7d1188dd1791d5a52e5b60a0a1b9772730e5343da8c49fea3469a", "source": "Multilingual Central Repository (Catalan), via OMW 2.0", "license": "CC BY 3.0"},
+    {"file": "omw-cmn-2.0.tar.xz", "lexicon": "omw-cmn", "language": "zh-Hans", "sha256": "7d07af60a6ced0cedc4ca114d0b60a796d3f138df0f3be21f6322e53d004e91c", "source": "Chinese Open Wordnet, via OMW 2.0", "license": "WordNet-style licence (any purpose, notice kept)"},
+    {"file": "omw-da-2.0.tar.xz", "lexicon": "omw-da", "language": "da", "sha256": "48bf938da0b7869809e2767f10bc8c42ba6aec65fa7a4704a5a085eccfff26d5", "source": "DanNet, via OMW 2.0", "license": "DanNet 1.0 licence (commercial use allowed, notice kept)"},
+    {"file": "omw-el-2.0.tar.xz", "lexicon": "omw-el", "language": "el", "sha256": "2b5870ce5b3f04a62aec405e18e3317647d137ba6a4de6c9a6d877ded14af74b", "source": "Greek Wordnet, via OMW 2.0", "license": "Apache 2.0"},
+    {"file": "omw-es-2.0.tar.xz", "lexicon": "omw-es", "language": "es", "sha256": "d8450d42885cd51f3db39fe64219a7a003eeb432b4caa00428285fe6ab224303", "source": "Multilingual Central Repository (Spanish), via OMW 2.0", "license": "CC BY 3.0"},
+    {"file": "omw-fr-2.0.tar.xz", "lexicon": "omw-fr", "language": "fr", "sha256": "a96a1fd046676313a919156502a2b8e6504b8387ea24a58320534d2c9a7da70a", "source": "WOLF (Wordnet Libre du Français), via OMW 2.0", "license": "CeCILL-C"},
+    {"file": "omw-id-2.0.tar.xz", "lexicon": "omw-id", "language": "id", "sha256": "54a01d197fcf29e3127bc60ea0d5067b3386439d6e1099a3530fcbae0d8154fc", "source": "Wordnet Bahasa (Indonesian), via OMW 2.0", "license": "MIT"},
+    {"file": "omw-is-2.0.tar.xz", "lexicon": "omw-is", "language": "is", "sha256": "2ef255f68f7268e29413a0e00c79e8d8af16b2749f2f88f22ee9a0eaef1c288c", "source": "IceWordNet, via OMW 2.0", "license": "CC BY 3.0"},
+    {"file": "omw-it-2.0.tar.xz", "lexicon": "omw-it", "language": "it", "sha256": "d329dd3984f3eb19e4ca0cdff22f75ac7edf367c1d3f515d3635ec42825b37bb", "source": "MultiWordNet (Italian), via OMW 2.0", "license": "CC BY 3.0"},
+    {"file": "omw-iwn-2.0.tar.xz", "lexicon": "omw-iwn", "language": "it", "sha256": "13dcc75db213d658ff3835dd60da17e7a0a1cb19432e4630e82d97569b728216", "source": "ItalWordNet, via OMW 2.0", "license": "ODC-BY"},
+    {"file": "omw-ja-2.0.tar.xz", "lexicon": "omw-ja", "language": "ja", "sha256": "dd9d1ee444d5877298083706f011fde4159f3e10cfe48b95f1c334a2a385af44", "source": "Japanese WordNet (NICT), via OMW 2.0", "license": "WordNet-style licence (any purpose, notice kept)"},
+    {"file": "omw-nb-2.0.tar.xz", "lexicon": "omw-nb", "language": "nb", "sha256": "2d40f3b2bf3ee84553bd251ff82b3dc3822b3c80219b669706761cb1174e8fd4", "source": "Norwegian Wordnet (Bokmål), via OMW 2.0", "license": "NWN licence (commercial use allowed, notice kept)"},
+    {"file": "omw-nl-2.0.tar.xz", "lexicon": "omw-nl", "language": "nl", "sha256": "95419509ea09d08960da1724ec10462562dccfedb1526bf9381a1fb3557b6e44", "source": "Open Dutch WordNet, via OMW 2.0", "license": "CC BY-SA 4.0"},
+    {"file": "omw-pl-2.0.tar.xz", "lexicon": "omw-pl", "language": "pl", "sha256": "afe0034c25f7c8ff71390768ec238380086cf382164840a9e55237ec9e872c7b", "source": "plWordNet, via OMW 2.0", "license": "plWordNet licence (commercial use allowed, notice kept)"},
+    {"file": "omw-pt-2.0.tar.xz", "lexicon": "omw-pt", "language": "pt", "sha256": "ee1d2b1686299cbed057aba34468576aaa977270902a836c24a01c1f64772c5d", "source": "OpenWN-PT, via OMW 2.0", "license": "CC BY-SA"},
+    {"file": "omw-sv-2.0.tar.xz", "lexicon": "omw-sv", "language": "sv", "sha256": "b2188550d5f4b580cbe4640fc9389755298c3f2d2ccbb89ba0bd170f5fca1446", "source": "WordNet-SALDO, via OMW 2.0", "license": "CC BY 3.0"},
+    {"file": "omw-th-2.0.tar.xz", "lexicon": "omw-th", "language": "th", "sha256": "9b5e4c3696269a33ccd46092514440fd33fa81dcecd4969591d661d2d61a63d7", "source": "Thai WordNet (NICT), via OMW 2.0", "license": "WordNet-style licence (any purpose, notice kept)"},
+    {"file": "english-wordnet-2026.xml.gz", "lexicon": "oewn", "language": "en", "sha256": "4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c", "source": "Open English WordNet 2026", "license": "CC BY 4.0"}
+  ],
+  "thesauri": [
+    {"file": "OpenThesaurus-Textversion.zip", "language": "de", "sha256": "56b68cc141eadf9a88d0155fec3217d6805b4f6366709c69030c66a174aa254b", "source": "OpenThesaurus (openthesaurus.de), export of 15 Dec 2026", "license": "CC BY-SA 4.0 (chosen from LGPL 2.1 or CC BY-SA 4.0)"}
+  ],
+  "omw_index": {"file": "index.toml", "sha256": "63fc6828e577647a14b21f429d589f240057fc0c668f684a40af7bdcc4c8c186"}
+}

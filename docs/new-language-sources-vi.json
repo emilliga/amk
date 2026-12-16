@@ -1,0 +1,37 @@
+{
+  "description": "Sources of the Vietnamese (vi) pack candidate (scripts/build-vietnamese-pack.py), checked by SHA-256 before use.",
+  "sources": [
+    {
+      "kind": "english-wiktionary",
+      "language": "vi",
+      "file": "kaikki/en-vi.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "bytes": 12799713,
+      "sha256": "6adcb83f6a00e17ee2f3f658f7da61e38fd90ceabaa8a5f9bd4d2500cc40d309",
+      "downloaded": "2026-12-12T23:56:00Z"
+    },
+    {
+      "kind": "frequency",
+      "language": "vi",
+      "file": "frequency/frequency-vi-full.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/vi/vi_full.txt",
+      "license": "CC BY-SA 4.0 (FrequencyWords, OpenSubtitles 2018)",
+      "bytes": 950342,
+      "sha256": "b9063a8ec6a40fb22db9a2f8f5f90a06784669f235a95b25d5f28ae093ebaf07",
+      "downloaded": "2026-12-12T23:56:00Z"
+    },
+    {
+      "kind": "english-wiktionary",
+      "language": "en",
+      "file": "kaikki/en-en.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "bytes": 534186395,
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "last_modified": "Fri, 30 Oct 2026 23:09:26 GMT",
+      "downloaded": "2026-11-26T16:11:31Z",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary)",
+      "note": "the same pinned file as docs/new-language-sources.json"
+    }
+  ]
+}

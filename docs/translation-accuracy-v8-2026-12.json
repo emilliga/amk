@@ -1,0 +1,1363 @@
+{
+ "generated_seconds": 10778,
+ "words_per_language": 2000,
+ "references": {
+  "heldout": "FreeDict deu-eng (Ding), hun-eng, rus-eng and pol-eng, excluded from the build",
+  "consensus": ">=2 independent source families agree; not independent of v2",
+  "opus": "top-3 OpenSubtitles alignments; v2 ranks with these counts"
+ },
+ "directions": {
+  "hi>en": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7885,
+    "opus": {
+     "n": 98,
+     "p1": 0.449,
+     "p3": 0.7041
+    }
+   },
+   "after": {
+    "coverage": 0.859,
+    "opus": {
+     "n": 105,
+     "p1": 0.7333,
+     "p3": 0.7905
+    },
+    "via_english_share": 0.0005
+   }
+  },
+  "en>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7195,
+    "opus": {
+     "n": 176,
+     "p1": 0.2898,
+     "p3": 0.392
+    }
+   },
+   "after": {
+    "coverage": 0.869,
+    "opus": {
+     "n": 207,
+     "p1": 0.4251,
+     "p3": 0.4251
+    },
+    "via_english_share": 0.0065
+   }
+  },
+  "hi>es": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7795,
+    "opus": {
+     "n": 84,
+     "p1": 0.4524,
+     "p3": 0.5952
+    },
+    "consensus": {
+     "n": 14,
+     "p1": 0.7857,
+     "p3": 0.9286
+    }
+   },
+   "after": {
+    "coverage": 0.786,
+    "opus": {
+     "n": 85,
+     "p1": 0.6706,
+     "p3": 0.6706
+    },
+    "consensus": {
+     "n": 15,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.326
+   }
+  },
+  "es>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.6355,
+    "opus": {
+     "n": 141,
+     "p1": 0.2199,
+     "p3": 0.3617
+    },
+    "consensus": {
+     "n": 18,
+     "p1": 0.2778,
+     "p3": 0.5556
+    }
+   },
+   "after": {
+    "coverage": 0.652,
+    "opus": {
+     "n": 147,
+     "p1": 0.3878,
+     "p3": 0.3946
+    },
+    "consensus": {
+     "n": 18,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2815
+   }
+  },
+  "hi>de": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.779,
+    "opus": {
+     "n": 75,
+     "p1": 0.5333,
+     "p3": 0.6667
+    },
+    "consensus": {
+     "n": 27,
+     "p1": 0.7037,
+     "p3": 0.8889
+    }
+   },
+   "after": {
+    "coverage": 0.7885,
+    "opus": {
+     "n": 75,
+     "p1": 0.68,
+     "p3": 0.7067
+    },
+    "consensus": {
+     "n": 29,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.32
+   }
+  },
+  "de>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.59,
+    "opus": {
+     "n": 111,
+     "p1": 0.3063,
+     "p3": 0.4865
+    },
+    "consensus": {
+     "n": 29,
+     "p1": 0.4138,
+     "p3": 0.6552
+    }
+   },
+   "after": {
+    "coverage": 0.6015,
+    "opus": {
+     "n": 113,
+     "p1": 0.4779,
+     "p3": 0.4867
+    },
+    "consensus": {
+     "n": 29,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.3005
+   }
+  },
+  "hi>fr": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7805,
+    "opus": {
+     "n": 68,
+     "p1": 0.5147,
+     "p3": 0.6765
+    },
+    "consensus": {
+     "n": 113,
+     "p1": 0.7345,
+     "p3": 0.9292
+    }
+   },
+   "after": {
+    "coverage": 0.7965,
+    "opus": {
+     "n": 68,
+     "p1": 0.7206,
+     "p3": 0.7353
+    },
+    "consensus": {
+     "n": 115,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.288
+   }
+  },
+  "fr>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.6685,
+    "opus": {
+     "n": 104,
+     "p1": 0.3269,
+     "p3": 0.4712
+    },
+    "consensus": {
+     "n": 118,
+     "p1": 0.5847,
+     "p3": 0.7627
+    }
+   },
+   "after": {
+    "coverage": 0.69,
+    "opus": {
+     "n": 107,
+     "p1": 0.5327,
+     "p3": 0.5327
+    },
+    "consensus": {
+     "n": 121,
+     "p1": 0.9752,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2875
+   }
+  },
+  "hi>it": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.771,
+    "opus": {
+     "n": 74,
+     "p1": 0.5135,
+     "p3": 0.6351
+    },
+    "consensus": {
+     "n": 25,
+     "p1": 0.64,
+     "p3": 0.88
+    }
+   },
+   "after": {
+    "coverage": 0.782,
+    "opus": {
+     "n": 76,
+     "p1": 0.6579,
+     "p3": 0.6579
+    },
+    "consensus": {
+     "n": 25,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.3225
+   }
+  },
+  "it>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.6035,
+    "opus": {
+     "n": 107,
+     "p1": 0.2897,
+     "p3": 0.4299
+    },
+    "consensus": {
+     "n": 23,
+     "p1": 0.6522,
+     "p3": 0.7826
+    }
+   },
+   "after": {
+    "coverage": 0.621,
+    "opus": {
+     "n": 110,
+     "p1": 0.4727,
+     "p3": 0.4727
+    },
+    "consensus": {
+     "n": 23,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2635
+   }
+  },
+  "hi>pt": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7775,
+    "opus": {
+     "n": 74,
+     "p1": 0.5,
+     "p3": 0.6622
+    },
+    "consensus": {
+     "n": 35,
+     "p1": 0.8,
+     "p3": 0.9714
+    }
+   },
+   "after": {
+    "coverage": 0.791,
+    "opus": {
+     "n": 75,
+     "p1": 0.6933,
+     "p3": 0.6933
+    },
+    "consensus": {
+     "n": 35,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.304
+   }
+  },
+  "pt>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.6545,
+    "opus": {
+     "n": 112,
+     "p1": 0.2768,
+     "p3": 0.4286
+    },
+    "consensus": {
+     "n": 43,
+     "p1": 0.4651,
+     "p3": 0.6977
+    }
+   },
+   "after": {
+    "coverage": 0.671,
+    "opus": {
+     "n": 115,
+     "p1": 0.4783,
+     "p3": 0.4783
+    },
+    "consensus": {
+     "n": 43,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2955
+   }
+  },
+  "hi>ru": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7815,
+    "opus": {
+     "n": 63,
+     "p1": 0.381,
+     "p3": 0.5556
+    },
+    "consensus": {
+     "n": 217,
+     "p1": 0.6175,
+     "p3": 0.8157
+    }
+   },
+   "after": {
+    "coverage": 0.809,
+    "opus": {
+     "n": 65,
+     "p1": 0.5538,
+     "p3": 0.5692
+    },
+    "consensus": {
+     "n": 223,
+     "p1": 0.991,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2115
+   }
+  },
+  "ru>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.819,
+    "opus": {
+     "n": 97,
+     "p1": 0.2784,
+     "p3": 0.4536
+    },
+    "consensus": {
+     "n": 127,
+     "p1": 0.5433,
+     "p3": 0.8268
+    }
+   },
+   "after": {
+    "coverage": 0.8695,
+    "opus": {
+     "n": 106,
+     "p1": 0.4434,
+     "p3": 0.4434
+    },
+    "consensus": {
+     "n": 128,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.3015
+   }
+  },
+  "sa>en": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.185
+   },
+   "after": {
+    "coverage": 0.312,
+    "via_english_share": 0.002
+   }
+  },
+  "en>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.4015
+   },
+   "after": {
+    "coverage": 0.7545,
+    "via_english_share": 0.005
+   }
+  },
+  "sa>es": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.175,
+    "consensus": {
+     "n": 26,
+     "p1": 0.7692,
+     "p3": 0.8462
+    }
+   },
+   "after": {
+    "coverage": 0.191,
+    "consensus": {
+     "n": 28,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0775
+   }
+  },
+  "es>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.382,
+    "consensus": {
+     "n": 75,
+     "p1": 0.6933,
+     "p3": 0.84
+    }
+   },
+   "after": {
+    "coverage": 0.4325,
+    "consensus": {
+     "n": 92,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.1925
+   }
+  },
+  "sa>de": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.1775,
+    "consensus": {
+     "n": 1,
+     "p1": 1.0,
+     "p3": 1.0
+    }
+   },
+   "after": {
+    "coverage": 0.1995,
+    "consensus": {
+     "n": 2,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.084
+   }
+  },
+  "de>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.3505,
+    "consensus": {
+     "n": 2,
+     "p1": 1.0,
+     "p3": 1.0
+    }
+   },
+   "after": {
+    "coverage": 0.37,
+    "consensus": {
+     "n": 3,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2045
+   }
+  },
+  "sa>fr": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.179,
+    "consensus": {
+     "n": 16,
+     "p1": 0.8125,
+     "p3": 0.9375
+    }
+   },
+   "after": {
+    "coverage": 0.198,
+    "consensus": {
+     "n": 18,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0845
+   }
+  },
+  "fr>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.397,
+    "consensus": {
+     "n": 48,
+     "p1": 0.5625,
+     "p3": 0.6458
+    }
+   },
+   "after": {
+    "coverage": 0.4265,
+    "consensus": {
+     "n": 49,
+     "p1": 0.9796,
+     "p3": 1.0
+    },
+    "via_english_share": 0.1985
+   }
+  },
+  "sa>it": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.17
+   },
+   "after": {
+    "coverage": 0.183,
+    "via_english_share": 0.0885
+   }
+  },
+  "it>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.3655,
+    "consensus": {
+     "n": 1,
+     "p1": 0.0,
+     "p3": 0.0
+    }
+   },
+   "after": {
+    "coverage": 0.382,
+    "consensus": {
+     "n": 1,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.2075
+   }
+  },
+  "sa>pt": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.1805,
+    "consensus": {
+     "n": 2,
+     "p1": 0.5,
+     "p3": 0.5
+    }
+   },
+   "after": {
+    "coverage": 0.2095,
+    "consensus": {
+     "n": 5,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0935
+   }
+  },
+  "pt>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.381,
+    "consensus": {
+     "n": 36,
+     "p1": 0.25,
+     "p3": 0.3889
+    }
+   },
+   "after": {
+    "coverage": 0.425,
+    "consensus": {
+     "n": 38,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.1915
+   }
+  },
+  "sa>ru": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.182,
+    "consensus": {
+     "n": 30,
+     "p1": 0.6667,
+     "p3": 0.7667
+    }
+   },
+   "after": {
+    "coverage": 0.307,
+    "consensus": {
+     "n": 53,
+     "p1": 0.9811,
+     "p3": 1.0
+    },
+    "via_english_share": 0.029
+   }
+  },
+  "ru>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.4935,
+    "consensus": {
+     "n": 105,
+     "p1": 0.4095,
+     "p3": 0.5429
+    }
+   },
+   "after": {
+    "coverage": 0.677,
+    "consensus": {
+     "n": 111,
+     "p1": 0.991,
+     "p3": 1.0
+    },
+    "via_english_share": 0.111
+   }
+  },
+  "ja>en": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7475,
+    "opus": {
+     "n": 1084,
+     "p1": 0.5729,
+     "p3": 0.7325
+    },
+    "consensus": {
+     "n": 1425,
+     "p1": 0.8716,
+     "p3": 0.9368
+    }
+   },
+   "after": {
+    "coverage": 0.9645,
+    "opus": {
+     "n": 1259,
+     "p1": 0.8332,
+     "p3": 0.8602
+    },
+    "consensus": {
+     "n": 1751,
+     "p1": 0.9629,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0015
+   }
+  },
+  "en>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.8065,
+    "opus": {
+     "n": 1458,
+     "p1": 0.4198,
+     "p3": 0.5741
+    },
+    "consensus": {
+     "n": 1454,
+     "p1": 0.8143,
+     "p3": 0.9154
+    }
+   },
+   "after": {
+    "coverage": 0.9485,
+    "opus": {
+     "n": 1633,
+     "p1": 0.7336,
+     "p3": 0.7569
+    },
+    "consensus": {
+     "n": 1556,
+     "p1": 0.9145,
+     "p3": 0.9987
+    },
+    "via_english_share": 0.001
+   }
+  },
+  "ja>es": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7245,
+    "opus": {
+     "n": 938,
+     "p1": 0.5416,
+     "p3": 0.6663
+    },
+    "consensus": {
+     "n": 619,
+     "p1": 0.6769,
+     "p3": 0.8174
+    }
+   },
+   "after": {
+    "coverage": 0.8865,
+    "opus": {
+     "n": 1045,
+     "p1": 0.7407,
+     "p3": 0.7522
+    },
+    "consensus": {
+     "n": 649,
+     "p1": 0.9307,
+     "p3": 1.0
+    },
+    "via_english_share": 0.039
+   }
+  },
+  "es>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.681,
+    "opus": {
+     "n": 1073,
+     "p1": 0.3486,
+     "p3": 0.5331
+    },
+    "consensus": {
+     "n": 635,
+     "p1": 0.5575,
+     "p3": 0.7717
+    }
+   },
+   "after": {
+    "coverage": 0.7285,
+    "opus": {
+     "n": 1124,
+     "p1": 0.6726,
+     "p3": 0.6868
+    },
+    "consensus": {
+     "n": 648,
+     "p1": 0.8688,
+     "p3": 0.9969
+    },
+    "via_english_share": 0.038
+   }
+  },
+  "ja>de": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.734,
+    "opus": {
+     "n": 884,
+     "p1": 0.5475,
+     "p3": 0.6731
+    },
+    "consensus": {
+     "n": 924,
+     "p1": 0.6721,
+     "p3": 0.8377
+    }
+   },
+   "after": {
+    "coverage": 0.946,
+    "opus": {
+     "n": 995,
+     "p1": 0.7417,
+     "p3": 0.7477
+    },
+    "consensus": {
+     "n": 1010,
+     "p1": 0.9337,
+     "p3": 0.999
+    },
+    "via_english_share": 0.011
+   }
+  },
+  "de>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.647,
+    "opus": {
+     "n": 942,
+     "p1": 0.3397,
+     "p3": 0.5
+    },
+    "consensus": {
+     "n": 809,
+     "p1": 0.5439,
+     "p3": 0.7379
+    }
+   },
+   "after": {
+    "coverage": 0.7405,
+    "opus": {
+     "n": 1043,
+     "p1": 0.6318,
+     "p3": 0.6433
+    },
+    "consensus": {
+     "n": 823,
+     "p1": 0.8858,
+     "p3": 0.9976
+    },
+    "via_english_share": 0.0305
+   }
+  },
+  "ja>fr": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7265,
+    "opus": {
+     "n": 848,
+     "p1": 0.5542,
+     "p3": 0.7064
+    },
+    "consensus": {
+     "n": 1046,
+     "p1": 0.6883,
+     "p3": 0.847
+    }
+   },
+   "after": {
+    "coverage": 0.906,
+    "opus": {
+     "n": 956,
+     "p1": 0.7626,
+     "p3": 0.7772
+    },
+    "consensus": {
+     "n": 1152,
+     "p1": 0.9497,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0325
+   }
+  },
+  "fr>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7195,
+    "opus": {
+     "n": 1048,
+     "p1": 0.3492,
+     "p3": 0.5315
+    },
+    "consensus": {
+     "n": 967,
+     "p1": 0.6008,
+     "p3": 0.7828
+    }
+   },
+   "after": {
+    "coverage": 0.7795,
+    "opus": {
+     "n": 1120,
+     "p1": 0.6946,
+     "p3": 0.7134
+    },
+    "consensus": {
+     "n": 991,
+     "p1": 0.9122,
+     "p3": 0.995
+    },
+    "via_english_share": 0.032
+   }
+  },
+  "ja>it": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7015,
+    "opus": {
+     "n": 872,
+     "p1": 0.5493,
+     "p3": 0.6984
+    },
+    "consensus": {
+     "n": 293,
+     "p1": 0.7816,
+     "p3": 0.9215
+    }
+   },
+   "after": {
+    "coverage": 0.7695,
+    "opus": {
+     "n": 925,
+     "p1": 0.6432,
+     "p3": 0.6454
+    },
+    "consensus": {
+     "n": 298,
+     "p1": 0.9463,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0965
+   }
+  },
+  "it>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.654,
+    "opus": {
+     "n": 970,
+     "p1": 0.3402,
+     "p3": 0.5278
+    },
+    "consensus": {
+     "n": 301,
+     "p1": 0.515,
+     "p3": 0.7807
+    }
+   },
+   "after": {
+    "coverage": 0.681,
+    "opus": {
+     "n": 1000,
+     "p1": 0.576,
+     "p3": 0.59
+    },
+    "consensus": {
+     "n": 307,
+     "p1": 0.873,
+     "p3": 0.9967
+    },
+    "via_english_share": 0.08
+   }
+  },
+  "ja>pt": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.725,
+    "opus": {
+     "n": 915,
+     "p1": 0.553,
+     "p3": 0.6951
+    },
+    "consensus": {
+     "n": 454,
+     "p1": 0.7159,
+     "p3": 0.8833
+    }
+   },
+   "after": {
+    "coverage": 0.78,
+    "opus": {
+     "n": 963,
+     "p1": 0.6656,
+     "p3": 0.6698
+    },
+    "consensus": {
+     "n": 475,
+     "p1": 0.9411,
+     "p3": 1.0
+    },
+    "via_english_share": 0.1095
+   }
+  },
+  "pt>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7,
+    "opus": {
+     "n": 1086,
+     "p1": 0.3481,
+     "p3": 0.535
+    },
+    "consensus": {
+     "n": 549,
+     "p1": 0.51,
+     "p3": 0.7741
+    }
+   },
+   "after": {
+    "coverage": 0.7265,
+    "opus": {
+     "n": 1120,
+     "p1": 0.5839,
+     "p3": 0.5964
+    },
+    "consensus": {
+     "n": 559,
+     "p1": 0.9159,
+     "p3": 0.9982
+    },
+    "via_english_share": 0.07
+   }
+  },
+  "ja>ru": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7355,
+    "opus": {
+     "n": 793,
+     "p1": 0.4325,
+     "p3": 0.5322
+    },
+    "consensus": {
+     "n": 699,
+     "p1": 0.671,
+     "p3": 0.8455
+    }
+   },
+   "after": {
+    "coverage": 0.8975,
+    "opus": {
+     "n": 863,
+     "p1": 0.5087,
+     "p3": 0.5168
+    },
+    "consensus": {
+     "n": 738,
+     "p1": 0.9566,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0355
+   }
+  },
+  "ru>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.885,
+    "opus": {
+     "n": 864,
+     "p1": 0.3102,
+     "p3": 0.4572
+    },
+    "consensus": {
+     "n": 383,
+     "p1": 0.5666,
+     "p3": 0.7676
+    }
+   },
+   "after": {
+    "coverage": 0.9445,
+    "opus": {
+     "n": 904,
+     "p1": 0.5509,
+     "p3": 0.5763
+    },
+    "consensus": {
+     "n": 386,
+     "p1": 0.9119,
+     "p3": 0.9948
+    },
+    "via_english_share": 0.0485
+   }
+  },
+  "hi>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.7675,
+    "opus": {
+     "n": 58,
+     "p1": 0.2759,
+     "p3": 0.4655
+    },
+    "consensus": {
+     "n": 36,
+     "p1": 0.6389,
+     "p3": 0.8611
+    }
+   },
+   "after": {
+    "coverage": 0.779,
+    "opus": {
+     "n": 60,
+     "p1": 0.4667,
+     "p3": 0.5167
+    },
+    "consensus": {
+     "n": 36,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.335
+   }
+  },
+  "ja>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.6295,
+    "opus": {
+     "n": 33,
+     "p1": 0.3939,
+     "p3": 0.5152
+    },
+    "consensus": {
+     "n": 29,
+     "p1": 0.7586,
+     "p3": 0.8966
+    }
+   },
+   "after": {
+    "coverage": 0.6365,
+    "opus": {
+     "n": 33,
+     "p1": 0.4545,
+     "p3": 0.4545
+    },
+    "consensus": {
+     "n": 29,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.403
+   }
+  },
+  "hi>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.5305
+   },
+   "after": {
+    "coverage": 0.539,
+    "via_english_share": 0.3425
+   }
+  },
+  "sa>hi": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.1765
+   },
+   "after": {
+    "coverage": 0.1855,
+    "via_english_share": 0.1025
+   }
+  },
+  "sa>ja": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.1775,
+    "consensus": {
+     "n": 5,
+     "p1": 0.8,
+     "p3": 0.8
+    }
+   },
+   "after": {
+    "coverage": 0.192,
+    "consensus": {
+     "n": 5,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.0945
+   }
+  },
+  "ja>sa": {
+   "words": 2000,
+   "before": {
+    "coverage": 0.261,
+    "consensus": {
+     "n": 11,
+     "p1": 0.8182,
+     "p3": 1.0
+    }
+   },
+   "after": {
+    "coverage": 0.2735,
+    "consensus": {
+     "n": 11,
+     "p1": 1.0,
+     "p3": 1.0
+    },
+    "via_english_share": 0.1855
+   }
+  }
+ },
+ "round_trip": {
+  "es": {
+   "before": {
+    "n": 745,
+    "rate": 0.8201
+   },
+   "after": {
+    "n": 798,
+    "rate": 0.8584
+   }
+  },
+  "de": {
+   "before": {
+    "n": 729,
+    "rate": 0.823
+   },
+   "after": {
+    "n": 803,
+    "rate": 0.8543
+   }
+  },
+  "fr": {
+   "before": {
+    "n": 775,
+    "rate": 0.8477
+   },
+   "after": {
+    "n": 832,
+    "rate": 0.863
+   }
+  },
+  "it": {
+   "before": {
+    "n": 700,
+    "rate": 0.8329
+   },
+   "after": {
+    "n": 760,
+    "rate": 0.8329
+   }
+  },
+  "hu": {
+   "before": {
+    "n": 608,
+    "rate": 0.7928
+   },
+   "after": {
+    "n": 661,
+    "rate": 0.8563
+   }
+  },
+  "pt": {
+   "before": {
+    "n": 752,
+    "rate": 0.8431
+   },
+   "after": {
+    "n": 792,
+    "rate": 0.8384
+   }
+  },
+  "tr": {
+   "before": {
+    "n": 550,
+    "rate": 0.9273
+   },
+   "after": {
+    "n": 630,
+    "rate": 0.9
+   }
+  },
+  "ru": {
+   "before": {
+    "n": 963,
+    "rate": 0.4756
+   },
+   "after": {
+    "n": 981,
+    "rate": 0.4852
+   }
+  },
+  "pl": {
+   "before": {
+    "n": 966,
+    "rate": 0.4306
+   },
+   "after": {
+    "n": 989,
+    "rate": 0.4611
+   }
+  },
+  "nl": {
+   "before": {
+    "n": 960,
+    "rate": 0.6875
+   },
+   "after": {
+    "n": 985,
+    "rate": 0.7462
+   }
+  },
+  "cs": {
+   "before": {
+    "n": 872,
+    "rate": 0.4839
+   },
+   "after": {
+    "n": 947,
+    "rate": 0.491
+   }
+  },
+  "el": {
+   "before": {
+    "n": 931,
+    "rate": 0.4962
+   },
+   "after": {
+    "n": 982,
+    "rate": 0.5204
+   }
+  },
+  "la": {
+   "before": {
+    "n": 859,
+    "rate": 0.4109
+   },
+   "after": {
+    "n": 942,
+    "rate": 0.3747
+   }
+  },
+  "hi": {
+   "before": {
+    "n": 834,
+    "rate": 0.6247
+   },
+   "after": {
+    "n": 897,
+    "rate": 0.6076
+   }
+  },
+  "sa": {
+   "before": {
+    "n": 211,
+    "rate": 0.5355
+   },
+   "after": {
+    "n": 346,
+    "rate": 0.448
+   }
+  },
+  "ja": {
+   "before": {
+    "n": 811,
+    "rate": 0.8829
+   },
+   "after": {
+    "n": 966,
+    "rate": 0.8199
+   }
+  }
+ }
+}

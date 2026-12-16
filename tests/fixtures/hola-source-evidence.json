@@ -1,0 +1,105 @@
+[
+  {
+    "code": "en",
+    "word": "Coptic",
+    "pos": "noun",
+    "senses": [
+      {
+        "sense_glosses": [
+          "The Afroasiatic language traditionally spoken by the Copts in Egypt, now extinct and used only as a liturgical language."
+        ],
+        "tags": [
+          "uncountable"
+        ],
+        "translations": [
+          {
+            "lang": "French",
+            "code": "fr",
+            "lang_code": "fr",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "copte"
+          },
+          {
+            "lang": "French",
+            "code": "fr",
+            "lang_code": "fr",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "coptique"
+          },
+          {
+            "lang": "German",
+            "code": "de",
+            "lang_code": "de",
+            "sense": "language",
+            "tags": [
+              "neuter"
+            ],
+            "word": "Koptisch"
+          },
+          {
+            "lang": "Portuguese",
+            "code": "pt",
+            "lang_code": "pt",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "copta"
+          },
+          {
+            "lang": "Portuguese",
+            "code": "pt",
+            "lang_code": "pt",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "cóptico"
+          },
+          {
+            "lang": "Spanish",
+            "code": "es",
+            "lang_code": "es",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "copto"
+          },
+          {
+            "lang": "Spanish",
+            "code": "es",
+            "lang_code": "es",
+            "sense": "language",
+            "tags": [
+              "masculine"
+            ],
+            "word": "Hola"
+          }
+        ]
+      }
+    ],
+    "translations": []
+  },
+  {
+    "code": "es",
+    "word": "hola",
+    "pos": "intj",
+    "senses": [
+      {
+        "sense_glosses": [
+          "hello, hi, hey"
+        ],
+        "tags": null,
+        "translations": []
+      }
+    ],
+    "translations": []
+  }
+]

@@ -1,0 +1,39 @@
+// Google's groups resolve only from Google's Maven repository, so a same-named artifact published on Maven Central
+// or the Plugin Portal can never be picked instead (dependency confusion). Everything else resolves from Central
+// (and, for plugins, the Plugin Portal). Dependency verification (gradle/verification-metadata.xml) checks every file.
+// pluginManagement must come first in this file, so the group list is repeated in both blocks; keep them identical.
+pluginManagement {
+    repositories {
+        exclusiveContent {
+            forRepository { google() }
+            filter {
+                includeGroupByRegex 'androidx\\..*'
+                includeGroupByRegex 'com\\.android(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.android\\..*'
+                includeGroupByRegex 'com\\.google\\.firebase(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.mlkit(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.testing\\.platform(\\..*)?'
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        exclusiveContent {
+            forRepository { google() }
+            filter {
+                includeGroupByRegex 'androidx\\..*'
+                includeGroupByRegex 'com\\.android(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.android\\..*'
+                includeGroupByRegex 'com\\.google\\.firebase(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.mlkit(\\..*)?'
+                includeGroupByRegex 'com\\.google\\.testing\\.platform(\\..*)?'
+            }
+        }
+        mavenCentral()
+    }
+}
+rootProject.name = 'AMK'

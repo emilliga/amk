@@ -1,0 +1,78 @@
+# Start manually in the free Individual account; no automatic build triggers.
+workflows:
+  ios-check:
+    name: AMK iOS simulator checks
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: "27.2"
+      vars:
+        # Current source suffices; avoid fetching historical dictionary bundles.
+        CM_CLONE_DEPTH: 1
+    scripts:
+      - name: Show Apple toolchain
+        script: xcodebuild -version
+      - name: Build app and keyboard and run all XCTest checks
+        script: bash ios/mac-build.sh
+    artifacts:
+      - build/mac/*.log
+      - build/mac/*.xcresult
+      - build/mac/*.ips
+      - build/mac/attachments/**/*
+      - build/testflight/*
+
+  ios-testflight:
+    name: AMK iOS checked TestFlight upload
+    instance_type: mac_mini_m2
+    # Cap the signed release workflow at 60 Mac mini M2 minutes: about 25 for XCTests, 5 to sign and upload, and up to 25
+    # waiting for Apple to process the build before it joins "AMK RC12 Internal" (scripts/asc_testflight_group.py).
+    max_build_duration: 60
+    environment:
+      xcode: "27.2"
+      groups:
+        - amk_ios_signing
+      vars:
+        # Retain pinned release commits when handover notes advance main while queued.
+        CM_CLONE_DEPTH: 10
+        # Change before uploading a later release; failed pre-upload runs can retry.
+        AMK_BUILD_NUMBER: "59"
+        AMK_PHRASE_TRANSLATION_HOST: "amk-owl-beta-356122606661.europe-west1.run.app"
+    scripts:
+      - name: Require main branch and signing configuration
+        script: |
+          set -euo pipefail
+          test "${CM_BRANCH:-}" = main
+          test -z "${CM_PULL_REQUEST_NUMBER:-}"
+          python3 - <<'PY'
+          import os
+          import runpy
+          required = runpy.run_path('scripts/ios-testflight.py')['REQUIRED']
+          missing = [name for name in required if not os.environ.get(name)]
+          if missing:
+              raise SystemExit('Missing secret/input names: ' + ', '.join(missing))
+          PY
+      - name: Build app and keyboard and run all XCTest checks
+        script: bash ios/mac-build.sh
+      - name: Sign and upload only after the simulator gate passes
+        script: python3 scripts/ios-testflight.py
+    artifacts:
+      - build/mac/*.log
+      - build/mac/*.xcresult
+      - build/mac/*.ips
+      - build/mac/attachments/**/*
+      - build/testflight/*
+
+  ios-store-assets:
+    name: AMK genuine App Store screenshots
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: "26.5"
+      vars:
+        CM_CLONE_DEPTH: 1
+    scripts:
+      - name: Capture iPhone and iPad setup screens
+        script: bash scripts/ios-store-assets.sh
+    artifacts:
+      - build/store/screenshots/*.png
+      - build/store/build.log

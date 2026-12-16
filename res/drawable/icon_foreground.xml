@@ -1,0 +1,3 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="18.5%">
+    <bitmap android:src="@drawable/ic_launcher" android:gravity="fill" />
+</inset>

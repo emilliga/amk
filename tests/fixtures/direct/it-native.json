@@ -1,0 +1,244 @@
+[
+ {
+  "word": "casa",
+  "lang_code": "it",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "casa ( approfondimento) f sing"
+    ],
+    "raw_tags": [
+     "pl.: case"
+    ]
+   },
+   {
+    "glosses": [
+     "casa ( citazioni)"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "fr",
+    "lang": "francese",
+    "word": "maison",
+    "sense": "edificio destinato all'abitazione",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "inglese",
+    "word": "house",
+    "sense": "edificio destinato all'abitazione"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "portoghese",
+    "word": "casa",
+    "sense": "edificio destinato all'abitazione",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "es",
+    "lang": "spagnolo",
+    "word": "casa",
+    "sense": "edificio destinato all'abitazione",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "tedesco",
+    "word": "Haus",
+    "sense": "edificio destinato all'abitazione",
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "tedesco",
+    "word": "Gebäude",
+    "sense": "edificio destinato all'abitazione",
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "tr",
+    "lang": "turco",
+    "word": "ev",
+    "sense": "edificio destinato all'abitazione"
+   },
+   {
+    "lang_code": "hu",
+    "lang": "ungherese",
+    "word": "ház",
+    "sense": "edificio destinato all'abitazione"
+   },
+   {
+    "lang_code": "fr",
+    "lang": "francese",
+    "word": "domicile",
+    "sense": "domicilio",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "inglese",
+    "word": "home",
+    "sense": "domicilio"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "portoghese",
+    "word": "lar",
+    "sense": "domicilio",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "es",
+    "lang": "spagnolo",
+    "word": "hogar",
+    "sense": "domicilio",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "tedesco",
+    "word": "Heim",
+    "sense": "domicilio",
+    "tags": [
+     "neuter"
+    ]
+   },
+   {
+    "lang_code": "de",
+    "lang": "tedesco",
+    "word": "Wohnung",
+    "sense": "domicilio",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "hu",
+    "lang": "ungherese",
+    "word": "otthon",
+    "sense": "domicilio"
+   },
+   {
+    "lang_code": "fr",
+    "lang": "francese",
+    "word": "maison",
+    "sense": "(astrologia) ognuna delle dodici suddivisioni del cielo",
+    "tags": [
+     "feminine"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "inglese",
+    "word": "house",
+    "sense": "(astrologia) ognuna delle dodici suddivisioni del cielo"
+   },
+   {
+    "lang_code": "es",
+    "lang": "spagnolo",
+    "word": "casa",
+    "sense": "(astrologia) ognuna delle dodici suddivisioni del cielo",
+    "tags": [
+     "feminine"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scimmia",
+  "lang_code": "it",
+  "pos": "noun",
+  "senses": [
+   {
+    "glosses": [
+     "mammifero quadrumane di aspetto simile a quello dell'essere umano"
+    ]
+   },
+   {
+    "glosses": [
+     "persona che imita comportamenti e azioni degli altri"
+    ],
+    "tags": [
+     "figuratively"
+    ]
+   }
+  ],
+  "translations": [
+   {
+    "lang_code": "fr",
+    "lang": "francese",
+    "word": "singe",
+    "sense": "(zoologia) mammifero dei Primati",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "en",
+    "lang": "inglese",
+    "word": "monkey",
+    "sense": "(zoologia) mammifero dei Primati"
+   },
+   {
+    "lang_code": "en",
+    "lang": "inglese",
+    "word": "ape",
+    "sense": "(zoologia) mammifero dei Primati"
+   },
+   {
+    "lang_code": "pt",
+    "lang": "portoghese",
+    "word": "macaco",
+    "sense": "(zoologia) mammifero dei Primati"
+   },
+   {
+    "lang_code": "es",
+    "lang": "spagnolo",
+    "word": "mono",
+    "sense": "(zoologia) mammifero dei Primati"
+   },
+   {
+    "lang_code": "es",
+    "lang": "spagnolo",
+    "word": "simio",
+    "sense": "(zoologia) mammifero dei Primati"
+   },
+   {
+    "lang_code": "de",
+    "lang": "tedesco",
+    "word": "Affe",
+    "sense": "(zoologia) mammifero dei Primati",
+    "tags": [
+     "masculine"
+    ]
+   },
+   {
+    "lang_code": "tr",
+    "lang": "turco",
+    "word": "maymun",
+    "sense": "(zoologia) mammifero dei Primati"
+   }
+  ]
+ }
+]

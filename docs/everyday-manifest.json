@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "lemmas_per_language": 4000,
+  "languages": {
+    "en": {
+      "file": "everyday-en.sqlite",
+      "bytes": 30814208,
+      "sha256": "c0628e62c8616eab585a392ce0b2d8a4e89194720ef5b19783abd97dc17c2d3b",
+      "counts": {
+        "vocabulary": 8707,
+        "inflections": 3093,
+        "direct_translations": 69390,
+        "senses": 17895,
+        "terms": 143650,
+        "lemmas": 4000
+      }
+    },
+    "es": {
+      "file": "everyday-es.sqlite",
+      "bytes": 29458432,
+      "sha256": "92f539ac2ae540e27f73999d18f4006e488f7776173ffb69b6cc14c54f5d46d3",
+      "counts": {
+        "vocabulary": 9848,
+        "inflections": 7202,
+        "direct_translations": 39819,
+        "senses": 14143,
+        "terms": 149588,
+        "lemmas": 4000
+      }
+    },
+    "de": {
+      "file": "everyday-de.sqlite",
+      "bytes": 29892608,
+      "sha256": "a2266e2db2560929197543151f326a70689ce9dee72a630ca4ea837ef9db1ff0",
+      "counts": {
+        "vocabulary": 7088,
+        "inflections": 439,
+        "direct_translations": 49687,
+        "senses": 14173,
+        "terms": 148533,
+        "lemmas": 4000
+      }
+    },
+    "fr": {
+      "file": "everyday-fr.sqlite",
+      "bytes": 30896128,
+      "sha256": "0474089caf7d2787d86a1a896e54c890675b924c398304c19c32fbfbde79c879",
+      "counts": {
+        "vocabulary": 10027,
+        "inflections": 5689,
+        "direct_translations": 50139,
+        "senses": 14657,
+        "terms": 152427,
+        "lemmas": 4000
+      }
+    },
+    "it": {
+      "file": "everyday-it.sqlite",
+      "bytes": 27066368,
+      "sha256": "7f67daa52e908d4df01dadfd411cf6e243e4ee09cd891689bbc1b7a3e43e588b",
+      "counts": {
+        "vocabulary": 8956,
+        "inflections": 6748,
+        "direct_translations": 40153,
+        "senses": 11989,
+        "terms": 134575,
+        "lemmas": 4000
+      }
+    },
+    "hu": {
+      "file": "everyday-hu.sqlite",
+      "bytes": 20684800,
+      "sha256": "bc63227b7325741da2d16e6169d1cfa05ae0d3fd0c8867e04782b94d2766df81",
+      "counts": {
+        "vocabulary": 6584,
+        "inflections": 2766,
+        "direct_translations": 18517,
+        "senses": 9705,
+        "terms": 110549,
+        "lemmas": 4000
+      }
+    },
+    "pt": {
+      "file": "everyday-pt.sqlite",
+      "bytes": 29544448,
+      "sha256": "0b98cc0abf5123cfef863177e0d64f0c043d03b060f75379419c882493b98a71",
+      "counts": {
+        "vocabulary": 9536,
+        "inflections": 5484,
+        "direct_translations": 38570,
+        "senses": 14398,
+        "terms": 152062,
+        "lemmas": 4000
+      }
+    },
+    "tr": {
+      "file": "everyday-tr.sqlite",
+      "bytes": 19156992,
+      "sha256": "fdfaf784381e90320602cc6e297f4f2946f6a138371f178d5a119863a6513417",
+      "counts": {
+        "vocabulary": 6894,
+        "inflections": 2076,
+        "direct_translations": 29193,
+        "senses": 8104,
+        "terms": 98861,
+        "lemmas": 4000
+      }
+    }
+  }
+}

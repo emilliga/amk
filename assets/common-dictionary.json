@@ -1,0 +1,762 @@
+{
+  "schema": 1,
+  "expressions": [
+    {
+      "id": "amk:with-you-informal-singular",
+      "definition": "with you (informal singular)",
+      "pos": "prep",
+      "terms": {
+        "en": [
+          "with you"
+        ],
+        "es": [
+          "contigo"
+        ],
+        "de": [
+          "mit dir"
+        ],
+        "fr": [
+          "avec toi"
+        ],
+        "it": [
+          "con te"
+        ],
+        "hu": [
+          "veled"
+        ],
+        "pt": [
+          "contigo"
+        ],
+        "tr": [
+          "seninle"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "contigo"
+        ],
+        [
+          "pt",
+          "contigo"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/contigo",
+        "https://en.wiktionary.org/wiki/veled",
+        "https://en.wiktionary.org/wiki/seninle"
+      ]
+    },
+    {
+      "id": "amk:with-me",
+      "definition": "with me",
+      "pos": "prep",
+      "terms": {
+        "en": [
+          "with me"
+        ],
+        "es": [
+          "conmigo"
+        ],
+        "de": [
+          "mit mir"
+        ],
+        "fr": [
+          "avec moi"
+        ],
+        "it": [
+          "con me"
+        ],
+        "hu": [
+          "velem"
+        ],
+        "pt": [
+          "comigo"
+        ],
+        "tr": [
+          "benimle"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "conmigo"
+        ],
+        [
+          "pt",
+          "comigo"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/conmigo",
+        "https://en.wiktionary.org/wiki/velem",
+        "https://en.wiktionary.org/wiki/benimle"
+      ]
+    },
+    {
+      "id": "amk:maybe-expression",
+      "definition": "maybe; perhaps",
+      "pos": "adv",
+      "terms": {
+        "en": [
+          "maybe"
+        ],
+        "es": [
+          "a lo mejor"
+        ],
+        "de": [
+          "vielleicht"
+        ],
+        "fr": [
+          "peut-être"
+        ],
+        "it": [
+          "forse"
+        ],
+        "hu": [
+          "talán"
+        ],
+        "pt": [
+          "talvez"
+        ],
+        "tr": [
+          "belki"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "a lo mejor"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/a_lo_mejor"
+      ]
+    },
+    {
+      "id": "amk:es-encanta",
+      "definition": "delights (third-person singular present of encantar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "delights"
+        ],
+        "es": [
+          "encanta"
+        ],
+        "de": [
+          "begeistert"
+        ],
+        "fr": [
+          "enchante"
+        ],
+        "it": [
+          "incanta"
+        ],
+        "hu": [
+          "elbűvöl"
+        ],
+        "pt": [
+          "encanta"
+        ],
+        "tr": [
+          "büyüler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "encanta"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/encantar",
+        "https://en.wiktionary.org/wiki/encanta"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "encanta",
+          "encantar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-encantan",
+      "definition": "delight (third-person plural present of encantar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "delight"
+        ],
+        "es": [
+          "encantan"
+        ],
+        "de": [
+          "begeistern"
+        ],
+        "fr": [
+          "enchantent"
+        ],
+        "it": [
+          "incantano"
+        ],
+        "hu": [
+          "elbűvölnek"
+        ],
+        "pt": [
+          "encantam"
+        ],
+        "tr": [
+          "büyülerler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "encantan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/encantar",
+        "https://en.wiktionary.org/wiki/encantan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "encantan",
+          "encantar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-gusta",
+      "definition": "pleases (third-person singular present of gustar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "pleases"
+        ],
+        "es": [
+          "gusta"
+        ],
+        "de": [
+          "gefällt"
+        ],
+        "fr": [
+          "plaît"
+        ],
+        "it": [
+          "piace"
+        ],
+        "hu": [
+          "tetszik"
+        ],
+        "pt": [
+          "agrada"
+        ],
+        "tr": [
+          "hoşuna gider"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "gusta"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/gustar",
+        "https://en.wiktionary.org/wiki/gusta"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "gusta",
+          "gustar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-gustan",
+      "definition": "please (third-person plural present of gustar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "please"
+        ],
+        "es": [
+          "gustan"
+        ],
+        "de": [
+          "gefallen"
+        ],
+        "fr": [
+          "plaisent"
+        ],
+        "it": [
+          "piacciono"
+        ],
+        "hu": [
+          "tetszenek"
+        ],
+        "pt": [
+          "agradam"
+        ],
+        "tr": [
+          "hoşuna giderler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "gustan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/gustar",
+        "https://en.wiktionary.org/wiki/gustan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "gustan",
+          "gustar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-interesa",
+      "definition": "interests (third-person singular present of interesar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "interests"
+        ],
+        "es": [
+          "interesa"
+        ],
+        "de": [
+          "interessiert"
+        ],
+        "fr": [
+          "intéresse"
+        ],
+        "it": [
+          "interessa"
+        ],
+        "hu": [
+          "érdekel"
+        ],
+        "pt": [
+          "interessa"
+        ],
+        "tr": [
+          "ilgisini çeker"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "interesa"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/interesar",
+        "https://en.wiktionary.org/wiki/interesa"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "interesa",
+          "interesar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-interesan",
+      "definition": "interest (third-person plural present of interesar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "interest"
+        ],
+        "es": [
+          "interesan"
+        ],
+        "de": [
+          "interessieren"
+        ],
+        "fr": [
+          "intéressent"
+        ],
+        "it": [
+          "interessano"
+        ],
+        "hu": [
+          "érdekelnek"
+        ],
+        "pt": [
+          "interessam"
+        ],
+        "tr": [
+          "ilgisini çekerler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "interesan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/interesar",
+        "https://en.wiktionary.org/wiki/interesan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "interesan",
+          "interesar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-fascina",
+      "definition": "fascinates (third-person singular present of fascinar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "fascinates"
+        ],
+        "es": [
+          "fascina"
+        ],
+        "de": [
+          "fasziniert"
+        ],
+        "fr": [
+          "fascine"
+        ],
+        "it": [
+          "affascina"
+        ],
+        "hu": [
+          "lenyűgöz"
+        ],
+        "pt": [
+          "fascina"
+        ],
+        "tr": [
+          "büyüler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "fascina"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/fascinar",
+        "https://en.wiktionary.org/wiki/fascina"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "fascina",
+          "fascinar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-fascinan",
+      "definition": "fascinate (third-person plural present of fascinar)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "fascinate"
+        ],
+        "es": [
+          "fascinan"
+        ],
+        "de": [
+          "faszinieren"
+        ],
+        "fr": [
+          "fascinent"
+        ],
+        "it": [
+          "affascinano"
+        ],
+        "hu": [
+          "lenyűgöznek"
+        ],
+        "pt": [
+          "fascinam"
+        ],
+        "tr": [
+          "büyülerler"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "fascinan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/fascinar",
+        "https://en.wiktionary.org/wiki/fascinan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "lemmaFor": [
+        [
+          "es",
+          "fascinan",
+          "fascinar"
+        ]
+      ],
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-me-encanta",
+      "definition": "I love it (everyday preference; singular object)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "I love it"
+        ],
+        "es": [
+          "me encanta"
+        ],
+        "de": [
+          "ich liebe es"
+        ],
+        "fr": [
+          "j’adore ça"
+        ],
+        "it": [
+          "lo adoro"
+        ],
+        "hu": [
+          "imádom"
+        ],
+        "pt": [
+          "adoro isso"
+        ],
+        "tr": [
+          "buna bayılıyorum"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "me encanta"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/encantar",
+        "https://en.wiktionary.org/wiki/me_encanta"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-me-encantan",
+      "definition": "I love them (everyday preference; plural object)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "I love them"
+        ],
+        "es": [
+          "me encantan"
+        ],
+        "de": [
+          "ich liebe sie"
+        ],
+        "fr": [
+          "je les adore"
+        ],
+        "it": [
+          "li adoro"
+        ],
+        "hu": [
+          "imádom őket"
+        ],
+        "pt": [
+          "adoro-os"
+        ],
+        "tr": [
+          "onlara bayılıyorum"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "me encantan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/encantar",
+        "https://en.wiktionary.org/wiki/me_encantan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-me-gusta",
+      "definition": "I like it (everyday preference; singular object)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "I like it"
+        ],
+        "es": [
+          "me gusta"
+        ],
+        "de": [
+          "es gefällt mir"
+        ],
+        "fr": [
+          "ça me plaît"
+        ],
+        "it": [
+          "mi piace"
+        ],
+        "hu": [
+          "tetszik nekem"
+        ],
+        "pt": [
+          "gosto disso"
+        ],
+        "tr": [
+          "hoşuma gidiyor"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "me gusta"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/gustar",
+        "https://en.wiktionary.org/wiki/me_gusta"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "preferenceSources": [
+        "es"
+      ]
+    },
+    {
+      "id": "amk:es-me-gustan",
+      "definition": "I like them (everyday preference; plural object)",
+      "pos": "verb",
+      "terms": {
+        "en": [
+          "I like them"
+        ],
+        "es": [
+          "me gustan"
+        ],
+        "de": [
+          "sie gefallen mir"
+        ],
+        "fr": [
+          "ils me plaisent"
+        ],
+        "it": [
+          "mi piacciono"
+        ],
+        "hu": [
+          "tetszenek nekem"
+        ],
+        "pt": [
+          "gosto deles"
+        ],
+        "tr": [
+          "hoşuma gidiyorlar"
+        ]
+      },
+      "defaultFor": [
+        [
+          "es",
+          "me gustan"
+        ]
+      ],
+      "evidence": [
+        "https://en.wiktionary.org/wiki/gustar",
+        "https://en.wiktionary.org/wiki/me_gustan"
+      ],
+      "review": "Editorial finite-form/phrase equivalents; keep separate from infinitive and spell-casting senses. Native-speaker acceptance pending.",
+      "preferenceSources": [
+        "es"
+      ]
+    }
+  ],
+  "selection_limit_per_language": 20000,
+  "source_sha256": "50853561ce1012aeedc0f1d7fb1a1b7f5e7fc2e20b7745d10942a6549b6ae434",
+  "license": "CC BY-SA 4.0; Wiktionary / Kaikki and FrequencyWords; see lexicon-sources.json and assets/licenses",
+  "vocabulary": {
+    "de": 65161,
+    "en": 44329,
+    "es": 60451,
+    "fr": 46036,
+    "hu": 47158,
+    "it": 41656,
+    "pt": 42030,
+    "tr": 37028
+  },
+  "terms": {
+    "de": 90926,
+    "en": 63101,
+    "es": 85419,
+    "fr": 62729,
+    "hu": 54972,
+    "it": 55517,
+    "pt": 55823,
+    "tr": 32180
+  },
+  "senses": 63105,
+  "inflections": 191514,
+  "database_bytes": 83652608,
+  "database_sha256": "32a275fde5af0e725ae3e03d980916eb1792dbffa6a606cfe2fe66c82b15e857",
+  "compressed_bytes": 27393711,
+  "compressed_sha256": "42e829d50adacdeb520457118a8162f54d8006c40d73b7fbd161fb5d027c439c"
+}

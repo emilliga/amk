@@ -1,0 +1,238 @@
+{
+ "description": "Korean 2-beolsik typing (scripts/hangul_input.py), shared by HangulInput.java and HangulInput.swift.",
+ "rows": [
+  "ㅂㅈㄷㄱㅅㅛㅕㅑㅐㅔ",
+  "ㅁㄴㅇㄹㅎㅗㅓㅏㅣ",
+  "ㅋㅌㅊㅍㅠㅜㅡ"
+ ],
+ "shift": {
+  "ㅂ": "ㅃ",
+  "ㅈ": "ㅉ",
+  "ㄷ": "ㄸ",
+  "ㄱ": "ㄲ",
+  "ㅅ": "ㅆ",
+  "ㅐ": "ㅒ",
+  "ㅔ": "ㅖ"
+ },
+ "vectors": [
+  {
+   "keys": "ㅎㅏㄴㄱㅡㄹ",
+   "text": "한글"
+  },
+  {
+   "keys": "ㄱㅏ",
+   "text": "가"
+  },
+  {
+   "keys": "ㄱㅏㄱ",
+   "text": "각"
+  },
+  {
+   "keys": "ㄱㅏㄱㅏ",
+   "text": "가가"
+  },
+  {
+   "keys": "ㄱㅏㅂㅅ",
+   "text": "값"
+  },
+  {
+   "keys": "ㄱㅏㅂㅅㅏ",
+   "text": "갑사"
+  },
+  {
+   "keys": "ㄱㅗㅏ",
+   "text": "과"
+  },
+  {
+   "keys": "ㅇㅜㅓㄴ",
+   "text": "원"
+  },
+  {
+   "keys": "ㅇㅡㅣ",
+   "text": "의"
+  },
+  {
+   "keys": "ㅅㅏㄹㅏㅇ",
+   "text": "사랑"
+  },
+  {
+   "keys": "ㅎㅏㄱㄱㅛ",
+   "text": "학교"
+  },
+  {
+   "keys": "ㄱㅏㅁㅅㅏㅎㅏㅂㄴㅣㄷㅏ",
+   "text": "감사합니다"
+  },
+  {
+   "keys": "ㅇㅏㄴㄴㅕㅇ",
+   "text": "안녕"
+  },
+  {
+   "keys": "ㄷㅏㄹㄱ",
+   "text": "닭"
+  },
+  {
+   "keys": "ㄷㅏㄹㄱㅇㅣ",
+   "text": "닭이"
+  },
+  {
+   "keys": "ㅇㅣㅆㅇㅓ",
+   "text": "있어"
+  },
+  {
+   "keys": "ㅃㅏㅇ",
+   "text": "빵"
+  },
+  {
+   "keys": "ㄱㄱ",
+   "text": "ㄱㄱ"
+  },
+  {
+   "keys": "ㅏ",
+   "text": "ㅏ"
+  },
+  {
+   "keys": "ㅗㅏ",
+   "text": "ㅘ"
+  },
+  {
+   "keys": "ㄱㅏㄸ",
+   "text": "가ㄸ"
+  },
+  {
+   "keys": "ㅁㅜㄹ",
+   "text": "물"
+  },
+  {
+   "keys": "ㅈㅣㅂ",
+   "text": "집"
+  },
+  {
+   "keys": "ㄴㅐㄱㅏ",
+   "text": "내가"
+  },
+  {
+   "keys": "ㅇㅓㅂㅅㅇㅓ",
+   "text": "없어"
+  },
+  {
+   "keys": "ㅇㅏㄴㅈ",
+   "text": "앉"
+  },
+  {
+   "keys": "ㅇㅏㄴㅈㅇㅏ",
+   "text": "앉아"
+  },
+  {
+   "keys": "ㅇㅏㄶ",
+   "text": "않"
+  },
+  {
+   "keys": "ㄱㅗㅐ",
+   "text": "괘"
+  },
+  {
+   "keys": "ㅇㅜㅔ",
+   "text": "웨"
+  },
+  {
+   "keys": "ㅇㅜㅣ",
+   "text": "위"
+  },
+  {
+   "keys": "ㅊㅏㅈㄱ",
+   "text": "찾ㄱ"
+  },
+  {
+   "before": "한",
+   "key": "ㄱ",
+   "delete": 0,
+   "insert": "ㄱ"
+  },
+  {
+   "before": "한",
+   "key": "ㅏ",
+   "delete": 1,
+   "insert": "하나"
+  },
+  {
+   "before": "hello",
+   "key": "ㅏ",
+   "delete": 0,
+   "insert": "ㅏ"
+  },
+  {
+   "before": "",
+   "key": "ㄱ",
+   "delete": 0,
+   "insert": "ㄱ"
+  },
+  {
+   "before": "각",
+   "key": "ㅅ",
+   "delete": 1,
+   "insert": "갃"
+  },
+  {
+   "before": "값",
+   "key": "ㅅ",
+   "delete": 0,
+   "insert": "ㅅ"
+  },
+  {
+   "backspace": "값",
+   "delete": 1,
+   "insert": "갑"
+  },
+  {
+   "backspace": "닭",
+   "delete": 1,
+   "insert": "달"
+  },
+  {
+   "backspace": "각",
+   "delete": 1,
+   "insert": "가"
+  },
+  {
+   "backspace": "과",
+   "delete": 1,
+   "insert": "고"
+  },
+  {
+   "backspace": "의",
+   "delete": 1,
+   "insert": "으"
+  },
+  {
+   "backspace": "가",
+   "delete": 1,
+   "insert": "ㄱ"
+  },
+  {
+   "backspace": "ㅘ",
+   "delete": 1,
+   "insert": "ㅗ"
+  },
+  {
+   "backspace": "ㄱ",
+   "delete": 1,
+   "insert": ""
+  },
+  {
+   "backspace": "ㅏ",
+   "delete": 1,
+   "insert": ""
+  },
+  {
+   "backspace": "한글",
+   "delete": 1,
+   "insert": "그"
+  },
+  {
+   "backspace": "빵",
+   "delete": 1,
+   "insert": "빠"
+  }
+ ]
+}

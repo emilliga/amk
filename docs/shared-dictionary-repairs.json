@@ -1,0 +1,191 @@
+{
+  "policy": "Source-checked sense-specific supplements shared by Android and iOS. No automatic gloss joins. Not native-speaker approved.",
+  "checked_on": "2026-11-03",
+  "defaults": {
+    "en:up": "037d1cb2c34235b91718e98c",
+    "es:enchilada": "478b9cf3a7dcf8a4867754cc",
+    "en:enchilada": "478b9cf3a7dcf8a4867754cc",
+    "es:mono": "70576c2b6bac1fe25facdaef",
+    "es:gorila": "1cd56b9e5ef7eecd1a2e278e",
+    "es:negro": "e08fe43f48ea020fa1a6faf3",
+    "pt:macaco": "70576c2b6bac1fe25facdaef",
+    "pt:preto": "e08fe43f48ea020fa1a6faf3",
+    "es:mona": "70576c2b6bac1fe25facdaef"
+  },
+  "languagePreferences": {
+    "enchilada": [
+      "es",
+      "en",
+      "fr",
+      "de"
+    ],
+    "mono": [
+      "es",
+      "pt",
+      "fr",
+      "en"
+    ]
+  },
+  "senses": [
+    {
+      "id": "037d1cb2c34235b91718e98c",
+      "concept": "up",
+      "definition": "away from earth’s surface",
+      "terms": {},
+      "evidence": [
+        "https://en.wiktionary.org/wiki/up"
+      ]
+    },
+    {
+      "id": "121598b66f8520672fd16e88",
+      "concept": "simplified",
+      "definition": "made simpler",
+      "terms": {
+        "es": [
+          "simplificado"
+        ],
+        "fr": [
+          "simplifié"
+        ],
+        "it": [
+          "semplificato"
+        ],
+        "pt": [
+          "simplificado"
+        ],
+        "tr": [
+          "basitleştirilmiş"
+        ]
+      },
+      "evidence": [
+        "https://en.wiktionary.org/wiki/simplified",
+        "https://en.wiktionary.org/wiki/simplificado",
+        "https://en.wiktionary.org/wiki/simplifié",
+        "https://en.wiktionary.org/wiki/semplificato",
+        "https://dictionary.cambridge.org/dictionary/english-turkish/simplified"
+      ]
+    },
+    {
+      "id": "0da07b634d03f075d610802e",
+      "concept": "immerse in liquid",
+      "definition": "to put under the surface of a liquid",
+      "terms": {
+        "hu": [
+          "merít"
+        ],
+        "tr": [
+          "batırmak"
+        ]
+      },
+      "evidence": [
+        "https://en.wiktionary.org/wiki/immerse",
+        "https://en.wiktionary.org/wiki/merít",
+        "https://en.wiktionary.org/wiki/batırmak"
+      ]
+    },
+    {
+      "id": "5fd93300a10046c0591c81a2",
+      "concept": "immerse deeply",
+      "definition": "to involve deeply",
+      "terms": {},
+      "evidence": [
+        "https://en.wiktionary.org/wiki/immerse"
+      ]
+    },
+    {
+      "id": "478b9cf3a7dcf8a4867754cc",
+      "concept": "enchilada",
+      "definition": "Mexican dish",
+      "terms": {
+        "es": [
+          "enchilada",
+          "enchiladas"
+        ],
+        "fr": [
+          "enchilada"
+        ]
+      },
+      "evidence": [
+        "https://en.wiktionary.org/wiki/enchilada",
+        "https://fr.wiktionary.org/wiki/enchilada"
+      ]
+    },
+    {
+      "id": "70576c2b6bac1fe25facdaef",
+      "concept": "monkey",
+      "definition": "primate",
+      "terms": {
+        "en": [
+          "monkey"
+        ],
+        "es": [
+          "mono",
+          "mona"
+        ],
+        "de": [
+          "Affe"
+        ],
+        "fr": [
+          "singe"
+        ],
+        "it": [
+          "scimmia"
+        ],
+        "hu": [
+          "majom"
+        ],
+        "pt": [
+          "macaco"
+        ],
+        "tr": [
+          "maymun"
+        ]
+      },
+      "evidence": [
+        "https://dictionary.cambridge.org/us/dictionary/spanish-english/mono",
+        "https://temporalweb.asale.org/diccionario-estudiante/mono"
+      ]
+    },
+    {
+      "id": "1cd56b9e5ef7eecd1a2e278e",
+      "concept": "gorilla",
+      "definition": "ape",
+      "terms": {
+        "en": [
+          "gorilla"
+        ],
+        "es": [
+          "gorila"
+        ],
+        "de": [
+          "Gorilla"
+        ],
+        "fr": [
+          "gorille"
+        ],
+        "it": [
+          "gorilla"
+        ],
+        "hu": [
+          "gorilla"
+        ],
+        "pt": [
+          "gorila"
+        ],
+        "tr": [
+          "goril"
+        ]
+      },
+      "evidence": [
+        "https://dictionary.cambridge.org/dictionary/spanish-english/gorila",
+        "https://dle.rae.es/gorila"
+      ]
+    }
+  ],
+  "excludedSenses": [
+    "065bfc4f21c1fdb97540e64d",
+    "15da49bea80dc0b36f247698",
+    "3e4d8197676d99fd12c16708",
+    "3eadbdbfdfb123a50ac2c03d"
+  ]
+}

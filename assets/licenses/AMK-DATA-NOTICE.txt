@@ -1,0 +1,39 @@
+AMK 1.0.0 release candidate: offline dictionary assets
+
+Wiktionary lexical, sense-specific translation and etymology data are adapted
+under CC BY-SA 4.0. See WIKTIONARY-NOTICE.txt for contributor attribution,
+source page links, changes, exact snapshots and reproducible build scripts.
+The full CC BY-SA 4.0 license is included in this folder.
+
+Vocabulary ranking: Hermit Dave, FrequencyWords, content/2018, based on
+OpenSubtitles 2018. https://github.com/hermitdave/FrequencyWords
+https://opus.nlpl.eu/OpenSubtitles2018.php
+Content license: Creative Commons Attribution ShareAlike 4.0 International.
+AMK retains 100,000 subtitle word forms per language as a frequency baseline,
+then adds Wiktionary lexical forms and native capitalization. Lists include
+conversational words, names, slang and potentially offensive vocabulary.
+They are not exhaustive or guaranteed spelling authorities.
+
+This version's translation strip uses labeled Wiktionary sense groups and
+does not use the older English-spelling FreeDict join. Historical FreeDict
+license files remain for prior source/build versions; the current lexicon
+packs contain no extracted FreeDict translation rows. Missing translations
+remain missing; sense choice still requires user judgment.
+
+Data source URLs and checksums: docs/lexicon-sources.json,
+docs/lexicon-manifest.json and the historical dictionary-manifest.json.
+Brand artwork and application source are separate from the data licenses.
+
+Emoji search: Unicode CLDR 46 annotations and derived annotations in English,
+Spanish, German, French, Italian, Hungarian, Portuguese and Turkish. Unicode
+License V3 is included as UNICODE-LICENSE.txt. Pinned source URLs and SHA-256
+hashes are retained in data/emoji/cldr-search-46.json. Reproduce with
+scripts/import-emoji-search.py and scripts/generate-emoji-catalog.py.
+
+Chinese character pairs (chinese-pairs.tsv, for ranking pinyin candidates by
+the character before them): counted from Tatoeba's Mandarin sentences,
+https://tatoeba.org, export cmn_sentences.tsv.bz2 downloaded 11 Dec 2026
+(SHA-256 688ad4e0a171731b99737b488757173a41bef495561b3db906c114aba673ccfc).
+Tatoeba sentences are licensed CC BY 2.0 FR; the table holds only pair counts.
+Simplified/traditional mapping: Unicode Unihan (Unicode License V3).
+Reproduce with scripts/build-chinese-pairs.py.
